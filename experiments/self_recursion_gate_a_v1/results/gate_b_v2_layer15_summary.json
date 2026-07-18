@@ -1,0 +1,103 @@
+{
+  "layer": 15,
+  "n_trios": 29,
+  "n_failed_items": 0,
+  "mean_value_displacement_norm": 1.5849033758558075,
+  "mean_h_recipient_norm": 3.842580869280059,
+  "conditions": {
+    "self": {
+      "alpha_mean": 0.0,
+      "alpha_stdev": 0.0,
+      "alpha_median": 0.0,
+      "alpha_split_half_means": [
+        0.0,
+        0.0
+      ],
+      "perp_mean": 0.0,
+      "entropy_change_mean": 0.0,
+      "eligible_trios": 25,
+      "flips_to_donor": 0,
+      "flip_rate_among_eligible": 0.0
+    },
+    "value": {
+      "alpha_mean": 0.7481460870162426,
+      "alpha_stdev": 0.10444123456692352,
+      "alpha_median": 0.7821174244164838,
+      "alpha_split_half_means": [
+        0.7528404700800745,
+        0.7431163908764229
+      ],
+      "perp_mean": 0.8420230264607159,
+      "entropy_change_mean": 0.1644253600545173,
+      "eligible_trios": 25,
+      "flips_to_donor": 20,
+      "flip_rate_among_eligible": 0.8
+    },
+    "irrelevant": {
+      "alpha_mean": 0.01928922474142415,
+      "alpha_stdev": 0.10764257888361968,
+      "alpha_median": 0.020381247512235613,
+      "alpha_split_half_means": [
+        0.019065423928679485,
+        0.019529011326507716
+      ],
+      "perp_mean": 0.533986873692221,
+      "entropy_change_mean": -0.003122145302421418,
+      "eligible_trios": 25,
+      "flips_to_donor": 0,
+      "flip_rate_among_eligible": 0.0
+    },
+    "noise": {
+      "alpha_mean": 0.02797133880624846,
+      "alpha_stdev": 0.11184517837256404,
+      "alpha_median": 0.036783965403900006,
+      "alpha_split_half_means": [
+        0.045147721500390384,
+        0.009568071633953543
+      ],
+      "perp_mean": 0.7203488421201751,
+      "entropy_change_mean": 0.06036275340284746,
+      "eligible_trios": 25,
+      "flips_to_donor": 2,
+      "flip_rate_among_eligible": 0.08
+    },
+    "random_dir": {
+      "alpha_mean": 0.04130917161551101,
+      "alpha_stdev": 0.06819106114333706,
+      "alpha_median": 0.04042459621921141,
+      "alpha_split_half_means": [
+        0.04900521884639207,
+        0.033063406725281304
+      ],
+      "perp_mean": 0.79799243888142,
+      "entropy_change_mean": 0.08575629335631663,
+      "eligible_trios": 25,
+      "flips_to_donor": 2,
+      "flip_rate_among_eligible": 0.08
+    },
+    "shuffled": {
+      "alpha_mean": 0.4895427472154542,
+      "alpha_stdev": 0.2905599233119166,
+      "alpha_median": 0.5912892052204659,
+      "alpha_split_half_means": [
+        0.4362833733143857,
+        0.5466063621094561
+      ],
+      "perp_mean": 1.109929756477072,
+      "entropy_change_mean": 0.31263367553352983,
+      "eligible_trios": 23,
+      "flips_to_donor": 15,
+      "flip_rate_among_eligible": 0.6521739130434783
+    }
+  },
+  "pre_registered_criteria": {
+    "1_self_alpha_zero": true,
+    "2_value_alpha_mean_ge_0.3": true,
+    "3_value_above_each_control": true,
+    "4_controls_alpha_below_0.15": true,
+    "5_flips": true,
+    "6_value_split_halves_positive": true
+  },
+  "gate_b_formal_pass": true,
+  "shuffled_note": "reported only, not a pass/fail gate (see docstring)"
+}
