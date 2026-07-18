@@ -28,9 +28,19 @@ Before any full internal Writer/Reader system, compare M1 and M4 on:
 - Coordinate/adjacency shuffle, all-zero memory, and intervention selectivity.
 - Compute: step time, total time, parameter count, and memory.
 
+## Gates After Gate 0
+
+Passing Gate 0 only establishes a result on explicit synthetic state. It does not establish that a Writer can extract stable objects or relations from superposed, high-dimensional LLM activations.
+
+- **Gate 1: real-activation readout.** Freeze an LLM. Writer/Reader must extract task-causal information from real activations into Canvas such that a Reader can answer after the original context is discarded.
+- **Gate 2: single residual reinjection.** Inject `alpha * Reader(C)` once into a selected layer. Compare no Canvas, fixed vector, random vector, 1D slots, and 2D Canvas; start `alpha` at zero, constrain its magnitude, and measure activation norms and baseline-task degradation.
+- **Gate 3: closed-loop recurrence.** Recur Writer/Canvas/Reader over long updates. Measure output quality, norm growth, local correction, non-target preservation, and whether disabling Canvas returns the model to the frozen baseline path.
+
+No gate may be skipped on the basis of a prior positive result.
+
 ## Decision
 
-- **Proceed to internal Writer/Reader:** M4 matches or beats M1 with reproducible 2D-specific extrapolation or intervention advantage after convergence.
+- **Proceed to Gate 1:** M4 matches or beats M1 with reproducible 2D-specific extrapolation or intervention advantage after convergence.
 - **Do not make Canvas the primary state format:** M4 still loses after convergence. Carry forward stable identity, separation, and local-update ideas into a 1D slot system instead.
 
 No extra losses are added to M4 during Gate 0 unless the same addition is pre-registered and ablated across both architectures.
