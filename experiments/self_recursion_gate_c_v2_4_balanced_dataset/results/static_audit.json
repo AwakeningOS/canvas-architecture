@@ -1,0 +1,129 @@
+{
+  "scope": "static dataset audit only",
+  "totals": {
+    "train": 700,
+    "preflight": 28,
+    "validation": 245,
+    "test": 140
+  },
+  "class_counts": {
+    "train": {
+      "0": 100,
+      "1": 100,
+      "2": 100,
+      "3": 100,
+      "4": 100,
+      "5": 100,
+      "6": 100
+    },
+    "preflight": {
+      "0": 4,
+      "1": 4,
+      "2": 4,
+      "3": 4,
+      "4": 4,
+      "5": 4,
+      "6": 4
+    },
+    "validation": {
+      "0": 35,
+      "1": 35,
+      "2": 35,
+      "3": 35,
+      "4": 35,
+      "5": 35,
+      "6": 35
+    },
+    "test": {
+      "0": 20,
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20,
+      "6": 20
+    }
+  },
+  "structures": {
+    "train": [
+      [
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "+"
+      ]
+    ],
+    "preflight": [
+      [
+        "+",
+        "+"
+      ],
+      [
+        "-",
+        "-"
+      ]
+    ],
+    "validation": [
+      [
+        "+",
+        "+"
+      ],
+      [
+        "-",
+        "-"
+      ]
+    ],
+    "test": [
+      [
+        "+",
+        "+",
+        "-"
+      ],
+      [
+        "+",
+        "-",
+        "+"
+      ],
+      [
+        "-",
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "-",
+        "+"
+      ]
+    ]
+  },
+  "duplicates": {
+    "ids": 0,
+    "calculation_paths": 0,
+    "model_prompts": 0,
+    "selected_unselected_ids": 0,
+    "selected_unselected_paths": 0
+  },
+  "leakage_detections": 0,
+  "fewshot_overlaps": 0,
+  "structure_errors": 0,
+  "semantic_errors": 0,
+  "step_errors": 0,
+  "range_errors": 0,
+  "unselected_candidates": 13391,
+  "hash_errors": 0,
+  "gates": {
+    "exact_totals": true,
+    "perfect_class_balance": true,
+    "zero_duplicates": true,
+    "structure_separation": true,
+    "semantic_and_step_correctness": true,
+    "fewshot_separation": true,
+    "zero_model_facing_answer_leakage": true,
+    "frozen_hashes_match": true
+  },
+  "all_static_gates_pass": true,
+  "decision": "DATASET_FROZEN_MAY_REQUEST_PREFLIGHT",
+  "model_operations_performed": false
+}

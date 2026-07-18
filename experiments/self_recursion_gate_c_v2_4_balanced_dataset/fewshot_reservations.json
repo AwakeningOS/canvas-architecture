@@ -1,0 +1,100 @@
+[
+  {
+    "id": "g24_6778e185edc063fb0ba4",
+    "start": 1,
+    "operations": [
+      -1
+    ],
+    "answer": 0,
+    "intermediate_values": [
+      0
+    ],
+    "plain_prompt": "Start at 1. Apply -1. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 1\nOperations: -1\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 1 - 1 = 0\nFinal answer: 0"
+  },
+  {
+    "id": "g24_09167e42b60fa16b1406",
+    "start": 0,
+    "operations": [
+      1
+    ],
+    "answer": 1,
+    "intermediate_values": [
+      1
+    ],
+    "plain_prompt": "Start at 0. Apply +1. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nOperations: +1\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 0 + 1 = 1\nFinal answer: 1"
+  },
+  {
+    "id": "g24_ce0c31c3a2cd44765438",
+    "start": 0,
+    "operations": [
+      2
+    ],
+    "answer": 2,
+    "intermediate_values": [
+      2
+    ],
+    "plain_prompt": "Start at 0. Apply +2. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nOperations: +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 0 + 2 = 2\nFinal answer: 2"
+  },
+  {
+    "id": "g24_31f76985c06f84957f2f",
+    "start": 0,
+    "operations": [
+      3
+    ],
+    "answer": 3,
+    "intermediate_values": [
+      3
+    ],
+    "plain_prompt": "Start at 0. Apply +3. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nOperations: +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 0 + 3 = 3\nFinal answer: 3"
+  },
+  {
+    "id": "g24_ab1b2fb9fe864b20d3bd",
+    "start": 0,
+    "operations": [
+      4
+    ],
+    "answer": 4,
+    "intermediate_values": [
+      4
+    ],
+    "plain_prompt": "Start at 0. Apply +4. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nOperations: +4\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 0 + 4 = 4\nFinal answer: 4"
+  },
+  {
+    "id": "g24_7abbf272142182055b19",
+    "start": 0,
+    "operations": [
+      5
+    ],
+    "answer": 5,
+    "intermediate_values": [
+      5
+    ],
+    "plain_prompt": "Start at 0. Apply +5. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nOperations: +5\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 0 + 5 = 5\nFinal answer: 5"
+  },
+  {
+    "id": "g24_6ec1feefbfb55b9d1d55",
+    "start": 0,
+    "operations": [
+      6
+    ],
+    "answer": 6,
+    "intermediate_values": [
+      6
+    ],
+    "plain_prompt": "Start at 0. Apply +6. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nOperations: +6\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 0 + 6 = 6\nFinal answer: 6"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "version": "gate_c_v2_4_balanced_dataset",
+  "selection_seed": 20260719,
+  "n_values": 15,
+  "max_value": 14,
+  "max_operation": 14,
+  "final_answers": [
+    0,
+    6
+  ],
+  "quotas_per_class": {
+    "train": 100,
+    "preflight": 4,
+    "validation": 35,
+    "test": 20
+  },
+  "candidate_class_counts": {
+    "train": {
+      "0": 105,
+      "1": 118,
+      "2": 129,
+      "3": 138,
+      "4": 145,
+      "5": 150,
+      "6": 153
+    },
+    "validation_pool": {
+      "0": 91,
+      "1": 78,
+      "2": 67,
+      "3": 58,
+      "4": 51,
+      "5": 46,
+      "6": 43
+    },
+    "test": {
+      "0": 1470,
+      "1": 1652,
+      "2": 1806,
+      "3": 1932,
+      "4": 2030,
+      "5": 2100,
+      "6": 2142
+    }
+  },
+  "issued_totals": {
+    "train": 700,
+    "preflight": 28,
+    "validation": 245,
+    "test": 140
+  },
+  "unselected_total": 13391,
+  "fewshot_total": 7,
+  "dataset_issued": true,
+  "static_audit_required": true,
+  "model_operations_performed": false
+}
