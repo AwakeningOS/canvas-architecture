@@ -1,0 +1,2544 @@
+{
+  "scope": "model-independent feasibility count only",
+  "range_definition": "N values means start/intermediates in 0..N-1",
+  "final_answers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "operation_magnitudes": [
+    1,
+    10
+  ],
+  "structures": {
+    "train": [
+      [
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "+"
+      ]
+    ],
+    "validation": [
+      [
+        "+",
+        "+"
+      ],
+      [
+        "-",
+        "-"
+      ]
+    ],
+    "test": [
+      [
+        "+",
+        "-",
+        "+"
+      ],
+      [
+        "-",
+        "+",
+        "-"
+      ],
+      [
+        "+",
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "-",
+        "+"
+      ]
+    ]
+  },
+  "required_per_class": {
+    "train": 100,
+    "validation": 20,
+    "test": 20
+  },
+  "requested_range_rows": [
+    {
+      "n_values": 7,
+      "allowed_range": [
+        0,
+        6
+      ],
+      "class_counts": {
+        "train": [
+          21,
+          26,
+          29,
+          30,
+          29,
+          26,
+          21
+        ],
+        "validation": [
+          15,
+          10,
+          7,
+          6,
+          7,
+          10,
+          15
+        ],
+        "test": [
+          126,
+          156,
+          174,
+          180,
+          174,
+          156,
+          126
+        ]
+      },
+      "split_minima_met": {
+        "train": false,
+        "validation": false,
+        "test": true
+      },
+      "all_minima_met": false
+    },
+    {
+      "n_values": 10,
+      "allowed_range": [
+        0,
+        9
+      ],
+      "class_counts": {
+        "train": [
+          45,
+          53,
+          59,
+          63,
+          65,
+          65,
+          63
+        ],
+        "validation": [
+          36,
+          28,
+          22,
+          18,
+          16,
+          16,
+          18
+        ],
+        "test": [
+          405,
+          477,
+          531,
+          567,
+          585,
+          585,
+          567
+        ]
+      },
+      "split_minima_met": {
+        "train": false,
+        "validation": false,
+        "test": true
+      },
+      "all_minima_met": false
+    },
+    {
+      "n_values": 14,
+      "allowed_range": [
+        0,
+        13
+      ],
+      "class_counts": {
+        "train": [
+          55,
+          74,
+          92,
+          109,
+          115,
+          119,
+          121
+        ],
+        "validation": [
+          72,
+          64,
+          56,
+          48,
+          42,
+          38,
+          36
+        ],
+        "test": [
+          659,
+          903,
+          1138,
+          1359,
+          1437,
+          1489,
+          1515
+        ]
+      },
+      "split_minima_met": {
+        "train": false,
+        "validation": true,
+        "test": true
+      },
+      "all_minima_met": false
+    },
+    {
+      "n_values": 20,
+      "allowed_range": [
+        0,
+        19
+      ],
+      "class_counts": {
+        "train": [
+          55,
+          74,
+          92,
+          109,
+          125,
+          140,
+          154
+        ],
+        "validation": [
+          99,
+          97,
+          95,
+          93,
+          91,
+          89,
+          87
+        ],
+        "test": [
+          715,
+          1013,
+          1314,
+          1613,
+          1905,
+          2185,
+          2448
+        ]
+      },
+      "split_minima_met": {
+        "train": false,
+        "validation": true,
+        "test": true
+      },
+      "all_minima_met": false
+    }
+  ],
+  "exhaustive_sweep": {
+    "first_n_values": 7,
+    "last_n_values": 60,
+    "rows": [
+      {
+        "n_values": 7,
+        "allowed_range": [
+          0,
+          6
+        ],
+        "class_counts": {
+          "train": [
+            21,
+            26,
+            29,
+            30,
+            29,
+            26,
+            21
+          ],
+          "validation": [
+            15,
+            10,
+            7,
+            6,
+            7,
+            10,
+            15
+          ],
+          "test": [
+            126,
+            156,
+            174,
+            180,
+            174,
+            156,
+            126
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": false,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 8,
+        "allowed_range": [
+          0,
+          7
+        ],
+        "class_counts": {
+          "train": [
+            28,
+            34,
+            38,
+            40,
+            40,
+            38,
+            34
+          ],
+          "validation": [
+            21,
+            15,
+            11,
+            9,
+            9,
+            11,
+            15
+          ],
+          "test": [
+            196,
+            238,
+            266,
+            280,
+            280,
+            266,
+            238
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": false,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 9,
+        "allowed_range": [
+          0,
+          8
+        ],
+        "class_counts": {
+          "train": [
+            36,
+            43,
+            48,
+            51,
+            52,
+            51,
+            48
+          ],
+          "validation": [
+            28,
+            21,
+            16,
+            13,
+            12,
+            13,
+            16
+          ],
+          "test": [
+            288,
+            344,
+            384,
+            408,
+            416,
+            408,
+            384
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": false,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 10,
+        "allowed_range": [
+          0,
+          9
+        ],
+        "class_counts": {
+          "train": [
+            45,
+            53,
+            59,
+            63,
+            65,
+            65,
+            63
+          ],
+          "validation": [
+            36,
+            28,
+            22,
+            18,
+            16,
+            16,
+            18
+          ],
+          "test": [
+            405,
+            477,
+            531,
+            567,
+            585,
+            585,
+            567
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": false,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 11,
+        "allowed_range": [
+          0,
+          10
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            64,
+            71,
+            76,
+            79,
+            80,
+            79
+          ],
+          "validation": [
+            45,
+            36,
+            29,
+            24,
+            21,
+            20,
+            21
+          ],
+          "test": [
+            550,
+            640,
+            710,
+            760,
+            790,
+            800,
+            790
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 12,
+        "allowed_range": [
+          0,
+          11
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            82,
+            88,
+            92,
+            94,
+            94
+          ],
+          "validation": [
+            55,
+            45,
+            37,
+            31,
+            27,
+            25,
+            25
+          ],
+          "test": [
+            595,
+            805,
+            893,
+            959,
+            1003,
+            1025,
+            1025
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 13,
+        "allowed_range": [
+          0,
+          12
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            99,
+            104,
+            107,
+            108
+          ],
+          "validation": [
+            64,
+            55,
+            46,
+            39,
+            34,
+            31,
+            30
+          ],
+          "test": [
+            631,
+            859,
+            1076,
+            1160,
+            1220,
+            1256,
+            1268
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 14,
+        "allowed_range": [
+          0,
+          13
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            115,
+            119,
+            121
+          ],
+          "validation": [
+            72,
+            64,
+            56,
+            48,
+            42,
+            38,
+            36
+          ],
+          "test": [
+            659,
+            903,
+            1138,
+            1359,
+            1437,
+            1489,
+            1515
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 15,
+        "allowed_range": [
+          0,
+          14
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            130,
+            133
+          ],
+          "validation": [
+            79,
+            72,
+            65,
+            58,
+            51,
+            46,
+            43
+          ],
+          "test": [
+            680,
+            938,
+            1189,
+            1428,
+            1650,
+            1720,
+            1762
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 16,
+        "allowed_range": [
+          0,
+          15
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            144
+          ],
+          "validation": [
+            85,
+            79,
+            73,
+            67,
+            61,
+            55,
+            51
+          ],
+          "test": [
+            695,
+            965,
+            1230,
+            1485,
+            1725,
+            1945,
+            2005
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 17,
+        "allowed_range": [
+          0,
+          16
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            90,
+            85,
+            80,
+            75,
+            70,
+            65,
+            60
+          ],
+          "test": [
+            705,
+            985,
+            1262,
+            1531,
+            1787,
+            2025,
+            2240
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 18,
+        "allowed_range": [
+          0,
+          17
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            94,
+            90,
+            86,
+            82,
+            78,
+            74,
+            70
+          ],
+          "test": [
+            711,
+            999,
+            1286,
+            1567,
+            1837,
+            2091,
+            2324
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 19,
+        "allowed_range": [
+          0,
+          18
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            97,
+            94,
+            91,
+            88,
+            85,
+            82,
+            79
+          ],
+          "test": [
+            714,
+            1008,
+            1303,
+            1594,
+            1876,
+            2144,
+            2393
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 20,
+        "allowed_range": [
+          0,
+          19
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            99,
+            97,
+            95,
+            93,
+            91,
+            89,
+            87
+          ],
+          "test": [
+            715,
+            1013,
+            1314,
+            1613,
+            1905,
+            2185,
+            2448
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 21,
+        "allowed_range": [
+          0,
+          20
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            99,
+            98,
+            97,
+            96,
+            95,
+            94
+          ],
+          "test": [
+            715,
+            1015,
+            1320,
+            1625,
+            1925,
+            2215,
+            2490
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 22,
+        "allowed_range": [
+          0,
+          21
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1631,
+            1937,
+            2235,
+            2520
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 23,
+        "allowed_range": [
+          0,
+          22
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1943,
+            2247,
+            2540
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 24,
+        "allowed_range": [
+          0,
+          23
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            105,
+            107,
+            109
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2253,
+            2552
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 25,
+        "allowed_range": [
+          0,
+          24
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            109,
+            112
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2558
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 26,
+        "allowed_range": [
+          0,
+          25
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            114
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 27,
+        "allowed_range": [
+          0,
+          26
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 28,
+        "allowed_range": [
+          0,
+          27
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 29,
+        "allowed_range": [
+          0,
+          28
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 30,
+        "allowed_range": [
+          0,
+          29
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 31,
+        "allowed_range": [
+          0,
+          30
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 32,
+        "allowed_range": [
+          0,
+          31
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 33,
+        "allowed_range": [
+          0,
+          32
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 34,
+        "allowed_range": [
+          0,
+          33
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 35,
+        "allowed_range": [
+          0,
+          34
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 36,
+        "allowed_range": [
+          0,
+          35
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 37,
+        "allowed_range": [
+          0,
+          36
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 38,
+        "allowed_range": [
+          0,
+          37
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 39,
+        "allowed_range": [
+          0,
+          38
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 40,
+        "allowed_range": [
+          0,
+          39
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 41,
+        "allowed_range": [
+          0,
+          40
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 42,
+        "allowed_range": [
+          0,
+          41
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 43,
+        "allowed_range": [
+          0,
+          42
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 44,
+        "allowed_range": [
+          0,
+          43
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 45,
+        "allowed_range": [
+          0,
+          44
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 46,
+        "allowed_range": [
+          0,
+          45
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 47,
+        "allowed_range": [
+          0,
+          46
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 48,
+        "allowed_range": [
+          0,
+          47
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 49,
+        "allowed_range": [
+          0,
+          48
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 50,
+        "allowed_range": [
+          0,
+          49
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 51,
+        "allowed_range": [
+          0,
+          50
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 52,
+        "allowed_range": [
+          0,
+          51
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 53,
+        "allowed_range": [
+          0,
+          52
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 54,
+        "allowed_range": [
+          0,
+          53
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 55,
+        "allowed_range": [
+          0,
+          54
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 56,
+        "allowed_range": [
+          0,
+          55
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 57,
+        "allowed_range": [
+          0,
+          56
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 58,
+        "allowed_range": [
+          0,
+          57
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 59,
+        "allowed_range": [
+          0,
+          58
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      },
+      {
+        "n_values": 60,
+        "allowed_range": [
+          0,
+          59
+        ],
+        "class_counts": {
+          "train": [
+            55,
+            74,
+            92,
+            109,
+            125,
+            140,
+            154
+          ],
+          "validation": [
+            100,
+            100,
+            101,
+            103,
+            106,
+            110,
+            115
+          ],
+          "test": [
+            715,
+            1015,
+            1322,
+            1633,
+            1945,
+            2255,
+            2560
+          ]
+        },
+        "split_minima_met": {
+          "train": false,
+          "validation": true,
+          "test": true
+        },
+        "all_minima_met": false
+      }
+    ]
+  },
+  "first_passing_n_values": null,
+  "plateau_from_n_values": 27,
+  "plateau_class_counts": {
+    "train": [
+      55,
+      74,
+      92,
+      109,
+      125,
+      140,
+      154
+    ],
+    "validation": [
+      100,
+      100,
+      101,
+      103,
+      106,
+      110,
+      115
+    ],
+    "test": [
+      715,
+      1015,
+      1322,
+      1633,
+      1945,
+      2255,
+      2560
+    ]
+  },
+  "decision": "STOP_RANGE_WIDENING_INSUFFICIENT",
+  "model_operations_performed": false,
+  "dataset_generated": false
+}
