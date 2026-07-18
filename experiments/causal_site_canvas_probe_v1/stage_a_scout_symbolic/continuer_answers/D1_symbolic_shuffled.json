@@ -1,0 +1,17 @@
+{
+  "task": "D1",
+  "condition": "symbolic_shuffled",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.88,
+    "used_cues": [
+      "C1 has strongest convergence of black support lines from blue evidence nodes",
+      "A1 has strongest convergence of black support lines from blue evidence nodes",
+      "C1 and A1 are visually emphasized with thicker outlines",
+      "E5 red node suppresses C2 and C3 alternatives",
+      "E6 yellow node competes with C2 but does not outweigh C1 support"
+    ]
+  },
+  "correct": true
+}

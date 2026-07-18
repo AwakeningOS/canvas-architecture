@@ -1,0 +1,13 @@
+{
+  "stage_a_scout/continuer_answers": {
+    "candidate_token_mentions": {},
+    "qonly_tie_or_chance_files": []
+  },
+  "stage_a_scout_symbolic/continuer_answers": {
+    "candidate_token_mentions": {},
+    "qonly_tie_or_chance_files": [
+      "D1_qonly_symbolic.json",
+      "D2_qonly_symbolic.json"
+    ]
+  }
+}

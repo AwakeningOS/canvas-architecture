@@ -1,0 +1,10 @@
+{
+  "controls": [
+    "qonly",
+    "random_sites",
+    "magnitude_sites",
+    "coordinate_shuffle",
+    "color_shuffle"
+  ],
+  "note": "Fake controls preserve file contracts only."
+}

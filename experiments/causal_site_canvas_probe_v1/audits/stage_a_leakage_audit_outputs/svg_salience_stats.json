@@ -1,0 +1,638 @@
+{
+  "stage_a_scout/canvases/D1_bottom.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D1_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D1_magnitude.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D1_random.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D1_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D2_bottom.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D2_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D2_magnitude.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D2_random.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D2_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D3_bottom.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D3_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D3_magnitude.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D3_random.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D3_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D4_bottom.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D4_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D4_magnitude.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D4_random.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D4_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D5_bottom.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D5_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D5_magnitude.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D5_random.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout/canvases/D5_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "2",
+      "4"
+    ],
+    "opacity_values": [
+      "0.78"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D1_edges_only.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D1_no_highlight.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D1_position_only.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D2_edges_only.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D2_no_highlight.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D2_position_only.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_causal.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_shuffled.svg": {
+    "text_elements": 0,
+    "line_elements": 0,
+    "circle_elements": 0,
+    "rect_elements": 0,
+    "stroke_width_values": [
+      "1.4",
+      "2",
+      "2.2",
+      "3"
+    ],
+    "opacity_values": [
+      "0.82"
+    ],
+    "contains_candidate_ids": false,
+    "contains_condition_words": true
+  }
+}

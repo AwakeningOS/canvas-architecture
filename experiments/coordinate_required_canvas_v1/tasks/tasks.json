@@ -1,0 +1,768 @@
+[
+  {
+    "task_id": "T01",
+    "family": "direction",
+    "spec": [
+      "red",
+      "blue",
+      "left"
+    ],
+    "question": "赤は青の左にあるか。",
+    "answer": "YES",
+    "objects": [
+      {
+        "color": "red",
+        "x": 1,
+        "y": 2
+      },
+      {
+        "color": "blue",
+        "x": 4,
+        "y": 2
+      },
+      {
+        "color": "green",
+        "x": 2,
+        "y": 4
+      },
+      {
+        "color": "gold",
+        "x": 5,
+        "y": 0
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          1,
+          2
+        ]
+      ],
+      "blue": [
+        [
+          4,
+          2
+        ]
+      ],
+      "green": [
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T02",
+    "family": "direction",
+    "spec": [
+      "blue",
+      "red",
+      "below"
+    ],
+    "question": "青は赤の下にあるか。",
+    "answer": "NO",
+    "objects": [
+      {
+        "color": "red",
+        "x": 4,
+        "y": 4
+      },
+      {
+        "color": "blue",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "color": "green",
+        "x": 5,
+        "y": 3
+      },
+      {
+        "color": "gold",
+        "x": 1,
+        "y": 5
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          4,
+          4
+        ]
+      ],
+      "blue": [
+        [
+          2,
+          1
+        ]
+      ],
+      "green": [
+        [
+          5,
+          3
+        ]
+      ],
+      "gold": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T03",
+    "family": "direction",
+    "spec": [
+      "red",
+      "blue",
+      "right"
+    ],
+    "question": "赤は青の右にあるか。",
+    "answer": "YES",
+    "objects": [
+      {
+        "color": "red",
+        "x": 3,
+        "y": 1
+      },
+      {
+        "color": "blue",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "color": "green",
+        "x": 4,
+        "y": 5
+      },
+      {
+        "color": "gold",
+        "x": 2,
+        "y": 3
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          3,
+          1
+        ]
+      ],
+      "blue": [
+        [
+          0,
+          1
+        ]
+      ],
+      "green": [
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T04",
+    "family": "direction",
+    "spec": [
+      "green",
+      "gold",
+      "above"
+    ],
+    "question": "緑は黄の上にあるか。",
+    "answer": "YES",
+    "objects": [
+      {
+        "color": "red",
+        "x": 1,
+        "y": 4
+      },
+      {
+        "color": "blue",
+        "x": 5,
+        "y": 2
+      },
+      {
+        "color": "green",
+        "x": 2,
+        "y": 0
+      },
+      {
+        "color": "gold",
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          1,
+          4
+        ]
+      ],
+      "blue": [
+        [
+          5,
+          2
+        ]
+      ],
+      "green": [
+        [
+          2,
+          0
+        ]
+      ],
+      "gold": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T05",
+    "family": "distance",
+    "spec": [
+      "red",
+      "nearest"
+    ],
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "answer": "BLUE",
+    "objects": [
+      {
+        "color": "red",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "color": "blue",
+        "x": 2,
+        "y": 4
+      },
+      {
+        "color": "green",
+        "x": 5,
+        "y": 2
+      },
+      {
+        "color": "gold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          2,
+          2
+        ]
+      ],
+      "blue": [
+        [
+          2,
+          4
+        ]
+      ],
+      "green": [
+        [
+          5,
+          2
+        ]
+      ],
+      "gold": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T06",
+    "family": "distance",
+    "spec": [
+      "red",
+      "nearest"
+    ],
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "answer": "GOLD",
+    "objects": [
+      {
+        "color": "red",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "color": "blue",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "color": "green",
+        "x": 5,
+        "y": 5
+      },
+      {
+        "color": "gold",
+        "x": 3,
+        "y": 2
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          4,
+          1
+        ]
+      ],
+      "blue": [
+        [
+          1,
+          1
+        ]
+      ],
+      "green": [
+        [
+          5,
+          5
+        ]
+      ],
+      "gold": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T07",
+    "family": "region",
+    "spec": [
+      "red",
+      "blue",
+      "same_region"
+    ],
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "answer": "YES",
+    "objects": [
+      {
+        "color": "red",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "color": "blue",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "color": "green",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "color": "gold",
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          0,
+          0
+        ]
+      ],
+      "blue": [
+        [
+          2,
+          2
+        ]
+      ],
+      "green": [
+        [
+          4,
+          1
+        ]
+      ],
+      "gold": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T08",
+    "family": "region",
+    "spec": [
+      "red",
+      "blue",
+      "same_region"
+    ],
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "answer": "NO",
+    "objects": [
+      {
+        "color": "red",
+        "x": 3,
+        "y": 0
+      },
+      {
+        "color": "blue",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "color": "green",
+        "x": 4,
+        "y": 5
+      },
+      {
+        "color": "gold",
+        "x": 0,
+        "y": 4
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          3,
+          0
+        ]
+      ],
+      "blue": [
+        [
+          2,
+          1
+        ]
+      ],
+      "green": [
+        [
+          4,
+          5
+        ]
+      ],
+      "gold": [
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T09",
+    "family": "temporal",
+    "spec": [
+      "red",
+      "blue",
+      "toward",
+      [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    ],
+    "question": "赤は時間経過で青へ近づいたか。",
+    "answer": "YES",
+    "objects": [
+      {
+        "color": "red",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "color": "blue",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "color": "green",
+        "x": 2,
+        "y": 4
+      },
+      {
+        "color": "gold",
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "blue": [
+        [
+          4,
+          1
+        ]
+      ],
+      "green": [
+        [
+          2,
+          4
+        ]
+      ],
+      "gold": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T10",
+    "family": "temporal",
+    "spec": [
+      "red",
+      "blue",
+      "toward",
+      [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    ],
+    "question": "赤は時間経過で青へ近づいたか。",
+    "answer": "NO",
+    "objects": [
+      {
+        "color": "red",
+        "x": 4,
+        "y": 4
+      },
+      {
+        "color": "blue",
+        "x": 1,
+        "y": 4
+      },
+      {
+        "color": "green",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "color": "gold",
+        "x": 5,
+        "y": 0
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "blue": [
+        [
+          1,
+          4
+        ]
+      ],
+      "green": [
+        [
+          2,
+          1
+        ]
+      ],
+      "gold": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T11",
+    "family": "composition",
+    "spec": [
+      "red",
+      "blue",
+      "green",
+      "x",
+      "asc"
+    ],
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "answer": "YES",
+    "objects": [
+      {
+        "color": "red",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "color": "blue",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "color": "green",
+        "x": 5,
+        "y": 1
+      },
+      {
+        "color": "gold",
+        "x": 0,
+        "y": 5
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          1,
+          1
+        ]
+      ],
+      "blue": [
+        [
+          4,
+          1
+        ]
+      ],
+      "green": [
+        [
+          5,
+          1
+        ]
+      ],
+      "gold": [
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  },
+  {
+    "task_id": "T12",
+    "family": "composition",
+    "spec": [
+      "red",
+      "blue",
+      "green",
+      "x",
+      "asc"
+    ],
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "answer": "NO",
+    "objects": [
+      {
+        "color": "red",
+        "x": 4,
+        "y": 3
+      },
+      {
+        "color": "blue",
+        "x": 2,
+        "y": 3
+      },
+      {
+        "color": "green",
+        "x": 1,
+        "y": 3
+      },
+      {
+        "color": "gold",
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "trace": {
+      "red": [
+        [
+          4,
+          3
+        ]
+      ],
+      "blue": [
+        [
+          2,
+          3
+        ]
+      ],
+      "green": [
+        [
+          1,
+          3
+        ]
+      ],
+      "gold": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    "notes": "coordinate-only visual state"
+  }
+]

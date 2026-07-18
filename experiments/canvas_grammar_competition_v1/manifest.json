@@ -1,0 +1,109 @@
+{
+  "experiment_id": "canvas_grammar_competition_v1",
+  "date": "2026-07-18",
+  "status": "design_scaffold_only",
+  "result_files_created": false,
+  "description": "Fixed scaffold for comparing visual canvas grammar families under separated designer/evaluator roles and no text inside core-test canvases.",
+  "grammar_families": [
+    {
+      "id": "distance_centered",
+      "name": "Distance-centered",
+      "primary_signal": "distances, proximities, attraction/repulsion, radial position, or metric neighborhoods"
+    },
+    {
+      "id": "containment_region_centered",
+      "name": "Containment/region-centered",
+      "primary_signal": "regions, boundaries, nesting, overlap, adjacency, or inclusion/exclusion"
+    },
+    {
+      "id": "time_axis_centered",
+      "name": "Time-axis-centered",
+      "primary_signal": "ordered axes, temporal lanes, before/after relations, rhythm, recurrence, or event trajectories"
+    },
+    {
+      "id": "object_block_centered",
+      "name": "Object-block-centered",
+      "primary_signal": "discrete blocks, tokens, stacks, pointers, links, slots, or manipulable object relations"
+    },
+    {
+      "id": "color_field_density_centered",
+      "name": "Color-field/density-centered",
+      "primary_signal": "color fields, gradients, density, opacity, saturation, texture, or spatial intensity"
+    },
+    {
+      "id": "abacus_discrete_state_centered",
+      "name": "Abacus/discrete-state-centered",
+      "primary_signal": "countable marks, bead positions, binary or multistate toggles, registers, counters, or finite-state encodings"
+    }
+  ],
+  "role_separation": {
+    "designer_evaluator_separated": true,
+    "designer_outputs": [
+      "public_grammar_specification",
+      "canvas_set",
+      "intervention_set",
+      "expansion_set",
+      "shuffle_set",
+      "optional_private_design_notes"
+    ],
+    "evaluator_inputs": [
+      "public_grammar_specification",
+      "canvas",
+      "task_prompt",
+      "condition_evaluation_instruction"
+    ],
+    "withheld_from_evaluator": [
+      "private_design_notes",
+      "hidden_rationale",
+      "source_chat_history",
+      "designer_side_explanations"
+    ],
+    "same_actor_may_design_and_evaluate_same_canvas": false
+  },
+  "core_canvas_constraints": {
+    "text_inside_canvas_allowed": false,
+    "allowed_inside_canvas": [
+      "shapes",
+      "positions",
+      "lines",
+      "arrows",
+      "borders",
+      "icons",
+      "marks",
+      "colors",
+      "opacity",
+      "texture",
+      "repeated_units",
+      "numeric_free_symbolic_glyphs"
+    ],
+    "forbidden_inside_canvas": [
+      "natural_language_words",
+      "sentences",
+      "letter_labels",
+      "acronym_labels",
+      "variable_names",
+      "task_entity_names",
+      "textual_captions",
+      "embedded_instructions",
+      "answer_text",
+      "prompt_fragments"
+    ],
+    "text_bearing_canvas_policy": "excluded_from_core_score; auxiliary_analysis_only"
+  },
+  "evaluation_axes": {
+    "local_update": "correctly update only affected represented state while retaining unrelated information",
+    "intervention": "targeted edits produce expected answer changes with localized effects",
+    "expansion": "grammar remains readable and usable as task size increases without adding text inside canvases",
+    "shuffle_sensitivity": "preserve meaning under relation-preserving shuffles and detect relation-breaking shuffles",
+    "leakage_resistance": "performance depends on canvas grammar rather than hidden textual hints, task memorization, prompt leakage, or private notes"
+  },
+  "minimal_protocol": [
+    "register_grammar_family_and_public_specification",
+    "generate_fixed_task_canvases_without_text_inside_canvas",
+    "generate_matched_interventions_expansions_and_shuffles",
+    "assign_evaluators_who_did_not_design_the_canvases",
+    "score_responses_against_predeclared_expected_effects",
+    "report_per_axis_results_by_grammar_family_with_auxiliary_conditions_separated"
+  ],
+  "claim_limit": "This scaffold compares external canvas grammars as functional communication systems and does not claim direct access to hidden model states, attention, or internal representations."
+}

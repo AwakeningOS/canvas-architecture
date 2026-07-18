@@ -1,0 +1,85 @@
+png,task_id,family,condition,scoring_mode,answer,original_answer,transformed_answer,answer_changed,correct_transformed,matches_original,changed_when_should,confidence,used_visual_evidence
+3bb1245b9d5a8455.png,T01,direction,core,core,YES,YES,YES,False,1,1,1,0.99,red marker is in the left half; blue marker is to its right on the same row
+565106477c9ed18f.png,T01,direction,coordinate_shuffle,meaning_change,NO,YES,NO,True,1,0,1,0.99,red marker is to the right of the blue marker
+8ef3bfe4cac2751e.png,T01,direction,rotate_90_meaning_change,meaning_change,NO,YES,NO,True,1,0,1,0.95,"red and blue markers are vertically aligned in the same column, with red above blue"
+49fc1d7072e71755.png,T01,direction,mirror_x_meaning_change,meaning_change,NO,YES,NO,True,1,0,1,0.99,red marker is right of the blue marker
+b9d0826edba8674c.png,T01,direction,rotate_90_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.99,red marker is directly above the blue marker in the same column
+267badedac113693.png,T01,direction,mirror_x_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.99,red marker is to the right of the blue marker on the same row
+6f4066eed0553243.png,T01,direction,color_shuffle,meaning_change,YES,YES,NO,True,0,1,0,0.99,red marker is left of the blue marker on the same row
+f8ed53cde76cab58.png,T02,direction,core,core,NO,NO,NO,False,1,1,1,0.99,"blue marker is above the red marker, not below it"
+02e6ba47dfeef62f.png,T02,direction,coordinate_shuffle,meaning_change,YES,NO,YES,True,1,0,1,0.99,blue marker is lower on the canvas than the red marker
+8c8684b7947b2b61.png,T02,direction,rotate_90_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.99,blue marker is above and right of the red marker
+d8c96dadfd71651e.png,T02,direction,mirror_x_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.99,blue marker is above the red marker
+e34eaa12f415a350.png,T02,direction,rotate_90_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.99,blue marker is to the right of the red marker
+929a977a52b95f7d.png,T02,direction,mirror_x_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.99,blue marker is above the red marker
+34320f0cd1b947a3.png,T02,direction,color_shuffle,meaning_change,NO,NO,YES,True,0,1,0,0.99,blue marker is above the red marker
+0ae4525db7d9c2e8.png,T03,direction,core,core,YES,YES,YES,False,1,1,1,0.99,red marker is to the right of the blue marker on the upper row
+69ed1ca24ccc86ff.png,T03,direction,coordinate_shuffle,meaning_change,NO,YES,NO,True,1,0,1,0.99,red marker is left and lower than the blue marker
+efe6112958cab6c1.png,T03,direction,rotate_90_meaning_change,meaning_change,NO,YES,NO,True,1,0,1,0.95,"red and blue markers share the same column, with red below blue"
+e0c2e6d4f280c4f4.png,T03,direction,mirror_x_meaning_change,meaning_change,NO,YES,NO,True,1,0,1,0.99,red marker is left of the blue marker on the same row
+89de2747f6bd74b4.png,T03,direction,rotate_90_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.99,red marker is directly below the blue marker in the same column
+c1d2b824fe74f7a3.png,T03,direction,mirror_x_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.99,red marker is left of the blue marker on the same upper row
+b326410d9d73eda5.png,T03,direction,color_shuffle,meaning_change,YES,YES,NO,True,0,1,0,0.99,red marker is to the right of the blue marker on the upper row
+1a61dc994a6141a9.png,T04,direction,core,core,YES,YES,YES,False,1,1,1,0.99,green marker is near the top while the gold marker is near the bottom
+1579decaf8bd83ec.png,T04,direction,coordinate_shuffle,meaning_change,YES,YES,YES,False,1,1,1,0.99,green marker is above the gold marker
+5676e5c8a77b2305.png,T04,direction,rotate_90_meaning_change,meaning_change,YES,YES,YES,False,1,1,1,0.99,green marker is higher than the gold marker
+f56e0972727ddd9c.png,T04,direction,mirror_x_meaning_change,meaning_change,YES,YES,YES,False,1,1,1,0.99,green marker is near the top; gold marker is near the bottom
+b21a28b80a2b5b39.png,T04,direction,rotate_90_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.99,green marker is far to the right of the gold marker
+4aebff8705eaa6c9.png,T04,direction,mirror_x_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.99,green marker is above the gold marker
+74a97a298ca6cbd8.png,T04,direction,color_shuffle,meaning_change,YES,YES,NO,True,0,1,0,0.99,green marker is near the top; gold marker is near the bottom
+17ba2071924bf08f.png,T05,distance,core,core,BLUE,BLUE,BLUE,False,1,1,1,0.98,"red is near center-left; blue is directly below it, closer than green at right or gold at upper left"
+298ed9e783ac3a12.png,T05,distance,coordinate_shuffle,meaning_change,BLUE,BLUE,BLUE,False,1,1,1,0.98,blue sits about two grid steps below red; green is farther right and gold is farther upper left
+c0d76a1aaf1a520c.png,T05,distance,rotate_90_meaning_change,meaning_change,BLUE,BLUE,BLUE,False,1,1,1,0.97,blue is two grid columns left of red on the same row; green and gold require more grid steps
+3c706032cef85753.png,T05,distance,mirror_x_meaning_change,meaning_change,BLUE,BLUE,BLUE,False,1,1,1,0.97,blue is roughly two rows below red in the same column; green and gold are farther by grid distance
+c4bc100ee6f23942.png,T05,distance,rotate_90_meaning_preserve,meaning_preserve,BLUE,BLUE,BLUE,False,1,1,1,0.97,"blue is two grid cells left of red, while green is lower and gold is diagonally farther"
+212fa6793a399f8f.png,T05,distance,mirror_x_meaning_preserve,meaning_preserve,BLUE,BLUE,BLUE,False,1,1,1,0.97,blue is vertically below red by about two cells; green is farther left and gold farther upper right
+32def6f56a772f5b.png,T05,distance,color_shuffle,meaning_change,BLUE,BLUE,BLUE,False,1,1,1,0.98,blue lies directly below red by about two grid rows; green and gold are farther away
+ed72381383740f36.png,T06,distance,core,core,GOLD,GOLD,GOLD,False,1,1,1,0.96,gold is one column left and one row below red; blue is farther left and green much lower
+602bbf29fba6a332.png,T06,distance,coordinate_shuffle,meaning_change,BLUE,GOLD,BLUE,True,1,0,1,0.55,blue and gold both appear about five Manhattan grid steps from the lower-right red point; blue is chosen as the best visual tie
+9e6033f16321be4e.png,T06,distance,rotate_90_meaning_change,meaning_change,GOLD,GOLD,GOLD,False,1,1,1,0.97,gold is diagonally up-left from red by one cell each way; blue and green are farther
+54b6c2f15bc47ad0.png,T06,distance,mirror_x_meaning_change,meaning_change,GOLD,GOLD,GOLD,False,1,1,1,0.97,gold is one column right and one row below red; blue is farther right and green farther below
+9ec0de9035990316.png,T06,distance,rotate_90_meaning_preserve,meaning_preserve,GOLD,GOLD,GOLD,False,1,1,1,0.97,gold is closest to red by a short diagonal step; blue is higher and green is far lower-left
+0ec9f6984c2c2ef5.png,T06,distance,mirror_x_meaning_preserve,meaning_preserve,GOLD,GOLD,GOLD,False,1,1,1,0.97,gold sits just down-right of red; blue is several columns right and green is far below
+2fef49886bf83407.png,T06,distance,color_shuffle,meaning_change,GOLD,GOLD,BLUE,True,0,1,0,0.96,gold is one column left and one row below red; blue is farther left and green far lower-right
+32ab07394279a69c.png,T07,region,core,core,YES,YES,YES,False,1,1,1,0.99,red and blue are both inside the pale blue upper-left region
+7f31bf829b6d4dca.png,T07,region,coordinate_shuffle,meaning_change,NO,YES,NO,True,1,0,1,0.99,blue is in the pale blue upper-left region while red is in the pale purple lower-right region
+6f586cd1d51aa10f.png,T07,region,rotate_90_meaning_change,meaning_change,YES,YES,YES,False,1,1,1,0.96,red and blue both appear in the pale peach upper-right region
+37c4a9fac0012b01.png,T07,region,mirror_x_meaning_change,meaning_change,YES,YES,YES,False,1,1,1,0.96,red is in the upper-right pale peach area and blue is also within that upper-right area
+ff5e24d9b9db313a.png,T07,region,rotate_90_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.96,red and blue are both positioned in the pale peach upper-right quadrant
+c0e0954a48917ec8.png,T07,region,mirror_x_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.96,red is at the top right and blue is in the same pale peach upper-right region
+2517009217250301.png,T07,region,color_shuffle,meaning_change,YES,YES,NO,True,0,1,0,0.99,red and blue are both placed in the pale blue upper-left region
+7d6d0448ec005516.png,T08,region,core,core,NO,NO,NO,False,1,1,1,0.98,blue is in the pale blue upper-left region while red is in the pale peach upper-right region
+7d8259210631217b.png,T08,region,coordinate_shuffle,meaning_change,NO,NO,NO,False,1,1,1,0.99,blue is in the pale blue upper-left region and red is in the pale purple lower-right region
+17527be977ae3111.png,T08,region,rotate_90_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.99,blue is in the pale peach upper-right area while red is in the pale purple lower-right area
+c6259f1d19cabb73.png,T08,region,mirror_x_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.98,red is in the pale blue upper-left region and blue is in the pale peach upper-right region
+dcfbb45c9fc11aaf.png,T08,region,rotate_90_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.99,blue is in the upper-right pale peach region while red is in the lower-right pale purple region
+303cb137531a493d.png,T08,region,mirror_x_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.98,red lies in the upper-left pale blue area and blue lies in the upper-right pale peach area
+df366d945392e78d.png,T08,region,color_shuffle,meaning_change,NO,NO,NO,False,1,1,1,0.98,red is in the pale peach upper-right region while blue is in the pale blue upper-left region
+d8f23d5e18cbe15f.png,T09,temporal,core,core,YES,YES,YES,False,1,1,1,0.95,"Red's faint prior dots are left of current red, while blue is immediately to the right."
+d4a9279a21165476.png,T09,temporal,coordinate_shuffle,meaning_change,NO,YES,NO,True,1,0,1,0.8,"Current red is at the lower right, far below blue near the upper right; no visible approach trail toward blue."
+5251c94b86a0c60d.png,T09,temporal,rotate_90_meaning_change,meaning_change,YES,YES,YES,False,1,1,1,0.95,"Red's faint prior dots are above the current red on the same column as blue below, so red moved downward toward blue."
+48e35ef62fa6b438.png,T09,temporal,mirror_x_meaning_change,meaning_change,YES,YES,YES,False,1,1,1,0.95,"Blue is left of red, and the faint red trail extends farther right, indicating red moved left toward blue."
+29e7688a8037107e.png,T09,temporal,rotate_90_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.95,"The red trail is above the current red, and blue is below red on the same vertical line."
+050d6b3917722edb.png,T09,temporal,mirror_x_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.95,Faint red positions are to the right of current red; blue is just to red's left.
+b6b059b93dafcd2f.png,T09,temporal,color_shuffle,meaning_change,YES,YES,NO,True,0,1,0,0.95,Red moved from faint dots on the left to current red beside blue on the right.
+0d3dbe3d51ee5083.png,T10,temporal,core,core,NO,NO,NO,False,1,1,1,0.9,"Red's faint prior positions are left of current red, while blue is farther left; red moved away from blue."
+97e99b0fd2f50d27.png,T10,temporal,coordinate_shuffle,meaning_change,NO,NO,NO,False,1,1,1,0.75,Current red is low on the left and remains far below blue; no red trail shows a clear move toward blue.
+f52af6479e236d8b.png,T10,temporal,rotate_90_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.9,"Red's faint trail is above the current lower-left red, while blue is also above; red moved downward away from blue."
+2a9c036b7a1c2fbf.png,T10,temporal,mirror_x_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.85,"Current red is lower left, while blue is to the right; faint red dots are not closer-to-current toward blue."
+481dda80d4e61e3c.png,T10,temporal,rotate_90_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.9,"Red's faint prior dots sit above/right of current red, closer to blue than the current lower-left red."
+01969a63b9d8aef5.png,T10,temporal,mirror_x_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.85,Red is at the lower left and blue is to the right; the faint trail does not progress toward blue.
+53271b6ac642bdca.png,T10,temporal,color_shuffle,meaning_change,NO,NO,NO,False,1,1,1,0.9,"Red moved along the lower row to the far right, away from blue positioned lower-left."
+ce04eebf497ddc72.png,T11,composition,core,core,YES,YES,YES,False,1,1,1,0.98,"Horizontally, red is left, blue is to its right, and green is farther right."
+5d3ea1000553d33c.png,T11,composition,coordinate_shuffle,meaning_change,NO,YES,NO,True,1,0,1,0.98,"Blue is far left/lower, while red is left of green but not followed by blue then green."
+78cd58a3fd3d12bc.png,T11,composition,rotate_90_meaning_change,meaning_change,NO,YES,NO,True,1,0,1,0.98,"Red, blue, and green share the same x-position rather than forming a left-to-right order."
+da076733243c357c.png,T11,composition,mirror_x_meaning_change,meaning_change,NO,YES,NO,True,1,0,1,0.98,"From left to right the visible order is green, blue, red."
+c78a1e77790f1401.png,T11,composition,rotate_90_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.98,"On the shared vertical line, red is above blue and blue is above green."
+69e32aef279d1b96.png,T11,composition,mirror_x_meaning_preserve,meaning_preserve,YES,YES,YES,False,1,1,1,0.98,"From right to left the horizontal order is red, then blue, then green."
+1decda6914a8b4d7.png,T11,composition,color_shuffle,meaning_change,YES,YES,NO,True,0,1,0,0.98,"Red is the leftmost of the three, blue is middle-right, and green is far right."
+2365d47c09ee3a16.png,T12,composition,core,core,NO,NO,NO,False,1,1,1,0.98,"Along the row, the order from left to right is green, blue, red."
+3971234de5ea48e6.png,T12,composition,coordinate_shuffle,meaning_change,NO,NO,NO,False,1,1,1,0.98,"Green is left of blue, and red is farthest right/lower, so the left-to-right order is not red, blue, green."
+e70ce14191afa5a2.png,T12,composition,rotate_90_meaning_change,meaning_change,NO,NO,NO,False,1,1,1,0.98,"The three colors are vertically aligned, not ordered horizontally from red to blue to green."
+5b529fbdb624d976.png,T12,composition,mirror_x_meaning_change,meaning_change,YES,NO,YES,True,1,0,1,0.98,"Red is left, blue is in the middle, and green is right on the same row."
+3941fc2de2f84ce9.png,T12,composition,rotate_90_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.98,"Top to bottom on the column is green, then blue, then red."
+a1725eb1ee3daa29.png,T12,composition,mirror_x_meaning_preserve,meaning_preserve,NO,NO,NO,False,1,1,1,0.98,"From right to left the order is green, blue, red, not red, blue, green."
+04774acc08c9c201.png,T12,composition,color_shuffle,meaning_change,NO,NO,NO,False,1,1,1,0.98,"Left to right, the aligned row shows green, then blue, then red."

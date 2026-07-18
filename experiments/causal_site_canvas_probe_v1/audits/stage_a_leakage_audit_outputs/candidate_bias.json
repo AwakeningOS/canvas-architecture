@@ -1,0 +1,22 @@
+{
+  "stage_a_scout/results/answer_key.json": {
+    "cause_counts": {
+      "C1": 2,
+      "C2": 3
+    },
+    "action_counts": {
+      "A1": 2,
+      "A2": 3
+    }
+  },
+  "stage_a_scout_symbolic/results/answer_key.json": {
+    "cause_counts": {
+      "C1": 2,
+      "C2": 3
+    },
+    "action_counts": {
+      "A1": 2,
+      "A2": 3
+    }
+  }
+}

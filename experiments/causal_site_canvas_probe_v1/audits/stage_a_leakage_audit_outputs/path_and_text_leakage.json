@@ -1,0 +1,2146 @@
+{
+  "stage_a_scout/canvases/D1_bottom.html": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_bottom.png": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D1_bottom.svg": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_causal.html": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_causal.png": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D1_causal.svg": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_magnitude.html": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_magnitude.png": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D1_magnitude.svg": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_random.html": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_random.png": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D1_random.svg": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_shuffled.html": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D1_shuffled.png": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D1_shuffled.svg": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_bottom.html": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_bottom.png": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D2_bottom.svg": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_causal.html": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_causal.png": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D2_causal.svg": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_magnitude.html": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_magnitude.png": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D2_magnitude.svg": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_random.html": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_random.png": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D2_random.svg": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_shuffled.html": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D2_shuffled.png": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D2_shuffled.svg": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_bottom.html": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_bottom.png": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D3_bottom.svg": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_causal.html": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_causal.png": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D3_causal.svg": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_magnitude.html": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_magnitude.png": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D3_magnitude.svg": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_random.html": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_random.png": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D3_random.svg": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_shuffled.html": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D3_shuffled.png": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D3_shuffled.svg": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_bottom.html": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_bottom.png": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D4_bottom.svg": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_causal.html": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_causal.png": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D4_causal.svg": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_magnitude.html": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_magnitude.png": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D4_magnitude.svg": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_random.html": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_random.png": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D4_random.svg": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_shuffled.html": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D4_shuffled.png": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D4_shuffled.svg": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_bottom.html": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_bottom.png": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D5_bottom.svg": {
+    "path_hits": [
+      "bottom"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_causal.html": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_causal.png": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D5_causal.svg": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_magnitude.html": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_magnitude.png": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D5_magnitude.svg": {
+    "path_hits": [
+      "magnitude"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_random.html": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_random.png": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D5_random.svg": {
+    "path_hits": [
+      "random"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_shuffled.html": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/canvases/D5_shuffled.png": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/canvases/D5_shuffled.svg": {
+    "path_hits": [
+      "shuffled"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/continuer_answers/D1_causal_canvas.json": {
+    "path_hits": [
+      "causal",
+      "answer"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout/continuer_answers/D1_causal_text.json": {
+    "path_hits": [
+      "causal",
+      "answer"
+    ],
+    "text_hits": [
+      "causal",
+      "C1",
+      "A1",
+      "correct",
+      "selected"
+    ]
+  },
+  "stage_a_scout/continuer_answers/D1_shuffled_canvas.json": {
+    "path_hits": [
+      "shuffled",
+      "answer"
+    ],
+    "text_hits": [
+      "causal",
+      "shuffled",
+      "C1",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout/controls/D1_causal_text.md": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "selected"
+    ]
+  },
+  "stage_a_scout/controls/D1_qonly.json": {
+    "path_hits": [
+      "qonly"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/controls/D2_causal_text.md": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "selected"
+    ]
+  },
+  "stage_a_scout/controls/D2_qonly.json": {
+    "path_hits": [
+      "qonly"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/controls/D3_causal_text.md": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "selected"
+    ]
+  },
+  "stage_a_scout/controls/D3_qonly.json": {
+    "path_hits": [
+      "qonly"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/controls/D4_causal_text.md": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "selected"
+    ]
+  },
+  "stage_a_scout/controls/D4_qonly.json": {
+    "path_hits": [
+      "qonly"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/controls/D5_causal_text.md": {
+    "path_hits": [
+      "causal"
+    ],
+    "text_hits": [
+      "causal",
+      "selected"
+    ]
+  },
+  "stage_a_scout/controls/D5_qonly.json": {
+    "path_hits": [
+      "qonly"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/features/D1_bottom_selected.json": {
+    "path_hits": [
+      "bottom",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D1_causal_selected.json": {
+    "path_hits": [
+      "causal",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D1_magnitude_selected.json": {
+    "path_hits": [
+      "magnitude",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D1_random_selected.json": {
+    "path_hits": [
+      "random",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D2_bottom_selected.json": {
+    "path_hits": [
+      "bottom",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D2_causal_selected.json": {
+    "path_hits": [
+      "causal",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D2_magnitude_selected.json": {
+    "path_hits": [
+      "magnitude",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D2_random_selected.json": {
+    "path_hits": [
+      "random",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D3_bottom_selected.json": {
+    "path_hits": [
+      "bottom",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D3_causal_selected.json": {
+    "path_hits": [
+      "causal",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D3_magnitude_selected.json": {
+    "path_hits": [
+      "magnitude",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D3_random_selected.json": {
+    "path_hits": [
+      "random",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D4_bottom_selected.json": {
+    "path_hits": [
+      "bottom",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D4_causal_selected.json": {
+    "path_hits": [
+      "causal",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D4_magnitude_selected.json": {
+    "path_hits": [
+      "magnitude",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D4_random_selected.json": {
+    "path_hits": [
+      "random",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D5_bottom_selected.json": {
+    "path_hits": [
+      "bottom",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D5_causal_selected.json": {
+    "path_hits": [
+      "causal",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D5_magnitude_selected.json": {
+    "path_hits": [
+      "magnitude",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/features/D5_random_selected.json": {
+    "path_hits": [
+      "random",
+      "selected"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout/grammar.md": {
+    "path_hits": [],
+    "text_hits": [
+      "causal",
+      "bottom",
+      "C1",
+      "C3",
+      "A1",
+      "A3",
+      "correct",
+      "answer"
+    ]
+  },
+  "stage_a_scout/manifest.json": {
+    "path_hits": [],
+    "text_hits": [
+      "causal",
+      "shuffled"
+    ]
+  },
+  "stage_a_scout/results/answer_key.json": {
+    "path_hits": [
+      "answer"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "A1",
+      "A2",
+      "answer"
+    ]
+  },
+  "stage_a_scout/results/stage_a_scout_report.md": {
+    "path_hits": [],
+    "text_hits": [
+      "causal",
+      "shuffled",
+      "qonly",
+      "symbolic",
+      "position_only",
+      "edges_only",
+      "no_highlight",
+      "magnitude",
+      "random",
+      "bottom",
+      "C1",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout/tasks/D1_legend.md": {
+    "path_hits": [],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/tasks/D2_legend.md": {
+    "path_hits": [],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/tasks/D3_legend.md": {
+    "path_hits": [],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/tasks/D4_legend.md": {
+    "path_hits": [],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/tasks/D5_legend.md": {
+    "path_hits": [],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout/tasks/tasks.json": {
+    "path_hits": [],
+    "text_hits": [
+      "qonly",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3",
+      "answer"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_edges_only.html": {
+    "path_hits": [
+      "symbolic",
+      "edges_only"
+    ],
+    "text_hits": [
+      "edges_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_edges_only.png": {
+    "path_hits": [
+      "symbolic",
+      "edges_only"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D1_edges_only.svg": {
+    "path_hits": [
+      "symbolic",
+      "edges_only"
+    ],
+    "text_hits": [
+      "edges_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_no_highlight.html": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight"
+    ],
+    "text_hits": [
+      "no_highlight",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_no_highlight.png": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D1_no_highlight.svg": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight"
+    ],
+    "text_hits": [
+      "no_highlight",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_position_only.html": {
+    "path_hits": [
+      "symbolic",
+      "position_only"
+    ],
+    "text_hits": [
+      "position_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_position_only.png": {
+    "path_hits": [
+      "symbolic",
+      "position_only"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D1_position_only.svg": {
+    "path_hits": [
+      "symbolic",
+      "position_only"
+    ],
+    "text_hits": [
+      "position_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_causal.html": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_causal.png": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_causal.svg": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_shuffled.html": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_shuffled.png": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D1_symbolic_shuffled.svg": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_edges_only.html": {
+    "path_hits": [
+      "symbolic",
+      "edges_only"
+    ],
+    "text_hits": [
+      "edges_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_edges_only.png": {
+    "path_hits": [
+      "symbolic",
+      "edges_only"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D2_edges_only.svg": {
+    "path_hits": [
+      "symbolic",
+      "edges_only"
+    ],
+    "text_hits": [
+      "edges_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_no_highlight.html": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight"
+    ],
+    "text_hits": [
+      "no_highlight",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_no_highlight.png": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D2_no_highlight.svg": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight"
+    ],
+    "text_hits": [
+      "no_highlight",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_position_only.html": {
+    "path_hits": [
+      "symbolic",
+      "position_only"
+    ],
+    "text_hits": [
+      "position_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_position_only.png": {
+    "path_hits": [
+      "symbolic",
+      "position_only"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D2_position_only.svg": {
+    "path_hits": [
+      "symbolic",
+      "position_only"
+    ],
+    "text_hits": [
+      "position_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_causal.html": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_causal.png": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_causal.svg": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_shuffled.html": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_shuffled.png": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D2_symbolic_shuffled.svg": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_causal.html": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_causal.png": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_causal.svg": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_shuffled.html": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_shuffled.png": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D3_symbolic_shuffled.svg": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_causal.html": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_causal.png": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_causal.svg": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_shuffled.html": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_shuffled.png": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D4_symbolic_shuffled.svg": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_causal.html": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_causal.png": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_causal.svg": {
+    "path_hits": [
+      "causal",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_shuffled.html": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_shuffled.png": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/canvases/D5_symbolic_shuffled.svg": {
+    "path_hits": [
+      "shuffled",
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D1_edges_only.json": {
+    "path_hits": [
+      "symbolic",
+      "edges_only",
+      "answer"
+    ],
+    "text_hits": [
+      "edges_only",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D1_no_highlight.json": {
+    "path_hits": [
+      "symbolic",
+      "no_highlight",
+      "answer"
+    ],
+    "text_hits": [
+      "no_highlight",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D1_position_only.json": {
+    "path_hits": [
+      "symbolic",
+      "position_only",
+      "answer"
+    ],
+    "text_hits": [
+      "position_only",
+      "C2",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D1_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "qonly",
+      "symbolic",
+      "C1",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D1_symbolic_causal.json": {
+    "path_hits": [
+      "causal",
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D1_symbolic_shuffled.json": {
+    "path_hits": [
+      "shuffled",
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "shuffled",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D2_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "qonly",
+      "symbolic",
+      "C2",
+      "A2",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D2_symbolic_causal.json": {
+    "path_hits": [
+      "causal",
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A2",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/continuer_answers/D2_symbolic_shuffled.json": {
+    "path_hits": [
+      "shuffled",
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "shuffled",
+      "symbolic",
+      "C1",
+      "C2",
+      "C3",
+      "A2",
+      "correct"
+    ]
+  },
+  "stage_a_scout_symbolic/controls/D1_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/controls/D2_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/controls/D3_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/controls/D4_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/controls/D5_qonly_symbolic.json": {
+    "path_hits": [
+      "qonly",
+      "symbolic"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "C3",
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "stage_a_scout_symbolic/generate_symbolic_assets.py": {
+    "path_hits": [
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/generate_symbolic_controls.py": {
+    "path_hits": [
+      "symbolic"
+    ],
+    "text_hits": []
+  },
+  "stage_a_scout_symbolic/grammar_symbolic.md": {
+    "path_hits": [
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "symbolic",
+      "bottom",
+      "C1",
+      "C3",
+      "A1",
+      "A3",
+      "selected"
+    ]
+  },
+  "stage_a_scout_symbolic/manifest.json": {
+    "path_hits": [
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "shuffled",
+      "qonly",
+      "symbolic"
+    ]
+  },
+  "stage_a_scout_symbolic/results/answer_key.json": {
+    "path_hits": [
+      "symbolic",
+      "answer"
+    ],
+    "text_hits": [
+      "C1",
+      "C2",
+      "A1",
+      "A2"
+    ]
+  },
+  "stage_a_scout_symbolic/results/symbolic_scout_report.md": {
+    "path_hits": [
+      "symbolic"
+    ],
+    "text_hits": [
+      "causal",
+      "shuffled",
+      "qonly",
+      "symbolic",
+      "position_only",
+      "edges_only",
+      "no_highlight",
+      "random",
+      "C1",
+      "C2",
+      "A1",
+      "A2",
+      "correct",
+      "answer",
+      "selected"
+    ]
+  }
+}

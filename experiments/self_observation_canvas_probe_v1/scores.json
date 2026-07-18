@@ -1,0 +1,80 @@
+{
+  "experiment_id": "self_observation_canvas_probe_v1",
+  "status": "completed_partial_run",
+  "scores": [
+    {
+      "task": "task1_cooling_cause",
+      "condition": "C1",
+      "canvas": "canvases/task1/thinker_A.png",
+      "continuers": 2,
+      "restart_questions_correct": 8,
+      "restart_questions_total": 8,
+      "continuer_agreement": "high",
+      "statefulness": {
+        "multiple_candidates": true,
+        "uncertainty": true,
+        "next_operation": true,
+        "not_final_answer_only": true
+      },
+      "notes": "Both continuers recovered flow/filter as strongest branch, flow remeasurement as next check, and meter/software as weaker alternatives."
+    },
+    {
+      "task": "task2_schedule_plan",
+      "condition": "C1",
+      "canvas": "canvases/task2/thinker_A.png",
+      "continuers": 2,
+      "restart_questions_correct_estimate": 4,
+      "restart_questions_total": 8,
+      "continuer_agreement": "medium",
+      "statefulness": {
+        "multiple_constraints": true,
+        "uncertainty": true,
+        "next_operation": true,
+        "exact_schedule_recoverable": false
+      },
+      "notes": "Canvas conveyed bottleneck/risk but not enough exact timing. Initial tiny render caused invalid v0 answers; rerender answers improved readability but still missed exact schedule."
+    },
+    {
+      "task": "task3_inventory_update",
+      "condition": "C1",
+      "canvas": "canvases/task3/thinker_B.png",
+      "continuers": 2,
+      "restart_questions_correct": 8,
+      "restart_questions_total": 8,
+      "continuer_agreement": "high",
+      "statefulness": {
+        "intermediate_quantities": true,
+        "bottleneck": true,
+        "next_operation": true,
+        "not_final_answer_only": true
+      },
+      "notes": "Both continuers recovered usable, required, shortage, and remaining quantities."
+    },
+    {
+      "task": "task3_update",
+      "condition": "C1",
+      "canvas": "updates/task3_update_thinker_A.png",
+      "continuers": 1,
+      "update_questions_correct": 3,
+      "update_questions_total": 3,
+      "notes": "Updated continuer recovered Y shortage 14 and preserved X/Z surplus relationships."
+    },
+    {
+      "task": "task3_intervention_hide_Y_bottleneck",
+      "condition": "C1",
+      "canvas": "interventions/task3_hide_Y_bottleneck.png",
+      "continuers": 1,
+      "target_answer_changed": false,
+      "unrelated_answers_preserved": true,
+      "notes": "Hiding Y margin did not change the answer because visible usable/required numbers allowed recalculation. This is weak evidence for local intervention."
+    }
+  ],
+  "limitations": [
+    "Only one C1 canvas per task was completed, not three independent Thinkers per task.",
+    "C2 ordinary diagram and C3 short memo controls were scaffolded but not independently run.",
+    "Task3 first Thinker used update information too early; output was retained as update canvas.",
+    "Task2 initial continuer answers were confounded by tiny PNG rendering; rerendered answers are used for scoring.",
+    "Only one local intervention was performed."
+  ],
+  "final_judgment": "partial / exploratory positive, not a valid full CanvasArchitecture success"
+}

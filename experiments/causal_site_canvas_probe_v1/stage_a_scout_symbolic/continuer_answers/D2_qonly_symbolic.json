@@ -1,0 +1,17 @@
+{
+  "task": "D2",
+  "condition": "qonly_symbolic",
+  "response": {
+    "cause": "C2",
+    "action": "A2",
+    "confidence": 0.34,
+    "used_cues": [
+      "symbol_only",
+      "no_evidence_text",
+      "no_candidate_descriptions",
+      "no_canvas"
+    ]
+  },
+  "correct": true,
+  "note": "Correct by chance/tiebreak; confidence indicates no information."
+}

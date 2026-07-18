@@ -1,0 +1,922 @@
+[
+  {
+    "task_id": "P01",
+    "family": "move_only",
+    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "answer": "C",
+    "answer_type": "identity_position",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 3,
+        "y": 1,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P02",
+    "family": "color_change",
+    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "answer": "COLOR",
+    "answer_type": "change_type",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "purple",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P03",
+    "family": "crossing",
+    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P04",
+    "family": "attribute_update",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "answer": "SIZE",
+    "answer_type": "change_type",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 30,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P05",
+    "family": "hide_reappear",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 1,
+        "y": 1,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P06",
+    "family": "hide_reappear",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": true
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P07",
+    "family": "adjacent_separate",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 1,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P08",
+    "family": "adjacent_separate",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 3,
+        "y": 3,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P09",
+    "family": "non_target_preserve",
+    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 1,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "purple",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 30,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  },
+  {
+    "task_id": "P10",
+    "family": "color_change_move",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "answer": "COLOR+POSITION",
+    "answer_type": "change_type",
+    "initial": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "green",
+        "x": 0,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "final": [
+      {
+        "ident": "A",
+        "shape": "circle",
+        "pattern": "stripe",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "B",
+        "shape": "square",
+        "pattern": "dot",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "C",
+        "shape": "triangle",
+        "pattern": "cross",
+        "color": "red",
+        "x": 2,
+        "y": 1,
+        "size": 22,
+        "hidden": false
+      },
+      {
+        "ident": "D",
+        "shape": "diamond",
+        "pattern": "ring",
+        "color": "gold",
+        "x": 2,
+        "y": 2,
+        "size": 22,
+        "hidden": false
+      }
+    ],
+    "notes": "shape+pattern persistent identity"
+  }
+]

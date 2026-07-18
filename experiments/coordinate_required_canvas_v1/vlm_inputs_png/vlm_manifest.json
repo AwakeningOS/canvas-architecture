@@ -1,0 +1,1010 @@
+[
+  {
+    "png": "3bb1245b9d5a8455.png",
+    "question": "赤は青の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "565106477c9ed18f.png",
+    "question": "赤は青の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "8ef3bfe4cac2751e.png",
+    "question": "赤は青の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "49fc1d7072e71755.png",
+    "question": "赤は青の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "b9d0826edba8674c.png",
+    "question": "赤は青の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "267badedac113693.png",
+    "question": "赤は青の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "6f4066eed0553243.png",
+    "question": "赤は青の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "f8ed53cde76cab58.png",
+    "question": "青は赤の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "02e6ba47dfeef62f.png",
+    "question": "青は赤の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "8c8684b7947b2b61.png",
+    "question": "青は赤の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "d8c96dadfd71651e.png",
+    "question": "青は赤の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "e34eaa12f415a350.png",
+    "question": "青は赤の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "929a977a52b95f7d.png",
+    "question": "青は赤の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "34320f0cd1b947a3.png",
+    "question": "青は赤の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "0ae4525db7d9c2e8.png",
+    "question": "赤は青の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "69ed1ca24ccc86ff.png",
+    "question": "赤は青の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "efe6112958cab6c1.png",
+    "question": "赤は青の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "e0c2e6d4f280c4f4.png",
+    "question": "赤は青の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "89de2747f6bd74b4.png",
+    "question": "赤は青の下にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "c1d2b824fe74f7a3.png",
+    "question": "赤は青の左にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "b326410d9d73eda5.png",
+    "question": "赤は青の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "1a61dc994a6141a9.png",
+    "question": "緑は黄の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "1579decaf8bd83ec.png",
+    "question": "緑は黄の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "5676e5c8a77b2305.png",
+    "question": "緑は黄の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "f56e0972727ddd9c.png",
+    "question": "緑は黄の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "b21a28b80a2b5b39.png",
+    "question": "緑は黄の右にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "4aebff8705eaa6c9.png",
+    "question": "緑は黄の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "74a97a298ca6cbd8.png",
+    "question": "緑は黄の上にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "17ba2071924bf08f.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "298ed9e783ac3a12.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "c0d76a1aaf1a520c.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "3c706032cef85753.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "c4bc100ee6f23942.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "212fa6793a399f8f.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "32def6f56a772f5b.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "ed72381383740f36.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "602bbf29fba6a332.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "9e6033f16321be4e.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "54b6c2f15bc47ad0.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "9ec0de9035990316.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "0ec9f6984c2c2ef5.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "2fef49886bf83407.png",
+    "question": "赤にマンハッタン距離で最も近い色はどれか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "32ab07394279a69c.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "7f31bf829b6d4dca.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "6f586cd1d51aa10f.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "37c4a9fac0012b01.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "ff5e24d9b9db313a.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "c0e0954a48917ec8.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "2517009217250301.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "7d6d0448ec005516.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "7d8259210631217b.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "17527be977ae3111.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "c6259f1d19cabb73.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "dcfbb45c9fc11aaf.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "303cb137531a493d.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "df366d945392e78d.png",
+    "question": "赤と青は同じ淡色領域にあるか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "d8f23d5e18cbe15f.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "d4a9279a21165476.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "5251c94b86a0c60d.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "48e35ef62fa6b438.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "29e7688a8037107e.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "050d6b3917722edb.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "b6b059b93dafcd2f.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "0d3dbe3d51ee5083.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "97e99b0fd2f50d27.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "f52af6479e236d8b.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "2a9c036b7a1c2fbf.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "481dda80d4e61e3c.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "01969a63b9d8aef5.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "53271b6ac642bdca.png",
+    "question": "赤は時間経過で青へ近づいたか。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "ce04eebf497ddc72.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "5d3ea1000553d33c.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "78cd58a3fd3d12bc.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "da076733243c357c.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "c78a1e77790f1401.png",
+    "question": "赤, 青, 緑の縦方向順序は上からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "69e32aef279d1b96.png",
+    "question": "赤, 青, 緑の横方向順序は右からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "1decda6914a8b4d7.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "2365d47c09ee3a16.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "3971234de5ea48e6.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "e70ce14191afa5a2.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "5b529fbdb624d976.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "3941fc2de2f84ce9.png",
+    "question": "赤, 青, 緑の縦方向順序は上からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "a1725eb1ee3daa29.png",
+    "question": "赤, 青, 緑の横方向順序は右からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  },
+  {
+    "png": "04774acc08c9c201.png",
+    "question": "赤, 青, 緑の横方向順序は左からその順か。",
+    "allowed_answers": [
+      "YES",
+      "NO",
+      "RED",
+      "BLUE",
+      "GREEN",
+      "GOLD"
+    ]
+  }
+]

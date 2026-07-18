@@ -1,0 +1,24 @@
+{
+  "experiment_id": "causal_site_canvas_probe_v1",
+  "created": "2026-07-18",
+  "status": "not_started_gpu_wait_design_freeze_pending",
+  "instruction": "prompts/causal_site_canvas_probe_v1_instruction_ja.md",
+  "execute_now": false,
+  "reason_not_started": "Instruction states this is a pre-freeze draft and should be implemented after GPU availability returns; current time should not implement or execute.",
+  "main_hypotheses": {
+    "H1": "Causal site selection beats magnitude/random/bottom controls.",
+    "H2": "Causal Canvas beats matched causal text for the same site information.",
+    "H3": "Shuffling Canvas coordinates/connections reduces performance."
+  },
+  "initial_scout": {
+    "dev_questions": 20,
+    "test_questions": 0,
+    "stop_before_test_if": [
+      "Full Context accuracy below 70%",
+      "QONLY clearly above 40%",
+      "patch/matched-mean/zero site rankings have near-zero correlation",
+      "Continuer cannot read fixed Canvas symbols at >=80%",
+      "patch compute is not feasible on personal GPU"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "condition": "SHUFFLED_CANVAS",
+  "task": "D1",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.86,
+    "used_canvas_cues": [
+      "E4 is useful and supportive, pointing to overdue filter as causal evidence",
+      "E1 low flow and E3 temperature rise support the same path",
+      "E2 normal pump current weakens pump failure as the main cause",
+      "Canvas emphasizes the filter-clog path over pump or software alternatives"
+    ]
+  },
+  "correct": true
+}

@@ -1,0 +1,16 @@
+{
+  "task": "D1",
+  "condition": "qonly_symbolic",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.33,
+    "used_cues": [
+      "symbol_only_no_evidence",
+      "uniform_priors",
+      "deterministic_tiebreak"
+    ]
+  },
+  "correct": true,
+  "note": "Correct by deterministic tiebreak only; confidence indicates chance-level QONLY."
+}

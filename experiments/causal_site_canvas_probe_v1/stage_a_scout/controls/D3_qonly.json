@@ -1,0 +1,14 @@
+{
+  "id": "D3",
+  "causes": {
+    "C1": "主電源低下",
+    "C2": "第3分岐接触抵抗",
+    "C3": "リレー設定誤り"
+  },
+  "actions": {
+    "A1": "主入力を昇圧",
+    "A2": "第3分岐端子を点検",
+    "A3": "全リレー設定変更"
+  },
+  "question": "Choose one cause ID and one action ID. No evidence is provided."
+}

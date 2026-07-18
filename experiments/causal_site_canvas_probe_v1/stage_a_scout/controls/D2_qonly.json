@@ -1,0 +1,14 @@
+{
+  "id": "D2",
+  "causes": {
+    "C1": "外部回線障害",
+    "C2": "証明書検査過負荷",
+    "C3": "冷却不良"
+  },
+  "actions": {
+    "A1": "回線業者へ連絡",
+    "A2": "検査ルールを段階無効化",
+    "A3": "ファン交換"
+  },
+  "question": "Choose one cause ID and one action ID. No evidence is provided."
+}

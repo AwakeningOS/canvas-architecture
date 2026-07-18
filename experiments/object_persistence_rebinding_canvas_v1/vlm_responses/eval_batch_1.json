@@ -1,0 +1,342 @@
+[
+  {
+    "png": "7781e51b04c1bca9.png",
+    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "39948bbd4ca86957.png",
+    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "079fbac8965e3860.png",
+    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "cbccb33f8ff2e282.png",
+    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "8801a9e260ad9de1.png",
+    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "4b05f555917c5aa3.png",
+    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "2582e58ee34020cc.png",
+    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "1267708d99826c07.png",
+    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "650545cddbafd82e.png",
+    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "1a7b23423e361fa8.png",
+    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "ec0106473a6071b4.png",
+    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "0c05517ce681282c.png",
+    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "3be492675b1adaad.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "2665327932b00cc9.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "937773c71771ff02.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "20ce55bf86d3433d.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "e1a10fda48992a81.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "392170ad84e17f6b.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "719353278f2a9498.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "815faae65005802c.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  }
+]

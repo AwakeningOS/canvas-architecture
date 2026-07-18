@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+ckpt_*.pt
+ck2_*.pt
+pg2_*.json
+result_*.json
+ev_*.json

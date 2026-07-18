@@ -1,0 +1,82 @@
+[
+  {
+    "site": "E4_mid",
+    "eid": "E4",
+    "x_order": 4,
+    "layer": "mid",
+    "role": "support",
+    "score": 0.9,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E2_mid",
+    "eid": "E2",
+    "x_order": 2,
+    "layer": "mid",
+    "role": "support",
+    "score": 0.9,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E5_early",
+    "eid": "E5",
+    "x_order": 5,
+    "layer": "early",
+    "role": "contradict_alt",
+    "score": 0.423,
+    "effect": "cause",
+    "stable": true
+  },
+  {
+    "site": "E6_late",
+    "eid": "E6",
+    "x_order": 6,
+    "layer": "late",
+    "role": "compete",
+    "score": 0.4,
+    "effect": "cause",
+    "stable": false
+  },
+  {
+    "site": "E1_early",
+    "eid": "E1",
+    "x_order": 1,
+    "layer": "early",
+    "role": "support",
+    "score": 0.585,
+    "effect": "cause",
+    "stable": true
+  },
+  {
+    "site": "E1_mid",
+    "eid": "E1",
+    "x_order": 1,
+    "layer": "mid",
+    "role": "support",
+    "score": 0.9,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E3_late",
+    "eid": "E3",
+    "x_order": 3,
+    "layer": "late",
+    "role": "support",
+    "score": 0.72,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E6_early",
+    "eid": "E6",
+    "x_order": 6,
+    "layer": "early",
+    "role": "compete",
+    "score": 0.325,
+    "effect": "cause",
+    "stable": false
+  }
+]

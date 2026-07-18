@@ -1,0 +1,37 @@
+[
+  {
+    "id": "D1",
+    "answer": {
+      "cause": "C1",
+      "action": "A1"
+    }
+  },
+  {
+    "id": "D2",
+    "answer": {
+      "cause": "C2",
+      "action": "A2"
+    }
+  },
+  {
+    "id": "D3",
+    "answer": {
+      "cause": "C2",
+      "action": "A2"
+    }
+  },
+  {
+    "id": "D4",
+    "answer": {
+      "cause": "C1",
+      "action": "A1"
+    }
+  },
+  {
+    "id": "D5",
+    "answer": {
+      "cause": "C2",
+      "action": "A2"
+    }
+  }
+]

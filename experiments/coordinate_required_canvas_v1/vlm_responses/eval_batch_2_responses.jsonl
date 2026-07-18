@@ -1,0 +1,28 @@
+{"png":"17ba2071924bf08f.png","answer":"BLUE","confidence":0.98,"used_visual_evidence":"red is near center-left; blue is directly below it, closer than green at right or gold at upper left"}
+{"png":"298ed9e783ac3a12.png","answer":"BLUE","confidence":0.98,"used_visual_evidence":"blue sits about two grid steps below red; green is farther right and gold is farther upper left"}
+{"png":"c0d76a1aaf1a520c.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is two grid columns left of red on the same row; green and gold require more grid steps"}
+{"png":"3c706032cef85753.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is roughly two rows below red in the same column; green and gold are farther by grid distance"}
+{"png":"c4bc100ee6f23942.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is two grid cells left of red, while green is lower and gold is diagonally farther"}
+{"png":"212fa6793a399f8f.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is vertically below red by about two cells; green is farther left and gold farther upper right"}
+{"png":"32def6f56a772f5b.png","answer":"BLUE","confidence":0.98,"used_visual_evidence":"blue lies directly below red by about two grid rows; green and gold are farther away"}
+{"png":"ed72381383740f36.png","answer":"GOLD","confidence":0.96,"used_visual_evidence":"gold is one column left and one row below red; blue is farther left and green much lower"}
+{"png":"602bbf29fba6a332.png","answer":"BLUE","confidence":0.55,"used_visual_evidence":"blue and gold both appear about five Manhattan grid steps from the lower-right red point; blue is chosen as the best visual tie"}
+{"png":"9e6033f16321be4e.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold is diagonally up-left from red by one cell each way; blue and green are farther"}
+{"png":"54b6c2f15bc47ad0.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold is one column right and one row below red; blue is farther right and green farther below"}
+{"png":"9ec0de9035990316.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold is closest to red by a short diagonal step; blue is higher and green is far lower-left"}
+{"png":"0ec9f6984c2c2ef5.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold sits just down-right of red; blue is several columns right and green is far below"}
+{"png":"2fef49886bf83407.png","answer":"GOLD","confidence":0.96,"used_visual_evidence":"gold is one column left and one row below red; blue is farther left and green far lower-right"}
+{"png":"32ab07394279a69c.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red and blue are both inside the pale blue upper-left region"}
+{"png":"7f31bf829b6d4dca.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the pale blue upper-left region while red is in the pale purple lower-right region"}
+{"png":"6f586cd1d51aa10f.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red and blue both appear in the pale peach upper-right region"}
+{"png":"37c4a9fac0012b01.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red is in the upper-right pale peach area and blue is also within that upper-right area"}
+{"png":"ff5e24d9b9db313a.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red and blue are both positioned in the pale peach upper-right quadrant"}
+{"png":"c0e0954a48917ec8.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red is at the top right and blue is in the same pale peach upper-right region"}
+{"png":"2517009217250301.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red and blue are both placed in the pale blue upper-left region"}
+{"png":"7d6d0448ec005516.png","answer":"NO","confidence":0.98,"used_visual_evidence":"blue is in the pale blue upper-left region while red is in the pale peach upper-right region"}
+{"png":"7d8259210631217b.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the pale blue upper-left region and red is in the pale purple lower-right region"}
+{"png":"17527be977ae3111.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the pale peach upper-right area while red is in the pale purple lower-right area"}
+{"png":"c6259f1d19cabb73.png","answer":"NO","confidence":0.98,"used_visual_evidence":"red is in the pale blue upper-left region and blue is in the pale peach upper-right region"}
+{"png":"dcfbb45c9fc11aaf.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the upper-right pale peach region while red is in the lower-right pale purple region"}
+{"png":"303cb137531a493d.png","answer":"NO","confidence":0.98,"used_visual_evidence":"red lies in the upper-left pale blue area and blue lies in the upper-right pale peach area"}
+{"png":"df366d945392e78d.png","answer":"NO","confidence":0.98,"used_visual_evidence":"red is in the pale peach upper-right region while blue is in the pale blue upper-left region"}

@@ -1,0 +1,17 @@
+{
+  "task": "D2",
+  "condition": "symbolic_causal",
+  "response": {
+    "cause": "C2",
+    "action": "A2",
+    "confidence": 0.93,
+    "used_cues": [
+      "C2 has the strongest visual selection outline",
+      "A2 has the strongest visual selection outline",
+      "blue evidence nodes E2/E3/E5 connect by black support lines to C2 and A2",
+      "red dashed suppression targets alternative cause nodes C1 and C3",
+      "larger blue evidence node E5 supports the chosen path"
+    ]
+  },
+  "correct": true
+}

@@ -1,0 +1,16 @@
+{
+  "task": "D2",
+  "condition": "symbolic_shuffled",
+  "response": {
+    "cause": "C2",
+    "action": "A2",
+    "confidence": 0.93,
+    "used_cues": [
+      "C2 has the strongest black support path from blue evidence nodes",
+      "A2 is the only highlighted action node",
+      "E2 is a large blue evidence node directly supporting A2",
+      "red dashed evidence suppresses C1 and C3 alternatives"
+    ]
+  },
+  "correct": true
+}

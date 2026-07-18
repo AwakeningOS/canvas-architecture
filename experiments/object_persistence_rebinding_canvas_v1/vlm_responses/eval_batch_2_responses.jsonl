@@ -1,0 +1,20 @@
+{"png":"1c68e879fcafcf4c.png","answer":"NO","confidence":0.84,"used_visual_evidence":"The yellow diamond with ring in the left panel is not visible on the right; that area is covered by a gray block."}
+{"png":"6f498a74c4b5f579.png","answer":"NO","confidence":0.62,"used_visual_evidence":"The right panel shows a plain yellow diamond and gray block, but no diamond with an internal ring pattern."}
+{"png":"54dfc94a5c1c1c64.png","answer":"YES","confidence":0.94,"used_visual_evidence":"A diamond with an internal ring pattern is visible in the right panel, recolored green and moved left."}
+{"png":"5f6c9f60a6710523.png","answer":"NO","confidence":0.60,"used_visual_evidence":"The panels show ringed circles and a gray block, with no visible diamond plus ring object in the right panel."}
+{"png":"92e0beea85debef0.png","answer":"YES","confidence":0.91,"used_visual_evidence":"In the right panel, the striped circle and dotted square are side by side along the top row."}
+{"png":"676faa7d310398a7.png","answer":"NO","confidence":0.63,"used_visual_evidence":"The right panel has a solid circle and solid square, not the striped circle and dotted square identities."}
+{"png":"e0e0ad2cd45af508.png","answer":"NO","confidence":0.84,"used_visual_evidence":"The dotted square is near the top while the striped circle is lower right, separated rather than adjacent."}
+{"png":"6cdc4622c9470070.png","answer":"NO","confidence":0.60,"used_visual_evidence":"The right panel contains ringed circles, with no striped circle or dotted square pair visible."}
+{"png":"c73e2b15fef36bfb.png","answer":"NO","confidence":0.88,"used_visual_evidence":"The dotted square is at the upper right and the striped circle is far lower right, not neighboring."}
+{"png":"128dcf8e610a53a2.png","answer":"NO","confidence":0.61,"used_visual_evidence":"The right panel shows plain colored shapes rather than the striped circle and dotted square pair."}
+{"png":"cb9a0cc1a6f3a2e9.png","answer":"YES","confidence":0.86,"used_visual_evidence":"The striped yellow circle and red dotted square are adjacent vertically on the right side of the final panel."}
+{"png":"44502a663414e14e.png","answer":"NO","confidence":0.60,"used_visual_evidence":"The final panel shows ringed circles only, so the striped circle and dotted square pair is not visible."}
+{"png":"ef32dba19851c6bf.png","answer":"YES","confidence":0.92,"used_visual_evidence":"The diamond with ring remains yellow and stays in the same lower-right grid position."}
+{"png":"f3d7ef5e5be8fbbf.png","answer":"YES","confidence":0.68,"used_visual_evidence":"The visible diamond remains yellow and in the same lower-right position, though the internal ring is not apparent."}
+{"png":"bffeaebacd470c69.png","answer":"NO","confidence":0.93,"used_visual_evidence":"The diamond with ring changes from yellow lower-right to green lower-left, changing both color and position."}
+{"png":"e7139523b462bb52.png","answer":"YES","confidence":0.55,"used_visual_evidence":"No diamond is visible; the closest persistent ringed target at lower right stays yellow and in place."}
+{"png":"1bd58d556e56c7bb.png","answer":"COLOR+POSITION","confidence":0.91,"used_visual_evidence":"The triangle with cross changes from green lower-left to red on the right side; its size looks similar."}
+{"png":"c845a8f053a2ed46.png","answer":"COLOR+POSITION","confidence":0.69,"used_visual_evidence":"The visible triangle changes from green lower-left to red mid-right, while size appears about the same."}
+{"png":"1791c7964dec16b3.png","answer":"COLOR+POSITION","confidence":0.89,"used_visual_evidence":"The triangle with cross moves from lower-left to upper-right and changes from green to blue."}
+{"png":"a7b1b17aae298e27.png","answer":"POSITION","confidence":0.45,"used_visual_evidence":"No triangle with cross is visible; the only new matching-style object appears as a red ringed circle shifted to the right-side middle."}

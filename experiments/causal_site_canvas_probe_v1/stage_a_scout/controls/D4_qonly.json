@@ -1,0 +1,14 @@
+{
+  "id": "D4",
+  "causes": {
+    "C1": "扉シール漏れ",
+    "C2": "ポンプ能力低下",
+    "C3": "制御弁固着"
+  },
+  "actions": {
+    "A1": "扉シールを加圧検査",
+    "A2": "ポンプを分解",
+    "A3": "弁駆動器を交換"
+  },
+  "question": "Choose one cause ID and one action ID. No evidence is provided."
+}

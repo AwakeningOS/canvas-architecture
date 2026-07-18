@@ -1,0 +1,247 @@
+[
+  {
+    "representation": "slots_1d",
+    "episode": "n6_t5",
+    "step": 0,
+    "instruction": "盤面で最も右にある対象 の数量を 2 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/0fea69d24487068e.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n6_t5",
+    "step": 1,
+    "instruction": "左上に最も近い対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/0d8f333966ea1643.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n6_t5",
+    "step": 2,
+    "instruction": "盤面で最も右にある対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/ff13a355dfe3ee68.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n6_t5",
+    "step": 3,
+    "instruction": "盤面で最も右にある対象 の数量を 4 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/77b16647189341e3.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n6_t5",
+    "step": 4,
+    "instruction": "右下に最も近い対象 の色を gold に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/02b2241792cbe88f.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 0,
+    "instruction": "左上に最も近い対象 の色を green に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/6584df8e0dc34daa.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 1,
+    "instruction": "右下に最も近い対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/cf4a3999c32b200d.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 2,
+    "instruction": "盤面で最も右にある対象 の数量を 2 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/fbb3b5679b8b3468.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 3,
+    "instruction": "square_cross のすぐ右にいる対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/e080c914a9d89a38.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 4,
+    "instruction": "左上に最も近い対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/a500a6a27efc8b60.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 5,
+    "instruction": "右下に最も近い対象 の色を blue に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/f34ce69855ee03c7.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 6,
+    "instruction": "右下に最も近い対象 の色を purple に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/51170ee982f83be3.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 7,
+    "instruction": "左上に最も近い対象 の色を blue に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/11f848cce04c943c.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 8,
+    "instruction": "square_dot のすぐ右にいる対象 を 上へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/4080ef3962f4c317.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n12_t10",
+    "step": 9,
+    "instruction": "triangle_stripe のすぐ右にいる対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/a5b74efc7c920455.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 0,
+    "instruction": "diamond_dot のすぐ右にいる対象 の色を gold に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/d28cde2d25a6bed1.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 1,
+    "instruction": "diamond_dot のすぐ右にいる対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/310649372148670d.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 2,
+    "instruction": "盤面で最も右にある対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/1d2a36627ea4177e.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 3,
+    "instruction": "circle_stripe のすぐ右にいる対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/93b2c4cc93848af3.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 4,
+    "instruction": "circle_cross のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/b541dabb5f1bb2f8.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 5,
+    "instruction": "triangle_ring のすぐ右にいる対象 の数量を 2 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/139c99d8d25615c0.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 6,
+    "instruction": "右下に最も近い対象 の数量を 4 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/e56f18f0195cece1.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 7,
+    "instruction": "右下に最も近い対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/a481b994cc9ade9e.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 8,
+    "instruction": "circle_ring のすぐ右にいる対象 を 小さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/fb0028b083402bbd.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 9,
+    "instruction": "diamond_dot のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/aac4f5eefa9e0971.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 10,
+    "instruction": "circle_ring のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/4b44d52647f02408.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 11,
+    "instruction": "diamond_dot のすぐ右にいる対象 を 右へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/27c2fd6f11d5da90.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 12,
+    "instruction": "square_diag のすぐ右にいる対象 を 小さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/2719828cbf35326b.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 13,
+    "instruction": "右下に最も近い対象 を 上へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/4ec4c8e57aa1a2c8.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 14,
+    "instruction": "triangle_dot のすぐ右にいる対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/637019795bc94c8e.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 15,
+    "instruction": "square_stripe のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/f5e916926f8975d6.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 16,
+    "instruction": "右下に最も近い対象 を 小さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/3469875bf5b9d571.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 17,
+    "instruction": "triangle_ring のすぐ右にいる対象 を 上へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/b8825045924f1d5f.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 18,
+    "instruction": "盤面で最も右にある対象 を 下へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/84fda8c47f715d3f.png"
+  },
+  {
+    "representation": "slots_1d",
+    "episode": "n20_t20",
+    "step": 19,
+    "instruction": "square_diag のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_slots/f366f694dadee6d3.png"
+  }
+]

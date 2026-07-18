@@ -1,0 +1,58 @@
+{
+  "core/core": {
+    "n": 12,
+    "transformed_accuracy": 1.0,
+    "original_match_rate": 1.0,
+    "changed_subset_n": 0,
+    "changed_subset_transformed_accuracy": null,
+    "changed_subset_left_original_rate": null
+  },
+  "meaning_change/color_shuffle": {
+    "n": 12,
+    "transformed_accuracy": 0.3333333333333333,
+    "original_match_rate": 1.0,
+    "changed_subset_n": 8,
+    "changed_subset_transformed_accuracy": 0.0,
+    "changed_subset_left_original_rate": 0.0
+  },
+  "meaning_change/coordinate_shuffle": {
+    "n": 12,
+    "transformed_accuracy": 1.0,
+    "original_match_rate": 0.4166666666666667,
+    "changed_subset_n": 7,
+    "changed_subset_transformed_accuracy": 1.0,
+    "changed_subset_left_original_rate": 1.0
+  },
+  "meaning_change/mirror_x_meaning_change": {
+    "n": 12,
+    "transformed_accuracy": 1.0,
+    "original_match_rate": 0.6666666666666666,
+    "changed_subset_n": 4,
+    "changed_subset_transformed_accuracy": 1.0,
+    "changed_subset_left_original_rate": 1.0
+  },
+  "meaning_change/rotate_90_meaning_change": {
+    "n": 12,
+    "transformed_accuracy": 1.0,
+    "original_match_rate": 0.75,
+    "changed_subset_n": 3,
+    "changed_subset_transformed_accuracy": 1.0,
+    "changed_subset_left_original_rate": 1.0
+  },
+  "meaning_preserve/mirror_x_meaning_preserve": {
+    "n": 12,
+    "transformed_accuracy": 1.0,
+    "original_match_rate": 1.0,
+    "changed_subset_n": 0,
+    "changed_subset_transformed_accuracy": null,
+    "changed_subset_left_original_rate": null
+  },
+  "meaning_preserve/rotate_90_meaning_preserve": {
+    "n": 12,
+    "transformed_accuracy": 1.0,
+    "original_match_rate": 1.0,
+    "changed_subset_n": 0,
+    "changed_subset_transformed_accuracy": null,
+    "changed_subset_left_original_rate": null
+  }
+}

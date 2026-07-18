@@ -1,0 +1,9292 @@
+[
+  {
+    "episode": "n6_t5",
+    "step": 0,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ],
+    "edit": {
+      "target": "square_dot",
+      "operation": "count",
+      "value": "2"
+    },
+    "instruction": "盤面で最も右にある対象 の数量を 2 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "episode": "n6_t5",
+    "step": 1,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ],
+    "edit": {
+      "target": "square_stripe",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "左上に最も近い対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "episode": "n6_t5",
+    "step": 2,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ],
+    "edit": {
+      "target": "square_dot",
+      "operation": "count",
+      "value": "3"
+    },
+    "instruction": "盤面で最も右にある対象 の数量を 3 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "episode": "n6_t5",
+    "step": 3,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ],
+    "edit": {
+      "target": "square_dot",
+      "operation": "count",
+      "value": "4"
+    },
+    "instruction": "盤面で最も右にある対象 の数量を 4 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "episode": "n6_t5",
+    "step": 4,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ],
+    "edit": {
+      "target": "circle_cross",
+      "operation": "color",
+      "value": "gold"
+    },
+    "instruction": "右下に最も近い対象 の色を gold に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 3,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 2,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 2,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_cross",
+        "x": 1,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 0,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_dot",
+      "operation": "color",
+      "value": "green"
+    },
+    "instruction": "左上に最も近い対象 の色を green に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 1,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_dot",
+      "operation": "count",
+      "value": "1"
+    },
+    "instruction": "右下に最も近い対象 の数量を 1 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 2,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_cross",
+      "operation": "count",
+      "value": "2"
+    },
+    "instruction": "盤面で最も右にある対象 の数量を 2 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 3,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_cross",
+      "operation": "count",
+      "value": "3"
+    },
+    "instruction": "square_cross のすぐ右にいる対象 の数量を 3 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 4,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_dot",
+      "operation": "count",
+      "value": "3"
+    },
+    "instruction": "左上に最も近い対象 の数量を 3 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 5,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_dot",
+      "operation": "color",
+      "value": "blue"
+    },
+    "instruction": "右下に最も近い対象 の色を blue に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "blue",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 6,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "blue",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_dot",
+      "operation": "color",
+      "value": "purple"
+    },
+    "instruction": "右下に最も近い対象 の色を purple に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 7,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_dot",
+      "operation": "color",
+      "value": "blue"
+    },
+    "instruction": "左上に最も近い対象 の色を blue に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 8,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 4,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_cross",
+      "operation": "move",
+      "value": "up"
+    },
+    "instruction": "square_dot のすぐ右にいる対象 を 上へ1マス移動",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 3,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n12_t10",
+    "step": 9,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 3,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_stripe",
+      "operation": "count",
+      "value": "1"
+    },
+    "instruction": "triangle_stripe のすぐ右にいる対象 の数量を 1 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 0,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "circle_cross",
+        "x": 1,
+        "y": 3,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 0,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 3,
+        "y": 0,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 2,
+        "y": 1,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 0,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 0,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 1,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 2,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 0,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_diag",
+      "operation": "color",
+      "value": "gold"
+    },
+    "instruction": "diamond_dot のすぐ右にいる対象 の色を gold に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 1,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_diag",
+      "operation": "count",
+      "value": "3"
+    },
+    "instruction": "diamond_dot のすぐ右にいる対象 の数量を 3 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 2,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "diamond_stripe",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "盤面で最も右にある対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 3,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_stripe",
+      "operation": "count",
+      "value": "1"
+    },
+    "instruction": "circle_stripe のすぐ右にいる対象 の数量を 1 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 4,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_dot",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "circle_cross のすぐ右にいる対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 5,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_dot",
+      "operation": "count",
+      "value": "2"
+    },
+    "instruction": "triangle_ring のすぐ右にいる対象 の数量を 2 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 6,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_ring",
+      "operation": "count",
+      "value": "4"
+    },
+    "instruction": "右下に最も近い対象 の数量を 4 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 7,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_ring",
+      "operation": "count",
+      "value": "1"
+    },
+    "instruction": "右下に最も近い対象 の数量を 1 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 8,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_ring",
+      "operation": "size",
+      "value": "small"
+    },
+    "instruction": "circle_ring のすぐ右にいる対象 を 小さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 9,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_diag",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "diamond_dot のすぐ右にいる対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 10,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_ring",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "circle_ring のすぐ右にいる対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 11,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 1,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_diag",
+      "operation": "move",
+      "value": "right"
+    },
+    "instruction": "diamond_dot のすぐ右にいる対象 を 右へ1マス移動",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 12,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_stripe",
+      "operation": "size",
+      "value": "small"
+    },
+    "instruction": "square_diag のすぐ右にいる対象 を 小さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 13,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_ring",
+      "operation": "move",
+      "value": "up"
+    },
+    "instruction": "右下に最も近い対象 を 上へ1マス移動",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 14,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_diag",
+      "operation": "count",
+      "value": "3"
+    },
+    "instruction": "triangle_dot のすぐ右にいる対象 の数量を 3 に変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 15,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "diamond_cross",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "square_stripe のすぐ右にいる対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 16,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "circle_ring",
+      "operation": "size",
+      "value": "small"
+    },
+    "instruction": "右下に最も近い対象 を 小さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 17,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 5,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "square_dot",
+      "operation": "move",
+      "value": "up"
+    },
+    "instruction": "triangle_ring のすぐ右にいる対象 を 上へ1マス移動",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 18,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 0,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "diamond_stripe",
+      "operation": "move",
+      "value": "down"
+    },
+    "instruction": "盤面で最も右にある対象 を 下へ1マス移動",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "episode": "n20_t20",
+    "step": 19,
+    "before": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ],
+    "edit": {
+      "target": "triangle_stripe",
+      "operation": "size",
+      "value": "large"
+    },
+    "instruction": "square_diag のすぐ右にいる対象 を 大さに変更",
+    "after": [
+      {
+        "id": "circle_stripe",
+        "x": 3,
+        "y": 2,
+        "color": "red",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "circle_dot",
+        "x": 1,
+        "y": 0,
+        "color": "blue",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "circle_cross",
+        "x": 0,
+        "y": 0,
+        "color": "green",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "square_stripe",
+        "x": 4,
+        "y": 2,
+        "color": "gold",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "square_dot",
+        "x": 2,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "square_cross",
+        "x": 0,
+        "y": 2,
+        "color": "red",
+        "size": "small",
+        "count": 2
+      },
+      {
+        "id": "triangle_stripe",
+        "x": 1,
+        "y": 4,
+        "color": "blue",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "triangle_dot",
+        "x": 3,
+        "y": 3,
+        "color": "green",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_cross",
+        "x": 4,
+        "y": 4,
+        "color": "gold",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "diamond_stripe",
+        "x": 5,
+        "y": 1,
+        "color": "purple",
+        "size": "large",
+        "count": 2
+      },
+      {
+        "id": "diamond_dot",
+        "x": 0,
+        "y": 3,
+        "color": "red",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_cross",
+        "x": 5,
+        "y": 2,
+        "color": "blue",
+        "size": "large",
+        "count": 4
+      },
+      {
+        "id": "circle_ring",
+        "x": 4,
+        "y": 5,
+        "color": "green",
+        "size": "small",
+        "count": 1
+      },
+      {
+        "id": "circle_diag",
+        "x": 4,
+        "y": 3,
+        "color": "gold",
+        "size": "small",
+        "count": 3
+      },
+      {
+        "id": "square_ring",
+        "x": 5,
+        "y": 4,
+        "color": "purple",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "square_diag",
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "size": "small",
+        "count": 4
+      },
+      {
+        "id": "triangle_ring",
+        "x": 1,
+        "y": 5,
+        "color": "blue",
+        "size": "large",
+        "count": 1
+      },
+      {
+        "id": "triangle_diag",
+        "x": 2,
+        "y": 3,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_ring",
+        "x": 3,
+        "y": 1,
+        "color": "gold",
+        "size": "large",
+        "count": 3
+      },
+      {
+        "id": "diamond_diag",
+        "x": 1,
+        "y": 1,
+        "color": "purple",
+        "size": "small",
+        "count": 4
+      }
+    ]
+  }
+]

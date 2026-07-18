@@ -1,0 +1,31 @@
+{
+  "experiment_id": "self_observation_canvas_probe_v1_run_20260718",
+  "date": "2026-07-18",
+  "status": "preregistered_before_execution",
+  "source_prompt": "prompts/self_observation_canvas_probe_v1_prompt_ja.md",
+  "conditions": ["C1_self_observation_canvas", "C2_ordinary_diagram", "C3_short_text_memo"],
+  "tasks": ["task1_cooling_cause", "task2_schedule_plan", "task3_inventory_update"],
+  "thinkers_per_task_c1": 3,
+  "continuers_per_canvas": 2,
+  "canvas_constraints": {
+    "grid": "24x24",
+    "max_colors": 16,
+    "max_text_per_string": "12 Japanese characters except names/numbers/formulas",
+    "final_answer_visible": false,
+    "original_material_text_copy": false
+  },
+  "blindness_rules": {
+    "continuer_gets_original_material": false,
+    "continuer_gets_private_design_note": false,
+    "continuer_gets_conversation_history": false,
+    "continuer_inputs": ["canvas_image_or_svg", "short_goal", "questions"]
+  },
+  "scoring": {
+    "restart_accuracy": "question-level correctness",
+    "statefulness": "candidate/uncertainty/next-operation retention",
+    "updateability": "task3 update correctness and unchanged-info retention",
+    "intervention": "targeted answer changes under local edits",
+    "controls": "ordinary diagram and short memo comparison"
+  },
+  "claim_limit": "This experiment observes functional use of self-reported visual state only; it does not visualize hidden states or attention directly."
+}

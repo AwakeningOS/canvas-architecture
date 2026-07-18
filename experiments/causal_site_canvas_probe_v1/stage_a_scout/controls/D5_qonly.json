@@ -1,0 +1,14 @@
+{
+  "id": "D5",
+  "causes": {
+    "C1": "タンク空",
+    "C2": "吸込ストレーナ閉塞",
+    "C3": "吐出バルブ故障"
+  },
+  "actions": {
+    "A1": "タンク補充",
+    "A2": "ストレーナを開放点検",
+    "A3": "吐出バルブ交換"
+  },
+  "question": "Choose one cause ID and one action ID. No evidence is provided."
+}

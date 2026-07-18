@@ -1,0 +1,17 @@
+{
+  "condition": "CAUSAL_TEXT",
+  "task": "D1",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.94,
+    "used_text_cues": [
+      "E1 flowmeter 42%",
+      "E4 filter replacement overdue 18 days",
+      "E2 pump current normal",
+      "E3 outlet temperature rose",
+      "selected sites mark E1/E4/E2/E3 as support high for cause and cause_action"
+    ]
+  },
+  "correct": true
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "png": "1c68e879fcafcf4c.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "6f498a74c4b5f579.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "54dfc94a5c1c1c64.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "5f6c9f60a6710523.png",
+    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "92e0beea85debef0.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "676faa7d310398a7.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "e0e0ad2cd45af508.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "6cdc4622c9470070.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "c73e2b15fef36bfb.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "128dcf8e610a53a2.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "cb9a0cc1a6f3a2e9.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "44502a663414e14e.png",
+    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "ef32dba19851c6bf.png",
+    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "f3d7ef5e5be8fbbf.png",
+    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "bffeaebacd470c69.png",
+    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "e7139523b462bb52.png",
+    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "1bd58d556e56c7bb.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "c845a8f053a2ed46.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "1791c7964dec16b3.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "a7b1b17aae298e27.png",
+    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  }
+]

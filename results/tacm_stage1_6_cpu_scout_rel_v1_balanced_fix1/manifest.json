@@ -1,0 +1,20 @@
+{
+  "experiment_id": "TACM-Stage1.6-CPU-Scout",
+  "seed": 0,
+  "conditions": [
+    "QONLY",
+    "M1",
+    "M4"
+  ],
+  "task": "REL-only binary questions",
+  "grid": 4,
+  "objects": 3,
+  "max_steps": 2000,
+  "time_limit_sec": 2400,
+  "checkpoints": [
+    500,
+    1000,
+    2000
+  ],
+  "cpu_only": true
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n6_t5",
+    "step": 0,
+    "instruction": "盤面で最も右にある対象 の数量を 2 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/ed972c7fe4dbe911.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n6_t5",
+    "step": 1,
+    "instruction": "左上に最も近い対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/a89f3c3814bc6f00.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n6_t5",
+    "step": 2,
+    "instruction": "盤面で最も右にある対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/50c80e06e0c8d751.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n6_t5",
+    "step": 3,
+    "instruction": "盤面で最も右にある対象 の数量を 4 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/67acc5bb5e86e389.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n6_t5",
+    "step": 4,
+    "instruction": "右下に最も近い対象 の色を gold に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/0decae1cf2377fa2.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 0,
+    "instruction": "左上に最も近い対象 の色を green に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/ca93631db03370d9.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 1,
+    "instruction": "右下に最も近い対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/e541d018fa24aacf.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 2,
+    "instruction": "盤面で最も右にある対象 の数量を 2 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/0f4766639daddeb9.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 3,
+    "instruction": "square_cross のすぐ右にいる対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/2758d3911ca7d2fe.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 4,
+    "instruction": "左上に最も近い対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/4afe1b16dbef1634.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 5,
+    "instruction": "右下に最も近い対象 の色を blue に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/64eb07820814c9ba.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 6,
+    "instruction": "右下に最も近い対象 の色を purple に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/49caf7d31000572f.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 7,
+    "instruction": "左上に最も近い対象 の色を blue に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/f4c8cb851d1766fe.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 8,
+    "instruction": "square_dot のすぐ右にいる対象 を 上へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/304c70e66d2975f4.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n12_t10",
+    "step": 9,
+    "instruction": "triangle_stripe のすぐ右にいる対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/7d0cffab4297dbee.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 0,
+    "instruction": "diamond_dot のすぐ右にいる対象 の色を gold に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/3acc2ff737e798cb.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 1,
+    "instruction": "diamond_dot のすぐ右にいる対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/691c3f6611ec1b39.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 2,
+    "instruction": "盤面で最も右にある対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/97f05bda411e55d5.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 3,
+    "instruction": "circle_stripe のすぐ右にいる対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/90529f3eff336b7d.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 4,
+    "instruction": "circle_cross のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/310c311e68fdad92.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 5,
+    "instruction": "triangle_ring のすぐ右にいる対象 の数量を 2 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/f51abd7e8f910d2e.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 6,
+    "instruction": "右下に最も近い対象 の数量を 4 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/24aa3139c2a2a4db.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 7,
+    "instruction": "右下に最も近い対象 の数量を 1 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/31915c122b8fe451.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 8,
+    "instruction": "circle_ring のすぐ右にいる対象 を 小さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/49ea32e659b32613.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 9,
+    "instruction": "diamond_dot のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/1c0093d93261ab1a.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 10,
+    "instruction": "circle_ring のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/e3b4339c0da1892b.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 11,
+    "instruction": "diamond_dot のすぐ右にいる対象 を 右へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/7298abf7393acd47.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 12,
+    "instruction": "square_diag のすぐ右にいる対象 を 小さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/a51f670542ab815a.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 13,
+    "instruction": "右下に最も近い対象 を 上へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/ea048a411a20e075.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 14,
+    "instruction": "triangle_dot のすぐ右にいる対象 の数量を 3 に変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/7050cfb82617d427.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 15,
+    "instruction": "square_stripe のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/369f560ef6d45255.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 16,
+    "instruction": "右下に最も近い対象 を 小さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/1e7c0fcaa09dedfc.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 17,
+    "instruction": "triangle_ring のすぐ右にいる対象 を 上へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/3a3c8d6f22cec014.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 18,
+    "instruction": "盤面で最も右にある対象 を 下へ1マス移動",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/e017d9ea57ffae0b.png"
+  },
+  {
+    "representation": "coordinate_shuffle",
+    "episode": "n20_t20",
+    "step": 19,
+    "instruction": "square_diag のすぐ右にいる対象 を 大さに変更",
+    "image_path": "/home/youthk/デスクトップ/CanvasArchitecture/experiments/local_update_canvas_v1/inputs_shuffle/03bce90268a00359.png"
+  }
+]

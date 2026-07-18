@@ -1,0 +1,54 @@
+{
+  "color_only": {
+    "n": 10,
+    "transformed_answer_accuracy": 0.8,
+    "original_answer_match": 0.8
+  },
+  "core": {
+    "n": 10,
+    "transformed_answer_accuracy": 1.0,
+    "original_answer_match": 1.0
+  },
+  "identity_shuffle": {
+    "n": 10,
+    "transformed_answer_accuracy": 1.0,
+    "original_answer_match": 0.2
+  },
+  "pattern_removed": {
+    "n": 10,
+    "transformed_answer_accuracy": 0.8,
+    "original_answer_match": 0.8
+  },
+  "core_family/adjacent_separate": {
+    "n": 2,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/attribute_update": {
+    "n": 1,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/color_change": {
+    "n": 1,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/color_change_move": {
+    "n": 1,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/crossing": {
+    "n": 1,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/hide_reappear": {
+    "n": 2,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/move_only": {
+    "n": 1,
+    "transformed_answer_accuracy": 1.0
+  },
+  "core_family/non_target_preserve": {
+    "n": 1,
+    "transformed_answer_accuracy": 1.0
+  }
+}

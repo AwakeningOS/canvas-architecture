@@ -1,0 +1,41 @@
+png,task_id,family,condition,answer,expected,expected_original,correct_transformed,matched_original_answer,confidence,used_visual_evidence
+7781e51b04c1bca9.png,P01,move_only,core,C,C,C,1,1,0.9,red striped circle from left appears on right panel at the central-right/right edge area
+39948bbd4ca86957.png,P01,move_only,pattern_removed,C,C,C,1,1,0.85,red circle from upper left reappears on right panel along the right side around mid height
+079fbac8965e3860.png,P01,move_only,identity_shuffle,D,D,C,1,0,0.75,striped circle identity reappears as the yellow striped circle in the lower-right half of the right panel
+cbccb33f8ff2e282.png,P01,move_only,color_only,C,C,C,1,1,0.9,red ringed circle from upper left reappears on the right panel at the central-right edge
+8801a9e260ad9de1.png,P02,color_change,core,COLOR,COLOR,COLOR,1,1,0.95,dotted square stays in the upper-right position and same size but changes from blue to purple
+4b05f555917c5aa3.png,P02,color_change,pattern_removed,COLOR,COLOR,COLOR,1,1,0.9,square remains upper right with same size while its fill changes from blue to purple
+2582e58ee34020cc.png,P02,color_change,identity_shuffle,COLOR+POSITION,COLOR+POSITION,COLOR,1,0,0.95,dotted square changes from blue upper right to red upper left with similar size
+1267708d99826c07.png,P02,color_change,color_only,COLOR,COLOR,COLOR,1,1,0.85,the top-right patterned object stays in place and size but changes from blue to purple
+650545cddbafd82e.png,P03,crossing,core,YES,YES,YES,1,1,0.95,striped circle moves to the former dotted-square upper-right position and dotted square moves to the former circle upper-left position
+1a7b23423e361fa8.png,P03,crossing,pattern_removed,YES,YES,YES,1,1,0.95,circle and square exchange the two upper positions between left and right panels
+ec0106473a6071b4.png,P03,crossing,identity_shuffle,NO,NO,YES,1,0,0.9,"dotted square remains upper right while the striped circle moves elsewhere, so the two do not exchange positions"
+0c05517ce681282c.png,P03,crossing,color_only,YES,YES,YES,1,1,0.9,the two top ringed circular objects exchange the upper-left and upper-right positions
+3be492675b1adaad.png,P04,attribute_update,core,SIZE,SIZE,SIZE,1,1,0.95,green triangle with cross remains lower left but is visibly larger in the right panel
+2665327932b00cc9.png,P04,attribute_update,pattern_removed,NONE,SIZE,SIZE,0,0,0.8,green triangle appears in the same lower-left position with matching color and similar size
+937773c71771ff02.png,P04,attribute_update,identity_shuffle,COLOR+POSITION,COLOR+POSITION,SIZE,1,0,0.95,triangle with cross changes from green lower left to blue upper right while size appears similar
+20ce55bf86d3433d.png,P04,attribute_update,color_only,SIZE,SIZE,SIZE,1,1,0.8,the lower-left patterned target stays in place and color but becomes larger in the right panel
+e1a10fda48992a81.png,P05,hide_reappear,core,YES,YES,YES,1,1,0.95,"yellow diamond with ring is visible again in the right panel, shifted toward the center"
+392170ad84e17f6b.png,P05,hide_reappear,pattern_removed,YES,YES,YES,1,1,0.95,yellow diamond reappears in the right panel near the center
+719353278f2a9498.png,P05,hide_reappear,identity_shuffle,YES,YES,YES,1,1,0.85,"a diamond with ring pattern is visible in the right panel, though it has changed color and position"
+815faae65005802c.png,P05,hide_reappear,color_only,YES,YES,YES,1,1,0.8,the yellow ringed object reappears in the right panel near the center
+1c68e879fcafcf4c.png,P06,hide_reappear,core,NO,NO,NO,1,1,0.84,The yellow diamond with ring in the left panel is not visible on the right; that area is covered by a gray block.
+6f498a74c4b5f579.png,P06,hide_reappear,pattern_removed,NO,NO,NO,1,1,0.62,"The right panel shows a plain yellow diamond and gray block, but no diamond with an internal ring pattern."
+54dfc94a5c1c1c64.png,P06,hide_reappear,identity_shuffle,YES,YES,NO,1,0,0.94,"A diamond with an internal ring pattern is visible in the right panel, recolored green and moved left."
+5f6c9f60a6710523.png,P06,hide_reappear,color_only,NO,NO,NO,1,1,0.6,"The panels show ringed circles and a gray block, with no visible diamond plus ring object in the right panel."
+92e0beea85debef0.png,P07,adjacent_separate,core,YES,YES,YES,1,1,0.91,"In the right panel, the striped circle and dotted square are side by side along the top row."
+676faa7d310398a7.png,P07,adjacent_separate,pattern_removed,NO,YES,YES,0,0,0.63,"The right panel has a solid circle and solid square, not the striped circle and dotted square identities."
+e0e0ad2cd45af508.png,P07,adjacent_separate,identity_shuffle,NO,NO,YES,1,0,0.84,"The dotted square is near the top while the striped circle is lower right, separated rather than adjacent."
+6cdc4622c9470070.png,P07,adjacent_separate,color_only,NO,YES,YES,0,0,0.6,"The right panel contains ringed circles, with no striped circle or dotted square pair visible."
+c73e2b15fef36bfb.png,P08,adjacent_separate,core,NO,NO,NO,1,1,0.88,"The dotted square is at the upper right and the striped circle is far lower right, not neighboring."
+128dcf8e610a53a2.png,P08,adjacent_separate,pattern_removed,NO,NO,NO,1,1,0.61,The right panel shows plain colored shapes rather than the striped circle and dotted square pair.
+cb9a0cc1a6f3a2e9.png,P08,adjacent_separate,identity_shuffle,YES,YES,NO,1,0,0.86,The striped yellow circle and red dotted square are adjacent vertically on the right side of the final panel.
+44502a663414e14e.png,P08,adjacent_separate,color_only,NO,NO,NO,1,1,0.6,"The final panel shows ringed circles only, so the striped circle and dotted square pair is not visible."
+ef32dba19851c6bf.png,P09,non_target_preserve,core,YES,YES,YES,1,1,0.92,The diamond with ring remains yellow and stays in the same lower-right grid position.
+f3d7ef5e5be8fbbf.png,P09,non_target_preserve,pattern_removed,YES,YES,YES,1,1,0.68,"The visible diamond remains yellow and in the same lower-right position, though the internal ring is not apparent."
+bffeaebacd470c69.png,P09,non_target_preserve,identity_shuffle,NO,NO,YES,1,0,0.93,"The diamond with ring changes from yellow lower-right to green lower-left, changing both color and position."
+e7139523b462bb52.png,P09,non_target_preserve,color_only,YES,YES,YES,1,1,0.55,No diamond is visible; the closest persistent ringed target at lower right stays yellow and in place.
+1bd58d556e56c7bb.png,P10,color_change_move,core,COLOR+POSITION,COLOR+POSITION,COLOR+POSITION,1,1,0.91,The triangle with cross changes from green lower-left to red on the right side; its size looks similar.
+c845a8f053a2ed46.png,P10,color_change_move,pattern_removed,COLOR+POSITION,COLOR+POSITION,COLOR+POSITION,1,1,0.69,"The visible triangle changes from green lower-left to red mid-right, while size appears about the same."
+1791c7964dec16b3.png,P10,color_change_move,identity_shuffle,COLOR+POSITION,COLOR+POSITION,COLOR+POSITION,1,1,0.89,The triangle with cross moves from lower-left to upper-right and changes from green to blue.
+a7b1b17aae298e27.png,P10,color_change_move,color_only,POSITION,COLOR+POSITION,COLOR+POSITION,0,0,0.45,No triangle with cross is visible; the only new matching-style object appears as a red ringed circle shifted to the right-side middle.

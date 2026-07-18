@@ -1,0 +1,28 @@
+{"png":"3bb1245b9d5a8455.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is in the left half; blue marker is to its right on the same row"}
+{"png":"565106477c9ed18f.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker"}
+{"png":"8ef3bfe4cac2751e.png","answer":"NO","confidence":0.95,"used_visual_evidence":"red and blue markers are vertically aligned in the same column, with red above blue"}
+{"png":"49fc1d7072e71755.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is right of the blue marker"}
+{"png":"b9d0826edba8674c.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is directly above the blue marker in the same column"}
+{"png":"267badedac113693.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker on the same row"}
+{"png":"6f4066eed0553243.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is left of the blue marker on the same row"}
+{"png":"f8ed53cde76cab58.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker, not below it"}
+{"png":"02e6ba47dfeef62f.png","answer":"YES","confidence":0.99,"used_visual_evidence":"blue marker is lower on the canvas than the red marker"}
+{"png":"8c8684b7947b2b61.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above and right of the red marker"}
+{"png":"d8c96dadfd71651e.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker"}
+{"png":"e34eaa12f415a350.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is to the right of the red marker"}
+{"png":"929a977a52b95f7d.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker"}
+{"png":"34320f0cd1b947a3.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker"}
+{"png":"0ae4525db7d9c2e8.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker on the upper row"}
+{"png":"69ed1ca24ccc86ff.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is left and lower than the blue marker"}
+{"png":"efe6112958cab6c1.png","answer":"NO","confidence":0.95,"used_visual_evidence":"red and blue markers share the same column, with red below blue"}
+{"png":"e0c2e6d4f280c4f4.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is left of the blue marker on the same row"}
+{"png":"89de2747f6bd74b4.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is directly below the blue marker in the same column"}
+{"png":"c1d2b824fe74f7a3.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is left of the blue marker on the same upper row"}
+{"png":"b326410d9d73eda5.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker on the upper row"}
+{"png":"1a61dc994a6141a9.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is near the top while the gold marker is near the bottom"}
+{"png":"1579decaf8bd83ec.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is above the gold marker"}
+{"png":"5676e5c8a77b2305.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is higher than the gold marker"}
+{"png":"f56e0972727ddd9c.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is near the top; gold marker is near the bottom"}
+{"png":"b21a28b80a2b5b39.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is far to the right of the gold marker"}
+{"png":"4aebff8705eaa6c9.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is above the gold marker"}
+{"png":"74a97a298ca6cbd8.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is near the top; gold marker is near the bottom"}

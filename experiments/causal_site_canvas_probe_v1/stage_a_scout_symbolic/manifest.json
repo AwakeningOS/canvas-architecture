@@ -1,0 +1,9 @@
+{
+  "experiment_id": "causal_site_canvas_probe_v1_stage_a_scout_symbolic",
+  "date": "2026-07-18",
+  "status": "cpu_symbolic_scout",
+  "scope": "Symbol-only Stage A. The Continuer receives no evidence text and no cause/action descriptions, only Canvas grammar plus C/A IDs. Canvas includes candidate/action nodes and support/suppress links.",
+  "num_tasks": 5,
+  "conditions": ["SYMBOLIC_CAUSAL_CANVAS", "SYMBOLIC_SHUFFLED_CANVAS", "SYMBOLIC_CAUSAL_TEXT", "QONLY_SYMBOLIC"],
+  "claim_limit": "Still uses synthetic pseudo-causal sites, not real internal activations."
+}

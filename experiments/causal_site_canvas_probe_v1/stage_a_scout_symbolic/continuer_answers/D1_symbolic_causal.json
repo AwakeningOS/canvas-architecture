@@ -1,0 +1,17 @@
+{
+  "task": "D1",
+  "condition": "symbolic_causal",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.94,
+    "used_cues": [
+      "blue evidence nodes connect by black support lines to C1 and A1",
+      "C1 and A1 have emphasized borders",
+      "red dashed suppression targets alternative cause nodes",
+      "yellow competing evidence supports C2 but is smaller/weaker than blue support path",
+      "larger red node suppresses competing alternatives"
+    ]
+  },
+  "correct": true
+}

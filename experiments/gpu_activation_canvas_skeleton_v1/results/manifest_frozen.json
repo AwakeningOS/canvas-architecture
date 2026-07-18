@@ -1,0 +1,38 @@
+{
+  "experiment_id": "gpu_activation_canvas_skeleton_v1",
+  "date": "2026-07-18",
+  "status": "fake_data_skeleton",
+  "gpu_required": false,
+  "purpose": "Build the file-contract and control-generation pipeline for future real activation Canvas experiments.",
+  "activation_contract": {
+    "format": "jsonl",
+    "required_fields": [
+      "example_id",
+      "layer",
+      "token_index",
+      "site_id",
+      "activation",
+      "causal_score",
+      "magnitude_score",
+      "j_space",
+      "candidate_effect"
+    ]
+  },
+  "controls": [
+    "qonly",
+    "random_sites",
+    "magnitude_sites",
+    "coordinate_shuffle",
+    "color_shuffle"
+  ],
+  "claim_limit": "Fake-data plumbing only; replace fake_activations with real model activations before making empirical claims.",
+  "frozen_hashes": {
+    "manifest.json": "45c8a1df00e5ea684f895f66645750f5e7b7cd0550b9bfd01847b0989af96ea5",
+    "docs/file_contracts.md": "1478719037d681cfbff83589b60db82b21c0eb9c66add2ab96281c37a5ee4c94",
+    "run_fake_pipeline.py": "7027dfb756e0c6d68276e47bec698c31f391b6f22094496b853ad0b44c413eb1",
+    "patch_targets/patch_targets.json": "df6e2c5cecdad8cfda9fa208eed9a3740da264383789294f89f46c3de29f85c3",
+    "scores/scores.csv": "dda056b3d51019f8ca52cc5517a1debf07c0b2256c09551d8f06c5eb1d4657e7",
+    "bootstrap/bootstrap_summary.json": "f32891ae96da844739459005ec83571b6fc57b7cc5a11ea9cbaa829d3a6bfe97",
+    "results/leakage_checks.json": "67f42f851d4aec1be8196593e5b3a70bf093f51593b68581c5d139af482b33e1"
+  }
+}

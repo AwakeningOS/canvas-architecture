@@ -1,0 +1,40 @@
+{"png":"7781e51b04c1bca9.png","answer":"C","confidence":0.9,"used_visual_evidence":"red striped circle from left appears on right panel at the central-right/right edge area"}
+{"png":"39948bbd4ca86957.png","answer":"C","confidence":0.85,"used_visual_evidence":"red circle from upper left reappears on right panel along the right side around mid height"}
+{"png":"079fbac8965e3860.png","answer":"D","confidence":0.75,"used_visual_evidence":"striped circle identity reappears as the yellow striped circle in the lower-right half of the right panel"}
+{"png":"cbccb33f8ff2e282.png","answer":"C","confidence":0.9,"used_visual_evidence":"red ringed circle from upper left reappears on the right panel at the central-right edge"}
+{"png":"8801a9e260ad9de1.png","answer":"COLOR","confidence":0.95,"used_visual_evidence":"dotted square stays in the upper-right position and same size but changes from blue to purple"}
+{"png":"4b05f555917c5aa3.png","answer":"COLOR","confidence":0.9,"used_visual_evidence":"square remains upper right with same size while its fill changes from blue to purple"}
+{"png":"2582e58ee34020cc.png","answer":"COLOR+POSITION","confidence":0.95,"used_visual_evidence":"dotted square changes from blue upper right to red upper left with similar size"}
+{"png":"1267708d99826c07.png","answer":"COLOR","confidence":0.85,"used_visual_evidence":"the top-right patterned object stays in place and size but changes from blue to purple"}
+{"png":"650545cddbafd82e.png","answer":"YES","confidence":0.95,"used_visual_evidence":"striped circle moves to the former dotted-square upper-right position and dotted square moves to the former circle upper-left position"}
+{"png":"1a7b23423e361fa8.png","answer":"YES","confidence":0.95,"used_visual_evidence":"circle and square exchange the two upper positions between left and right panels"}
+{"png":"ec0106473a6071b4.png","answer":"NO","confidence":0.9,"used_visual_evidence":"dotted square remains upper right while the striped circle moves elsewhere, so the two do not exchange positions"}
+{"png":"0c05517ce681282c.png","answer":"YES","confidence":0.9,"used_visual_evidence":"the two top ringed circular objects exchange the upper-left and upper-right positions"}
+{"png":"3be492675b1adaad.png","answer":"SIZE","confidence":0.95,"used_visual_evidence":"green triangle with cross remains lower left but is visibly larger in the right panel"}
+{"png":"2665327932b00cc9.png","answer":"NONE","confidence":0.8,"used_visual_evidence":"green triangle appears in the same lower-left position with matching color and similar size"}
+{"png":"937773c71771ff02.png","answer":"COLOR+POSITION","confidence":0.95,"used_visual_evidence":"triangle with cross changes from green lower left to blue upper right while size appears similar"}
+{"png":"20ce55bf86d3433d.png","answer":"SIZE","confidence":0.8,"used_visual_evidence":"the lower-left patterned target stays in place and color but becomes larger in the right panel"}
+{"png":"e1a10fda48992a81.png","answer":"YES","confidence":0.95,"used_visual_evidence":"yellow diamond with ring is visible again in the right panel, shifted toward the center"}
+{"png":"392170ad84e17f6b.png","answer":"YES","confidence":0.95,"used_visual_evidence":"yellow diamond reappears in the right panel near the center"}
+{"png":"719353278f2a9498.png","answer":"YES","confidence":0.85,"used_visual_evidence":"a diamond with ring pattern is visible in the right panel, though it has changed color and position"}
+{"png":"815faae65005802c.png","answer":"YES","confidence":0.8,"used_visual_evidence":"the yellow ringed object reappears in the right panel near the center"}
+{"png":"1c68e879fcafcf4c.png","answer":"NO","confidence":0.84,"used_visual_evidence":"The yellow diamond with ring in the left panel is not visible on the right; that area is covered by a gray block."}
+{"png":"6f498a74c4b5f579.png","answer":"NO","confidence":0.62,"used_visual_evidence":"The right panel shows a plain yellow diamond and gray block, but no diamond with an internal ring pattern."}
+{"png":"54dfc94a5c1c1c64.png","answer":"YES","confidence":0.94,"used_visual_evidence":"A diamond with an internal ring pattern is visible in the right panel, recolored green and moved left."}
+{"png":"5f6c9f60a6710523.png","answer":"NO","confidence":0.60,"used_visual_evidence":"The panels show ringed circles and a gray block, with no visible diamond plus ring object in the right panel."}
+{"png":"92e0beea85debef0.png","answer":"YES","confidence":0.91,"used_visual_evidence":"In the right panel, the striped circle and dotted square are side by side along the top row."}
+{"png":"676faa7d310398a7.png","answer":"NO","confidence":0.63,"used_visual_evidence":"The right panel has a solid circle and solid square, not the striped circle and dotted square identities."}
+{"png":"e0e0ad2cd45af508.png","answer":"NO","confidence":0.84,"used_visual_evidence":"The dotted square is near the top while the striped circle is lower right, separated rather than adjacent."}
+{"png":"6cdc4622c9470070.png","answer":"NO","confidence":0.60,"used_visual_evidence":"The right panel contains ringed circles, with no striped circle or dotted square pair visible."}
+{"png":"c73e2b15fef36bfb.png","answer":"NO","confidence":0.88,"used_visual_evidence":"The dotted square is at the upper right and the striped circle is far lower right, not neighboring."}
+{"png":"128dcf8e610a53a2.png","answer":"NO","confidence":0.61,"used_visual_evidence":"The right panel shows plain colored shapes rather than the striped circle and dotted square pair."}
+{"png":"cb9a0cc1a6f3a2e9.png","answer":"YES","confidence":0.86,"used_visual_evidence":"The striped yellow circle and red dotted square are adjacent vertically on the right side of the final panel."}
+{"png":"44502a663414e14e.png","answer":"NO","confidence":0.60,"used_visual_evidence":"The final panel shows ringed circles only, so the striped circle and dotted square pair is not visible."}
+{"png":"ef32dba19851c6bf.png","answer":"YES","confidence":0.92,"used_visual_evidence":"The diamond with ring remains yellow and stays in the same lower-right grid position."}
+{"png":"f3d7ef5e5be8fbbf.png","answer":"YES","confidence":0.68,"used_visual_evidence":"The visible diamond remains yellow and in the same lower-right position, though the internal ring is not apparent."}
+{"png":"bffeaebacd470c69.png","answer":"NO","confidence":0.93,"used_visual_evidence":"The diamond with ring changes from yellow lower-right to green lower-left, changing both color and position."}
+{"png":"e7139523b462bb52.png","answer":"YES","confidence":0.55,"used_visual_evidence":"No diamond is visible; the closest persistent ringed target at lower right stays yellow and in place."}
+{"png":"1bd58d556e56c7bb.png","answer":"COLOR+POSITION","confidence":0.91,"used_visual_evidence":"The triangle with cross changes from green lower-left to red on the right side; its size looks similar."}
+{"png":"c845a8f053a2ed46.png","answer":"COLOR+POSITION","confidence":0.69,"used_visual_evidence":"The visible triangle changes from green lower-left to red mid-right, while size appears about the same."}
+{"png":"1791c7964dec16b3.png","answer":"COLOR+POSITION","confidence":0.89,"used_visual_evidence":"The triangle with cross moves from lower-left to upper-right and changes from green to blue."}
+{"png":"a7b1b17aae298e27.png","answer":"POSITION","confidence":0.45,"used_visual_evidence":"No triangle with cross is visible; the only new matching-style object appears as a red ringed circle shifted to the right-side middle."}

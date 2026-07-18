@@ -1,0 +1,13 @@
+{
+  "meaning_preserve": [
+    "rotate_90_meaning_preserve",
+    "mirror_x_meaning_preserve"
+  ],
+  "meaning_change": [
+    "coordinate_shuffle",
+    "rotate_90_meaning_change",
+    "mirror_x_meaning_change",
+    "color_shuffle"
+  ],
+  "note": "Score transformed-answer accuracy separately from answer-changed diagnostics."
+}

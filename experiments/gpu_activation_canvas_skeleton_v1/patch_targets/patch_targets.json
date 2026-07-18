@@ -1,0 +1,196 @@
+{
+  "targets": [
+    {
+      "example_id": "E001",
+      "site_id": "E001_L10_T22_S02",
+      "layer": 10,
+      "token_index": 22,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E001",
+      "site_id": "E001_L9_T29_S09",
+      "layer": 9,
+      "token_index": 29,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E001",
+      "site_id": "E001_L10_T26_S06",
+      "layer": 10,
+      "token_index": 26,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E002",
+      "site_id": "E002_L11_T27_S07",
+      "layer": 11,
+      "token_index": 27,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E002",
+      "site_id": "E002_L10_T26_S06",
+      "layer": 10,
+      "token_index": 26,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E002",
+      "site_id": "E002_L9_T21_S01",
+      "layer": 9,
+      "token_index": 21,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E003",
+      "site_id": "E003_L11_T23_S03",
+      "layer": 11,
+      "token_index": 23,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E003",
+      "site_id": "E003_L10_T26_S06",
+      "layer": 10,
+      "token_index": 26,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E003",
+      "site_id": "E003_L9_T25_S05",
+      "layer": 9,
+      "token_index": 25,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E004",
+      "site_id": "E004_L9_T29_S09",
+      "layer": 9,
+      "token_index": 29,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E004",
+      "site_id": "E004_L9_T21_S01",
+      "layer": 9,
+      "token_index": 21,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E004",
+      "site_id": "E004_L9_T25_S05",
+      "layer": 9,
+      "token_index": 25,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E005",
+      "site_id": "E005_L8_T24_S04",
+      "layer": 8,
+      "token_index": 24,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E005",
+      "site_id": "E005_L8_T28_S08",
+      "layer": 8,
+      "token_index": 28,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E005",
+      "site_id": "E005_L11_T27_S07",
+      "layer": 11,
+      "token_index": 27,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E006",
+      "site_id": "E006_L10_T22_S02",
+      "layer": 10,
+      "token_index": 22,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E006",
+      "site_id": "E006_L8_T20_S00",
+      "layer": 8,
+      "token_index": 20,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E006",
+      "site_id": "E006_L8_T28_S08",
+      "layer": 8,
+      "token_index": 28,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E007",
+      "site_id": "E007_L11_T27_S07",
+      "layer": 11,
+      "token_index": 27,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E007",
+      "site_id": "E007_L10_T26_S06",
+      "layer": 10,
+      "token_index": 26,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E007",
+      "site_id": "E007_L10_T22_S02",
+      "layer": 10,
+      "token_index": 22,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E008",
+      "site_id": "E008_L9_T29_S09",
+      "layer": 9,
+      "token_index": 29,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E008",
+      "site_id": "E008_L11_T23_S03",
+      "layer": 11,
+      "token_index": 23,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    },
+    {
+      "example_id": "E008",
+      "site_id": "E008_L10_T22_S02",
+      "layer": 10,
+      "token_index": 22,
+      "operation": "ablate_or_patch",
+      "selection": "top_causal_fake"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "internal_recursive_canvas_harness_v0",
+  "status": "frozen_pre_gpu_cpu_fake_tensor_only",
+  "api": ["reset", "write(h_t)", "read(query)", "step", "stats"],
+  "representations": ["recursive_vector", "slots_64x256", "canvas_8x8x256", "sliding_window_kv_64x256"],
+  "capacity_controls": {"slots": 16384, "canvas": 16384, "sliding_window_kv": 16384},
+  "compute_control": {"top_k": 4, "no_dense_canvas_attention": true, "no_full_canvas_rebuild": true, "per_step_causal_analysis": false},
+  "future_task": {"train_objects": 6, "eval_objects": [6,12,20], "update_lengths": [5,20,50], "events": ["correction","move","count","identity_rebinding"], "backbone": "frozen", "trainable": ["writer","reader"]},
+  "task_contract": "state_task.py; fake h_t encoder is smoke-test-only and cannot be used as a performance result"
+}

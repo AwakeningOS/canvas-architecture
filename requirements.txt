@@ -1,0 +1,3 @@
+# CPU harness validated with this installed build. GPU runs require a separately
+# frozen environment lock because the CUDA/PyTorch wheel is hardware-specific.
+torch==2.13.0+cu130

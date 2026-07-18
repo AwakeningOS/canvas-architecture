@@ -1,0 +1,16 @@
+{
+  "task": "D1",
+  "condition": "no_highlight",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.86,
+    "used_cues": [
+      "multiple black support lines from blue evidence nodes converge on C1",
+      "multiple black support lines converge on A1",
+      "red dashed suppression lines point toward alternative causes C2 and C3",
+      "A1 is the only action receiving visible support lines"
+    ]
+  },
+  "correct": true
+}

@@ -1,0 +1,17 @@
+{
+  "experiment_id": "object_persistence_rebinding_canvas_v1",
+  "date": "2026-07-18",
+  "status": "scaffold_not_evaluated",
+  "purpose": "Test whether a multimodal reader can track object identity across movement, color change, crossing, local attribute update, temporary occlusion/reappearance, adjacency, and separation using non-text persistent IDs.",
+  "vlm_input_policy": "randomized PNG filenames only",
+  "persistent_identity_channels": [
+    "shape",
+    "internal_pattern"
+  ],
+  "mutable_attribute_channels": [
+    "color",
+    "position",
+    "size"
+  ],
+  "claim_limit": "External PNG object-persistence scout only; not evidence of internal recursive Canvas superiority."
+}

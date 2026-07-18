@@ -1,0 +1,5 @@
+{
+  "banned_token_hits": {},
+  "passed": true,
+  "note": "Checks SVG source only; rendered-image OCR is a separate audit."
+}

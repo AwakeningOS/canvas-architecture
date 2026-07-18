@@ -1,0 +1,9 @@
+{
+  "target_selection_accuracy": 0.2,
+  "operation_accuracy": 1.0,
+  "attribute_value_accuracy": 1.0,
+  "exact_edit_accuracy": 0.2,
+  "non_target_preservation": 0.968174982911825,
+  "full_state_accuracy": 0.2,
+  "n_steps": 35
+}

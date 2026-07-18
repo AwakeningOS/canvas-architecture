@@ -1,0 +1,16 @@
+{
+  "task": "D1",
+  "condition": "position_only",
+  "response": {
+    "cause": "C2",
+    "action": "A1",
+    "confidence": 0.74,
+    "used_cues": [
+      "strong blue evidence sites cluster nearest the C2 row among cause candidates",
+      "lower strong blue evidence sites cluster nearest the A1 row among action candidates",
+      "ignored labels/content and used only spatial proximity"
+    ]
+  },
+  "correct": false,
+  "note": "Action correct but cause wrong. Position-only layout failed to convey the intended cause."
+}

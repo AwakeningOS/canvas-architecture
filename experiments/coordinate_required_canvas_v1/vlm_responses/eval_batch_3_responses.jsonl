@@ -1,0 +1,28 @@
+{"png":"d8f23d5e18cbe15f.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Red's faint prior dots are left of current red, while blue is immediately to the right."}
+{"png":"d4a9279a21165476.png","answer":"NO","confidence":0.8,"used_visual_evidence":"Current red is at the lower right, far below blue near the upper right; no visible approach trail toward blue."}
+{"png":"5251c94b86a0c60d.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Red's faint prior dots are above the current red on the same column as blue below, so red moved downward toward blue."}
+{"png":"48e35ef62fa6b438.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Blue is left of red, and the faint red trail extends farther right, indicating red moved left toward blue."}
+{"png":"29e7688a8037107e.png","answer":"YES","confidence":0.95,"used_visual_evidence":"The red trail is above the current red, and blue is below red on the same vertical line."}
+{"png":"050d6b3917722edb.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Faint red positions are to the right of current red; blue is just to red's left."}
+{"png":"b6b059b93dafcd2f.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Red moved from faint dots on the left to current red beside blue on the right."}
+{"png":"0d3dbe3d51ee5083.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red's faint prior positions are left of current red, while blue is farther left; red moved away from blue."}
+{"png":"97e99b0fd2f50d27.png","answer":"NO","confidence":0.75,"used_visual_evidence":"Current red is low on the left and remains far below blue; no red trail shows a clear move toward blue."}
+{"png":"f52af6479e236d8b.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red's faint trail is above the current lower-left red, while blue is also above; red moved downward away from blue."}
+{"png":"2a9c036b7a1c2fbf.png","answer":"NO","confidence":0.85,"used_visual_evidence":"Current red is lower left, while blue is to the right; faint red dots are not closer-to-current toward blue."}
+{"png":"481dda80d4e61e3c.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red's faint prior dots sit above/right of current red, closer to blue than the current lower-left red."}
+{"png":"01969a63b9d8aef5.png","answer":"NO","confidence":0.85,"used_visual_evidence":"Red is at the lower left and blue is to the right; the faint trail does not progress toward blue."}
+{"png":"53271b6ac642bdca.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red moved along the lower row to the far right, away from blue positioned lower-left."}
+{"png":"ce04eebf497ddc72.png","answer":"YES","confidence":0.98,"used_visual_evidence":"Horizontally, red is left, blue is to its right, and green is farther right."}
+{"png":"5d3ea1000553d33c.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Blue is far left/lower, while red is left of green but not followed by blue then green."}
+{"png":"78cd58a3fd3d12bc.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Red, blue, and green share the same x-position rather than forming a left-to-right order."}
+{"png":"da076733243c357c.png","answer":"NO","confidence":0.98,"used_visual_evidence":"From left to right the visible order is green, blue, red."}
+{"png":"c78a1e77790f1401.png","answer":"YES","confidence":0.98,"used_visual_evidence":"On the shared vertical line, red is above blue and blue is above green."}
+{"png":"69e32aef279d1b96.png","answer":"YES","confidence":0.98,"used_visual_evidence":"From right to left the horizontal order is red, then blue, then green."}
+{"png":"1decda6914a8b4d7.png","answer":"YES","confidence":0.98,"used_visual_evidence":"Red is the leftmost of the three, blue is middle-right, and green is far right."}
+{"png":"2365d47c09ee3a16.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Along the row, the order from left to right is green, blue, red."}
+{"png":"3971234de5ea48e6.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Green is left of blue, and red is farthest right/lower, so the left-to-right order is not red, blue, green."}
+{"png":"e70ce14191afa5a2.png","answer":"NO","confidence":0.98,"used_visual_evidence":"The three colors are vertically aligned, not ordered horizontally from red to blue to green."}
+{"png":"5b529fbdb624d976.png","answer":"YES","confidence":0.98,"used_visual_evidence":"Red is left, blue is in the middle, and green is right on the same row."}
+{"png":"3941fc2de2f84ce9.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Top to bottom on the column is green, then blue, then red."}
+{"png":"a1725eb1ee3daa29.png","answer":"NO","confidence":0.98,"used_visual_evidence":"From right to left the order is green, blue, red, not red, blue, green."}
+{"png":"04774acc08c9c201.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Left to right, the aligned row shows green, then blue, then red."}

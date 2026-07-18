@@ -1,0 +1,14 @@
+{
+  "id": "D1",
+  "causes": {
+    "C1": "フィルタ詰まり",
+    "C2": "ポンプ故障",
+    "C3": "ソフト停止"
+  },
+  "actions": {
+    "A1": "フィルタ差圧を確認",
+    "A2": "ポンプを交換",
+    "A3": "制御ログを再起動"
+  },
+  "question": "Choose one cause ID and one action ID. No evidence is provided."
+}

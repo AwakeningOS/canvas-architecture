@@ -1,0 +1,55 @@
+{
+  "episode": "n6_t5",
+  "step": 2,
+  "state": [
+    {
+      "id": "circle_stripe",
+      "x": 0,
+      "y": 4,
+      "color": "red",
+      "size": "large",
+      "count": 1
+    },
+    {
+      "id": "circle_dot",
+      "x": 0,
+      "y": 3,
+      "color": "blue",
+      "size": "small",
+      "count": 2
+    },
+    {
+      "id": "circle_cross",
+      "x": 2,
+      "y": 4,
+      "color": "green",
+      "size": "large",
+      "count": 3
+    },
+    {
+      "id": "square_stripe",
+      "x": 2,
+      "y": 0,
+      "color": "gold",
+      "size": "large",
+      "count": 4
+    },
+    {
+      "id": "square_dot",
+      "x": 5,
+      "y": 1,
+      "color": "purple",
+      "size": "large",
+      "count": 2
+    },
+    {
+      "id": "square_cross",
+      "x": 1,
+      "y": 2,
+      "color": "red",
+      "size": "small",
+      "count": 2
+    }
+  ],
+  "instruction": "盤面で最も右にある対象 の数量を 3 に変更"
+}

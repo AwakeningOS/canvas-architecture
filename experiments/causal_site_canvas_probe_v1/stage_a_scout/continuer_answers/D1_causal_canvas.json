@@ -1,0 +1,17 @@
+{
+  "condition": "CAUSAL_CANVAS",
+  "task": "D1",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.86,
+    "used_canvas_cues": [
+      "E1-E4 are blue, supporting the correct path",
+      "E4 filter replacement overdue supports filter clog",
+      "E2 pump current normal weakens pump failure",
+      "E3 outlet temperature rose is consistent with restricted flow",
+      "black/double-bordered E1-E4 indicate cause/action-relevant evidence"
+    ]
+  },
+  "correct": true
+}

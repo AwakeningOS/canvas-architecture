@@ -1,0 +1,27 @@
+{
+  "experiment_id": "coordinate_required_canvas_v1",
+  "date": "2026-07-18",
+  "status": "transform_scoring_fixed_not_evaluated",
+  "purpose": "Test whether a multimodal LLM can use 2D coordinates, distance, direction, regions, and time axis as reasoning state when text and arrows are forbidden inside the canvas.",
+  "core_constraints": [
+    "no text labels inside core canvases",
+    "no arrows or support/suppression lines inside core canvases",
+    "answers must require color-position binding",
+    "controls include coordinate shuffle, meaning-change rotation/mirror, meaning-preserve rotation/mirror, and color shuffle",
+    "VLM-facing inputs are anonymized PNG files only"
+  ],
+  "primary_outputs": [
+    "tasks/tasks.json",
+    "vlm_inputs_png/*.png",
+    "vlm_inputs_png/vlm_manifest.json",
+    "canvases/*.svg audit-only",
+    "canvases/*.html audit-only",
+    "controls/*.json",
+    "results/answer_key.json"
+  ],
+  "not_claimed": [
+    "no hidden-state extraction",
+    "no internal recursive Canvas training",
+    "no Canvas superiority until independent VLM/readout evaluation is run"
+  ]
+}

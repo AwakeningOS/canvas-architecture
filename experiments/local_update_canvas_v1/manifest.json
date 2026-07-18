@@ -1,0 +1,12 @@
+{
+  "experiment_id": "local-update-canvas-v1",
+  "status": "pre-registered scaffold; no VLM result yet",
+  "goal": "Measure whether a JSON-only updater can apply repeated local edits to a visual state medium without corrupting non-target objects.",
+  "representations": ["canvas_2d", "slots_1d", "text_table", "coordinate_shuffle"],
+  "object_counts": [6, 12, 20],
+  "update_lengths": [5, 10, 20],
+  "persistent_identity": "4 shapes x 5 internal patterns = 20 non-text IDs",
+  "mutable_attributes": ["position", "color", "size", "count"],
+  "primary_metrics": ["target_selection_accuracy", "operation_accuracy", "attribute_value_accuracy", "non_target_preservation", "full_state_accuracy"],
+  "evaluation_rule": "Only a JSON edit command may be emitted by the updater. A deterministic editor applies it. The reader sees only the final rendered state."
+}

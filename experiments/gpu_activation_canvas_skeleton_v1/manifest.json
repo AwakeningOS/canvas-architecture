@@ -1,0 +1,29 @@
+{
+  "experiment_id": "gpu_activation_canvas_skeleton_v1",
+  "date": "2026-07-18",
+  "status": "fake_data_skeleton",
+  "gpu_required": false,
+  "purpose": "Build the file-contract and control-generation pipeline for future real activation Canvas experiments.",
+  "activation_contract": {
+    "format": "jsonl",
+    "required_fields": [
+      "example_id",
+      "layer",
+      "token_index",
+      "site_id",
+      "activation",
+      "causal_score",
+      "magnitude_score",
+      "j_space",
+      "candidate_effect"
+    ]
+  },
+  "controls": [
+    "qonly",
+    "random_sites",
+    "magnitude_sites",
+    "coordinate_shuffle",
+    "color_shuffle"
+  ],
+  "claim_limit": "Fake-data plumbing only; replace fake_activations with real model activations before making empirical claims."
+}

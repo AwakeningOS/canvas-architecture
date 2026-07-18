@@ -1,0 +1,84 @@
+{"png":"3bb1245b9d5a8455.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is in the left half; blue marker is to its right on the same row"}
+{"png":"565106477c9ed18f.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker"}
+{"png":"8ef3bfe4cac2751e.png","answer":"NO","confidence":0.95,"used_visual_evidence":"red and blue markers are vertically aligned in the same column, with red above blue"}
+{"png":"49fc1d7072e71755.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is right of the blue marker"}
+{"png":"b9d0826edba8674c.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is directly above the blue marker in the same column"}
+{"png":"267badedac113693.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker on the same row"}
+{"png":"6f4066eed0553243.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is left of the blue marker on the same row"}
+{"png":"f8ed53cde76cab58.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker, not below it"}
+{"png":"02e6ba47dfeef62f.png","answer":"YES","confidence":0.99,"used_visual_evidence":"blue marker is lower on the canvas than the red marker"}
+{"png":"8c8684b7947b2b61.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above and right of the red marker"}
+{"png":"d8c96dadfd71651e.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker"}
+{"png":"e34eaa12f415a350.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is to the right of the red marker"}
+{"png":"929a977a52b95f7d.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker"}
+{"png":"34320f0cd1b947a3.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue marker is above the red marker"}
+{"png":"0ae4525db7d9c2e8.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker on the upper row"}
+{"png":"69ed1ca24ccc86ff.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is left and lower than the blue marker"}
+{"png":"efe6112958cab6c1.png","answer":"NO","confidence":0.95,"used_visual_evidence":"red and blue markers share the same column, with red below blue"}
+{"png":"e0c2e6d4f280c4f4.png","answer":"NO","confidence":0.99,"used_visual_evidence":"red marker is left of the blue marker on the same row"}
+{"png":"89de2747f6bd74b4.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is directly below the blue marker in the same column"}
+{"png":"c1d2b824fe74f7a3.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is left of the blue marker on the same upper row"}
+{"png":"b326410d9d73eda5.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red marker is to the right of the blue marker on the upper row"}
+{"png":"1a61dc994a6141a9.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is near the top while the gold marker is near the bottom"}
+{"png":"1579decaf8bd83ec.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is above the gold marker"}
+{"png":"5676e5c8a77b2305.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is higher than the gold marker"}
+{"png":"f56e0972727ddd9c.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is near the top; gold marker is near the bottom"}
+{"png":"b21a28b80a2b5b39.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is far to the right of the gold marker"}
+{"png":"4aebff8705eaa6c9.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is above the gold marker"}
+{"png":"74a97a298ca6cbd8.png","answer":"YES","confidence":0.99,"used_visual_evidence":"green marker is near the top; gold marker is near the bottom"}
+{"png":"17ba2071924bf08f.png","answer":"BLUE","confidence":0.98,"used_visual_evidence":"red is near center-left; blue is directly below it, closer than green at right or gold at upper left"}
+{"png":"298ed9e783ac3a12.png","answer":"BLUE","confidence":0.98,"used_visual_evidence":"blue sits about two grid steps below red; green is farther right and gold is farther upper left"}
+{"png":"c0d76a1aaf1a520c.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is two grid columns left of red on the same row; green and gold require more grid steps"}
+{"png":"3c706032cef85753.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is roughly two rows below red in the same column; green and gold are farther by grid distance"}
+{"png":"c4bc100ee6f23942.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is two grid cells left of red, while green is lower and gold is diagonally farther"}
+{"png":"212fa6793a399f8f.png","answer":"BLUE","confidence":0.97,"used_visual_evidence":"blue is vertically below red by about two cells; green is farther left and gold farther upper right"}
+{"png":"32def6f56a772f5b.png","answer":"BLUE","confidence":0.98,"used_visual_evidence":"blue lies directly below red by about two grid rows; green and gold are farther away"}
+{"png":"ed72381383740f36.png","answer":"GOLD","confidence":0.96,"used_visual_evidence":"gold is one column left and one row below red; blue is farther left and green much lower"}
+{"png":"602bbf29fba6a332.png","answer":"BLUE","confidence":0.55,"used_visual_evidence":"blue and gold both appear about five Manhattan grid steps from the lower-right red point; blue is chosen as the best visual tie"}
+{"png":"9e6033f16321be4e.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold is diagonally up-left from red by one cell each way; blue and green are farther"}
+{"png":"54b6c2f15bc47ad0.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold is one column right and one row below red; blue is farther right and green farther below"}
+{"png":"9ec0de9035990316.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold is closest to red by a short diagonal step; blue is higher and green is far lower-left"}
+{"png":"0ec9f6984c2c2ef5.png","answer":"GOLD","confidence":0.97,"used_visual_evidence":"gold sits just down-right of red; blue is several columns right and green is far below"}
+{"png":"2fef49886bf83407.png","answer":"GOLD","confidence":0.96,"used_visual_evidence":"gold is one column left and one row below red; blue is farther left and green far lower-right"}
+{"png":"32ab07394279a69c.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red and blue are both inside the pale blue upper-left region"}
+{"png":"7f31bf829b6d4dca.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the pale blue upper-left region while red is in the pale purple lower-right region"}
+{"png":"6f586cd1d51aa10f.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red and blue both appear in the pale peach upper-right region"}
+{"png":"37c4a9fac0012b01.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red is in the upper-right pale peach area and blue is also within that upper-right area"}
+{"png":"ff5e24d9b9db313a.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red and blue are both positioned in the pale peach upper-right quadrant"}
+{"png":"c0e0954a48917ec8.png","answer":"YES","confidence":0.96,"used_visual_evidence":"red is at the top right and blue is in the same pale peach upper-right region"}
+{"png":"2517009217250301.png","answer":"YES","confidence":0.99,"used_visual_evidence":"red and blue are both placed in the pale blue upper-left region"}
+{"png":"7d6d0448ec005516.png","answer":"NO","confidence":0.98,"used_visual_evidence":"blue is in the pale blue upper-left region while red is in the pale peach upper-right region"}
+{"png":"7d8259210631217b.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the pale blue upper-left region and red is in the pale purple lower-right region"}
+{"png":"17527be977ae3111.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the pale peach upper-right area while red is in the pale purple lower-right area"}
+{"png":"c6259f1d19cabb73.png","answer":"NO","confidence":0.98,"used_visual_evidence":"red is in the pale blue upper-left region and blue is in the pale peach upper-right region"}
+{"png":"dcfbb45c9fc11aaf.png","answer":"NO","confidence":0.99,"used_visual_evidence":"blue is in the upper-right pale peach region while red is in the lower-right pale purple region"}
+{"png":"303cb137531a493d.png","answer":"NO","confidence":0.98,"used_visual_evidence":"red lies in the upper-left pale blue area and blue lies in the upper-right pale peach area"}
+{"png":"df366d945392e78d.png","answer":"NO","confidence":0.98,"used_visual_evidence":"red is in the pale peach upper-right region while blue is in the pale blue upper-left region"}
+{"png":"d8f23d5e18cbe15f.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Red's faint prior dots are left of current red, while blue is immediately to the right."}
+{"png":"d4a9279a21165476.png","answer":"NO","confidence":0.8,"used_visual_evidence":"Current red is at the lower right, far below blue near the upper right; no visible approach trail toward blue."}
+{"png":"5251c94b86a0c60d.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Red's faint prior dots are above the current red on the same column as blue below, so red moved downward toward blue."}
+{"png":"48e35ef62fa6b438.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Blue is left of red, and the faint red trail extends farther right, indicating red moved left toward blue."}
+{"png":"29e7688a8037107e.png","answer":"YES","confidence":0.95,"used_visual_evidence":"The red trail is above the current red, and blue is below red on the same vertical line."}
+{"png":"050d6b3917722edb.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Faint red positions are to the right of current red; blue is just to red's left."}
+{"png":"b6b059b93dafcd2f.png","answer":"YES","confidence":0.95,"used_visual_evidence":"Red moved from faint dots on the left to current red beside blue on the right."}
+{"png":"0d3dbe3d51ee5083.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red's faint prior positions are left of current red, while blue is farther left; red moved away from blue."}
+{"png":"97e99b0fd2f50d27.png","answer":"NO","confidence":0.75,"used_visual_evidence":"Current red is low on the left and remains far below blue; no red trail shows a clear move toward blue."}
+{"png":"f52af6479e236d8b.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red's faint trail is above the current lower-left red, while blue is also above; red moved downward away from blue."}
+{"png":"2a9c036b7a1c2fbf.png","answer":"NO","confidence":0.85,"used_visual_evidence":"Current red is lower left, while blue is to the right; faint red dots are not closer-to-current toward blue."}
+{"png":"481dda80d4e61e3c.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red's faint prior dots sit above/right of current red, closer to blue than the current lower-left red."}
+{"png":"01969a63b9d8aef5.png","answer":"NO","confidence":0.85,"used_visual_evidence":"Red is at the lower left and blue is to the right; the faint trail does not progress toward blue."}
+{"png":"53271b6ac642bdca.png","answer":"NO","confidence":0.9,"used_visual_evidence":"Red moved along the lower row to the far right, away from blue positioned lower-left."}
+{"png":"ce04eebf497ddc72.png","answer":"YES","confidence":0.98,"used_visual_evidence":"Horizontally, red is left, blue is to its right, and green is farther right."}
+{"png":"5d3ea1000553d33c.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Blue is far left/lower, while red is left of green but not followed by blue then green."}
+{"png":"78cd58a3fd3d12bc.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Red, blue, and green share the same x-position rather than forming a left-to-right order."}
+{"png":"da076733243c357c.png","answer":"NO","confidence":0.98,"used_visual_evidence":"From left to right the visible order is green, blue, red."}
+{"png":"c78a1e77790f1401.png","answer":"YES","confidence":0.98,"used_visual_evidence":"On the shared vertical line, red is above blue and blue is above green."}
+{"png":"69e32aef279d1b96.png","answer":"YES","confidence":0.98,"used_visual_evidence":"From right to left the horizontal order is red, then blue, then green."}
+{"png":"1decda6914a8b4d7.png","answer":"YES","confidence":0.98,"used_visual_evidence":"Red is the leftmost of the three, blue is middle-right, and green is far right."}
+{"png":"2365d47c09ee3a16.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Along the row, the order from left to right is green, blue, red."}
+{"png":"3971234de5ea48e6.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Green is left of blue, and red is farthest right/lower, so the left-to-right order is not red, blue, green."}
+{"png":"e70ce14191afa5a2.png","answer":"NO","confidence":0.98,"used_visual_evidence":"The three colors are vertically aligned, not ordered horizontally from red to blue to green."}
+{"png":"5b529fbdb624d976.png","answer":"YES","confidence":0.98,"used_visual_evidence":"Red is left, blue is in the middle, and green is right on the same row."}
+{"png":"3941fc2de2f84ce9.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Top to bottom on the column is green, then blue, then red."}
+{"png":"a1725eb1ee3daa29.png","answer":"NO","confidence":0.98,"used_visual_evidence":"From right to left the order is green, blue, red, not red, blue, green."}
+{"png":"04774acc08c9c201.png","answer":"NO","confidence":0.98,"used_visual_evidence":"Left to right, the aligned row shows green, then blue, then red."}

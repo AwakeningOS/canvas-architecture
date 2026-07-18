@@ -1,0 +1,50 @@
+{
+  "causal_sites": {
+    "n": 8,
+    "mean": 1,
+    "ci95": [
+      1,
+      1
+    ]
+  },
+  "color_shuffle": {
+    "n": 8,
+    "mean": 1,
+    "ci95": [
+      1,
+      1
+    ]
+  },
+  "coordinate_shuffle": {
+    "n": 8,
+    "mean": 1,
+    "ci95": [
+      1,
+      1
+    ]
+  },
+  "magnitude_sites": {
+    "n": 8,
+    "mean": 1,
+    "ci95": [
+      1,
+      1
+    ]
+  },
+  "qonly": {
+    "n": 8,
+    "mean": 0.5,
+    "ci95": [
+      0.125,
+      0.875
+    ]
+  },
+  "random_sites": {
+    "n": 8,
+    "mean": 1,
+    "ci95": [
+      1,
+      1
+    ]
+  }
+}

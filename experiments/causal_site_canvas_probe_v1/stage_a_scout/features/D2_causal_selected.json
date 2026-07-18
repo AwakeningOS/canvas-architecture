@@ -1,0 +1,82 @@
+[
+  {
+    "site": "E2_mid",
+    "eid": "E2",
+    "x_order": 2,
+    "layer": "mid",
+    "role": "support",
+    "score": 0.9,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E3_mid",
+    "eid": "E3",
+    "x_order": 3,
+    "layer": "mid",
+    "role": "support",
+    "score": 0.9,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E5_mid",
+    "eid": "E5",
+    "x_order": 5,
+    "layer": "mid",
+    "role": "support",
+    "score": 0.9,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E2_late",
+    "eid": "E2",
+    "x_order": 2,
+    "layer": "late",
+    "role": "support",
+    "score": 0.72,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E3_late",
+    "eid": "E3",
+    "x_order": 3,
+    "layer": "late",
+    "role": "support",
+    "score": 0.72,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E5_late",
+    "eid": "E5",
+    "x_order": 5,
+    "layer": "late",
+    "role": "support",
+    "score": 0.72,
+    "effect": "cause_action",
+    "stable": true
+  },
+  {
+    "site": "E1_mid",
+    "eid": "E1",
+    "x_order": 1,
+    "layer": "mid",
+    "role": "contradict_alt",
+    "score": 0.65,
+    "effect": "cause",
+    "stable": true
+  },
+  {
+    "site": "E4_mid",
+    "eid": "E4",
+    "x_order": 4,
+    "layer": "mid",
+    "role": "contradict_alt",
+    "score": 0.65,
+    "effect": "cause",
+    "stable": true
+  }
+]

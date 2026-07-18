@@ -1,0 +1,167 @@
+{
+  "episode": "n20_t20",
+  "step": 8,
+  "state": [
+    {
+      "id": "circle_stripe",
+      "x": 3,
+      "y": 2,
+      "color": "red",
+      "size": "large",
+      "count": 1
+    },
+    {
+      "id": "circle_dot",
+      "x": 1,
+      "y": 0,
+      "color": "blue",
+      "size": "large",
+      "count": 2
+    },
+    {
+      "id": "circle_cross",
+      "x": 0,
+      "y": 0,
+      "color": "green",
+      "size": "large",
+      "count": 3
+    },
+    {
+      "id": "square_stripe",
+      "x": 4,
+      "y": 2,
+      "color": "gold",
+      "size": "small",
+      "count": 1
+    },
+    {
+      "id": "square_dot",
+      "x": 2,
+      "y": 5,
+      "color": "purple",
+      "size": "large",
+      "count": 2
+    },
+    {
+      "id": "square_cross",
+      "x": 0,
+      "y": 2,
+      "color": "red",
+      "size": "small",
+      "count": 2
+    },
+    {
+      "id": "triangle_stripe",
+      "x": 1,
+      "y": 4,
+      "color": "blue",
+      "size": "large",
+      "count": 3
+    },
+    {
+      "id": "triangle_dot",
+      "x": 3,
+      "y": 3,
+      "color": "green",
+      "size": "small",
+      "count": 4
+    },
+    {
+      "id": "triangle_cross",
+      "x": 4,
+      "y": 4,
+      "color": "gold",
+      "size": "large",
+      "count": 1
+    },
+    {
+      "id": "diamond_stripe",
+      "x": 5,
+      "y": 0,
+      "color": "purple",
+      "size": "large",
+      "count": 2
+    },
+    {
+      "id": "diamond_dot",
+      "x": 0,
+      "y": 3,
+      "color": "red",
+      "size": "large",
+      "count": 3
+    },
+    {
+      "id": "diamond_cross",
+      "x": 5,
+      "y": 2,
+      "color": "blue",
+      "size": "small",
+      "count": 4
+    },
+    {
+      "id": "circle_ring",
+      "x": 4,
+      "y": 5,
+      "color": "green",
+      "size": "large",
+      "count": 1
+    },
+    {
+      "id": "circle_diag",
+      "x": 4,
+      "y": 3,
+      "color": "gold",
+      "size": "small",
+      "count": 2
+    },
+    {
+      "id": "square_ring",
+      "x": 5,
+      "y": 5,
+      "color": "purple",
+      "size": "large",
+      "count": 1
+    },
+    {
+      "id": "square_diag",
+      "x": 0,
+      "y": 4,
+      "color": "red",
+      "size": "small",
+      "count": 4
+    },
+    {
+      "id": "triangle_ring",
+      "x": 1,
+      "y": 5,
+      "color": "blue",
+      "size": "large",
+      "count": 1
+    },
+    {
+      "id": "triangle_diag",
+      "x": 1,
+      "y": 3,
+      "color": "gold",
+      "size": "small",
+      "count": 3
+    },
+    {
+      "id": "diamond_ring",
+      "x": 3,
+      "y": 1,
+      "color": "gold",
+      "size": "large",
+      "count": 3
+    },
+    {
+      "id": "diamond_diag",
+      "x": 1,
+      "y": 1,
+      "color": "purple",
+      "size": "small",
+      "count": 4
+    }
+  ],
+  "instruction": "circle_ring のすぐ右にいる対象 を 小さに変更"
+}

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "causal_site_canvas_probe_v1_stage_a_scout",
+  "date": "2026-07-18",
+  "status": "stage_a_cpu_only_started",
+  "scope": "No GPU, no real activations, no causal-site extraction from a model. Uses synthetic diagnosis tasks and hand-authored pseudo-causal feature maps to validate leakage checks, fixed Canvas grammar, shuffled Canvas, and text controls.",
+  "conditions": [
+    "QUESTION_ONLY",
+    "CAUSAL_CANVAS",
+    "SHUFFLED_CANVAS",
+    "CAUSAL_TEXT"
+  ],
+  "num_tasks": 5,
+  "claim_limit": "This scout can test whether the fixed visual grammar and evaluation harness are usable. It cannot support claims about real internal causal sites."
+}

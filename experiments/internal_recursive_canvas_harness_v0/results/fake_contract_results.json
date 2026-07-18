@@ -1,0 +1,42 @@
+{
+  "vector": {
+    "scalar_capacity": 16384,
+    "stored_tokens": 0,
+    "write_cells": 3200,
+    "read_cells": 3200,
+    "write_calls": 50,
+    "read_calls": 50,
+    "step_calls": 50,
+    "checkpoint_resume_exact": true
+  },
+  "slots": {
+    "scalar_capacity": 16384,
+    "stored_tokens": 0,
+    "write_cells": 200,
+    "read_cells": 200,
+    "write_calls": 50,
+    "read_calls": 50,
+    "step_calls": 50,
+    "checkpoint_resume_exact": true
+  },
+  "canvas": {
+    "scalar_capacity": 16384,
+    "stored_tokens": 0,
+    "write_cells": 200,
+    "read_cells": 200,
+    "write_calls": 50,
+    "read_calls": 50,
+    "step_calls": 50,
+    "checkpoint_resume_exact": true
+  },
+  "sliding_kv": {
+    "scalar_capacity": 16384,
+    "stored_tokens": 50,
+    "write_cells": 50,
+    "read_cells": 194,
+    "write_calls": 50,
+    "read_calls": 50,
+    "step_calls": 50,
+    "checkpoint_resume_exact": true
+  }
+}

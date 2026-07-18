@@ -1,0 +1,16 @@
+{
+  "task": "D1",
+  "condition": "edges_only",
+  "response": {
+    "cause": "C1",
+    "action": "A1",
+    "confidence": 0.86,
+    "used_cues": [
+      "C1 has multiple black support lines from evidence nodes",
+      "A1 has the strongest convergence of black support lines",
+      "C2 and C3 are suppressed by red dashed lines",
+      "A1 is visually emphasized with a green outline"
+    ]
+  },
+  "correct": true
+}
