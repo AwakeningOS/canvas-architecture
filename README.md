@@ -17,6 +17,7 @@ Project workspace for Canvas Architecture / TACM experiments, models, datasets, 
 - Self-observation canvas probe v1: `experiments/self_observation_canvas_probe_v1/`
 - Canvas vs vector decision memo: `docs/CANVAS_VS_VECTOR_DECISION_MEMO.md`
 - Internal recursive Canvas design guidelines: `docs/INTERNAL_RECURSIVE_CANVAS_DESIGN_GUIDELINES.md`
+- Self-Activation-Oracle recursive Canvas direction: `docs/SELF_ACTIVATION_ORACLE_RECURSIVE_CANVAS_DIRECTION_2026-07-19.md`
 - Coordinate-required Canvas v1: `experiments/coordinate_required_canvas_v1/`
 - Stage A leakage audit plan: `experiments/causal_site_canvas_probe_v1/audits/stage_a_leakage_audit_plan.md`
 - Canvas grammar competition v1 scaffold: `experiments/canvas_grammar_competition_v1/`
