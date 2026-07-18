@@ -1,0 +1,32 @@
+{
+  "local_dir": "/home/youthk/\u30c7\u30b9\u30af\u30c8\u30c3\u30d7/CanvasArchitecture/experiments/self_recursion_gate_a_v1/model_cache/models--Qwen--Qwen3.5-0.8B/snapshots/2fc06364715b967f1860aea9cf38778875588b17",
+  "layer_idx": 15,
+  "k": 2,
+  "digits": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "scoring_token_ids": {
+    "0": 15,
+    "1": 16,
+    "2": 17,
+    "3": 18,
+    "4": 19,
+    "5": 20,
+    "6": 21
+  },
+  "answer_prefix_ids": [
+    220
+  ],
+  "primary_alpha": 0.5,
+  "alphas": [
+    0.25,
+    0.5,
+    1.0
+  ]
+}

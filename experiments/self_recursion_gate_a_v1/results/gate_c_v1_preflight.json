@@ -1,0 +1,64 @@
+{
+  "thresholds": {
+    "min_unique_items": 100,
+    "min_greedy_token_in_candidate_set": 0.9,
+    "min_trace_format_compliance": 0.9,
+    "plain_accuracy_band": [
+      0.5,
+      0.8
+    ],
+    "min_decomposed_advantage": 0.1,
+    "min_projected_wrong_and_correct": 50,
+    "min_donor_coverage": 0.9
+  },
+  "k_scan": [
+    {
+      "k": 2,
+      "n_unique_items": 126,
+      "p1_pass": true,
+      "p2_plain": {
+        "in_set_rate": 1.0,
+        "prefix_consistent": true,
+        "pass": true
+      },
+      "p2_pass": true,
+      "trace_format_compliance": 1.0,
+      "trace_final_token_prefix_rate": 1.0,
+      "precheck_n": 20,
+      "plain_accuracy": 0.55,
+      "decomposed_accuracy": 0.9,
+      "p3_pass": true,
+      "p3_direction": "in_band",
+      "p4_advantage": 0.35,
+      "p4_pass": true,
+      "p5_projected_wrong": 56.699999999999996,
+      "p5_projected_correct": 69.30000000000001,
+      "p5_pass": true,
+      "p6_donor_audit": {
+        "n_items": 20,
+        "n_clean_correct": 11,
+        "n_clean_wrong": 9,
+        "c3_coverage": 1.0,
+        "c4_coverage": 1.0,
+        "c3_min_pool": 5,
+        "c4_min_pool": 2
+      },
+      "p6_pass": true,
+      "scoring_token_ids": {
+        "0": 15,
+        "1": 16,
+        "2": 17,
+        "3": 18,
+        "4": 19,
+        "5": 20,
+        "6": 21
+      },
+      "answer_prefix_ids": [
+        220
+      ],
+      "all_pass": true
+    }
+  ],
+  "status": "PASS",
+  "chosen_k": 2
+}
