@@ -84,12 +84,25 @@ def main() -> None:
 
     digit_token_ids = {d: tok.encode(d, add_special_tokens=False)[-1] for d in DIGIT_TOKENS}
 
+    # Positive-control capture: hook lm_head's INPUT directly. This is, by
+    # construction, the exact tensor linearly mapped to logits (self_pred_answer
+    # = argmax over a linear function of this vector), so a linear reader on it
+    # should recover self_pred_answer almost perfectly. If it does not, the bug
+    # is in the reader/data pipeline, not in "layer 11 is too early."
+    final_pre_lmhead = {}
+
+    def capture_final(module, args, output):
+        final_pre_lmhead["value"] = args[0][0, -1].clone()
+
+    lm_head_handle = model.lm_head.register_forward_hook(capture_final)
+
     records = []
     with torch.no_grad():
         for i, ep in enumerate(episodes):
             inputs = tok(ep["prompt"], return_tensors="pt")
             out = model(**inputs, output_hidden_states=True)
-            h = out.hidden_states[LAYER_IDX + 1][0, -1].clone()
+            h_layer11 = out.hidden_states[LAYER_IDX + 1][0, -1].clone()
+            h_final = final_pre_lmhead["value"].clone()
             logits_over_digits = torch.tensor([out.logits[0, -1, digit_token_ids[d]].item() for d in DIGIT_TOKENS])
             self_pred_idx = int(logits_over_digits.argmax())
             self_pred_answer = int(DIGIT_TOKENS[self_pred_idx])
@@ -99,10 +112,12 @@ def main() -> None:
                 "target_object": ep["target_object"],
                 "true_answer": ep["true_answer"],
                 "self_pred_answer": self_pred_answer,
-                "hidden_state": h.tolist(),
+                "hidden_state_layer11": h_layer11.tolist(),
+                "hidden_state_final": h_final.tolist(),
             })
             if (i + 1) % 50 == 0:
                 print(f"{i + 1}/{len(episodes)} done")
+    lm_head_handle.remove()
 
     n_correct = sum(1 for r in records if r["self_pred_answer"] == r["true_answer"])
     print(f"Frozen-model baseline task accuracy (self_pred vs true answer): {n_correct}/{len(records)} = {n_correct/len(records):.3f}")

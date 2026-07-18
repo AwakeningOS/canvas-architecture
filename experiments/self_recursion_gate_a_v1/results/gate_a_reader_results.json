@@ -1,12 +1,52 @@
 {
-  "gate": "A",
-  "hidden_size": 1024,
-  "n_train": 300,
-  "n_test": 100,
-  "reader_accuracy_vs_model_self_output": 0.4399999976158142,
-  "reader_accuracy_vs_true_answer": 0.20999999344348907,
-  "frozen_model_self_output_matches_true_answer_rate": 0.5400000214576721,
-  "majority_class_baseline_accuracy": 0.4399999976158142,
-  "chance_level": 0.2,
-  "final_train_loss": 1.2977153062820435
+  "layer11": {
+    "full_test": {
+      "label": "layer11_full_test",
+      "n_train": 300,
+      "n_test": 100,
+      "reader_accuracy": 0.41999998688697815,
+      "reader_balanced_accuracy": 0.37677674293518065,
+      "reader_macro_f1": 0.29776517600047014,
+      "majority_baseline_accuracy": 0.4399999976158142,
+      "majority_baseline_balanced_accuracy": 0.2,
+      "chance_balanced_accuracy": 0.2
+    },
+    "balanced_test": {
+      "label": "layer11_self-answer-balanced_test",
+      "n_train": 300,
+      "n_test": 15,
+      "reader_accuracy": 0.6000000238418579,
+      "reader_balanced_accuracy": 0.600000011920929,
+      "reader_macro_f1": 0.5933333333333334,
+      "majority_baseline_accuracy": 0.20000000298023224,
+      "majority_baseline_balanced_accuracy": 0.2,
+      "chance_balanced_accuracy": 0.2,
+      "n_per_class_in_balanced_eval": 3
+    }
+  },
+  "final_pre_lm_head": {
+    "full_test": {
+      "label": "final_pre_lm_head_full_test",
+      "n_train": 300,
+      "n_test": 100,
+      "reader_accuracy": 0.9200000166893005,
+      "reader_balanced_accuracy": 0.9015151500701905,
+      "reader_macro_f1": 0.8643044960724465,
+      "majority_baseline_accuracy": 0.4399999976158142,
+      "majority_baseline_balanced_accuracy": 0.2,
+      "chance_balanced_accuracy": 0.2
+    },
+    "balanced_test": {
+      "label": "final_pre_lm_head_self-answer-balanced_test",
+      "n_train": 300,
+      "n_test": 15,
+      "reader_accuracy": 0.800000011920929,
+      "reader_balanced_accuracy": 0.8000000059604645,
+      "reader_macro_f1": 0.7847619047619048,
+      "majority_baseline_accuracy": 0.20000000298023224,
+      "majority_baseline_balanced_accuracy": 0.2,
+      "chance_balanced_accuracy": 0.2,
+      "n_per_class_in_balanced_eval": 3
+    }
+  }
 }
