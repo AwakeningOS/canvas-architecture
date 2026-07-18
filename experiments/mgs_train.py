@@ -16,7 +16,8 @@ from mgs import P, cmd_vectors, coordfeat, gen_batch
 from mgs_models import make, nparams
 
 
-SEP_CONDS = {"M1", "M1_ID", "M2", "M4"}
+SEP_CONDS = {"M1", "M1_ID", "M1_ID_LINT", "M2", "M4"}
+INT_CONDS = {"M1_ID_LINT"}
 
 
 def rollout(model, cond, n, G, L, gen, train=True):
@@ -60,6 +61,52 @@ def final_read(model, S, ids, cf, G):
     return [la[:, k] for k in range(P)]
 
 
+def read_query(model, S, cf, q, G):
+    """Read a single (n,EMB) query vector against state S -> (n,cells) logits."""
+    if hasattr(model, "readerS"):
+        return model.read(S, cf, q)
+    return model.read(model.cellrep(S, G), cf, q)
+
+
+def interchange_loss(model, S, ids, hist, cf, G):
+    """Design-doc section 6.5 interchange intervention loss.
+
+    Swap object k=0's region between each episode and its roll-by-1 partner,
+    using the region the model's OWN read attention assigns to object k (not
+    ground truth) -- the same operational definition tacm_stage1_5_minigrid_eval.py
+    already uses for the post-hoc Interchange metric, so training and eval
+    agree on what "the region for object k" means. Requires: reading the
+    swapped-in identity (from the donor episode) recovers the donor's own
+    answer; reading any other, non-swapped object recovers the recipient's
+    original answer unchanged.
+    """
+    n = S.shape[0]
+    k = 0
+    la_all = read_all(model, S, ids, cf, G)
+    topk = F.softmax(la_all[:, k], -1).topk(3, -1).indices
+
+    Sb = torch.roll(S, 1, 0)
+    idsb = torch.roll(ids, 1, 0)
+    histb = torch.roll(hist, 1, 0)
+    la_all_b = read_all(model, Sb, idsb, cf, G)
+    topkb = F.softmax(la_all_b[:, k], -1).topk(3, -1).indices
+
+    S_swap = S.clone()
+    S_swap.scatter_(1, topk.unsqueeze(-1).expand(-1, -1, S.shape[-1]), 0.0)
+    src = Sb.gather(1, topkb.unsqueeze(-1).expand(-1, -1, S.shape[-1]))
+    S_swap.scatter_(1, topkb.unsqueeze(-1).expand(-1, -1, S.shape[-1]), src)
+
+    tgt = hist[:, -1, :, 1] * G + hist[:, -1, :, 0]
+    tgtb = histb[:, -1, :, 1] * G + histb[:, -1, :, 0]
+
+    lg_target = read_query(model, S_swap, cf, model.obj(idsb[:, k]), G)
+    L_target = F.cross_entropy(lg_target, tgtb[:, k])
+
+    la_swap_others = read_all(model, S_swap, ids, cf, G)
+    L_other = sum(F.cross_entropy(la_swap_others[:, j], tgt[:, j]) for j in range(1, ids.shape[1])) / (ids.shape[1] - 1)
+    return L_target + L_other
+
+
 def train(cond, seed, steps, batch=48, lr=3e-3):
     torch.manual_seed(seed)
     torch.set_num_threads(2)
@@ -84,7 +131,8 @@ def train(cond, seed, steps, batch=48, lr=3e-3):
             F.cross_entropy(lg, hist[:, -1, k, 1] * 5 + hist[:, -1, k, 0])
             for k, lg in enumerate(logits)
         ) / P
-        loss = Lt + 1.0 * Ls + (1.0 * Lsep if cond in SEP_CONDS else 0.0)
+        Lint = interchange_loss(model, S, ids, hist, cf, 5) if cond in INT_CONDS else 0.0
+        loss = Lt + 1.0 * Ls + (1.0 * Lsep if cond in SEP_CONDS else 0.0) + (1.0 * Lint if cond in INT_CONDS else 0.0)
         opt.zero_grad()
         loss.backward()
         opt.step()

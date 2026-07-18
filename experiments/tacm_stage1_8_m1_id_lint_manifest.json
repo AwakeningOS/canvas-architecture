@@ -1,0 +1,31 @@
+{
+  "experiment_id": "TACM-Stage1.8-M1-ID-Lint-Scout",
+  "date": "2026-07-19",
+  "status": "COMPLETE (all 3 seeds confirmed at 4800/4800 before evaluation). See reports/tacm_stage1_8_m1_id_lint_scout_2026-07-19.md: mixed result. T-ID/T-LONG/T-SIZE improved substantially and reproducibly (T-ID 0.726->0.873, stdev 0.002-0.030 across seeds) -- an unplanned side effect. Interchange selectivity did NOT reproduce across seeds (mean -0.057 masks +0.198/-0.195/-0.173 per seed, stdev 0.221 vs M1_ID's own 0.020), so per the multi-seed-reproducibility bar in docs/SELF_RECURSION_TASK_PREREGISTRATION_2026-07-19.md, the original H_LINT claim (L_int recovers portability) is not supported.",
+  "purpose": "Stage 1.7 found that architecturally freezing a slot's ID sub-vector after INIT was not sufficient to make its content portable across episodes (Interchange selectivity went from -0.225 to -0.310, worse than plain M1). This scout tests whether adding the interchange-intervention training loss (L_int) the design guidelines called for from the start -- not just the architectural split -- recovers portability.",
+  "background": "reports/tacm_stage1_7_m1_id_scout_2026-07-19.md (H_MID not supported). docs/tacm_stage1_5_executable_canvas_experiment_instruction_ja.md section 6.5 defines L_int: swap object k's region between two episodes using the model's own write/read attention (not ground truth) to select the region, then require the swapped-in identity to answer with the donor episode's true state while all other objects keep the recipient's original answers.",
+  "hypothesis": "H_LINT: M1_ID + L_int raises Interchange selectivity above plain M1_ID's -0.310 (ideally above 0), without trading away more than a small margin of M1_ID's T-ID/T-LONG/T-SIZE accuracy.",
+  "conditions": ["M1_ID_LINT"],
+  "comparison_baselines_already_trained": ["M1 (Stage 1.5/1.7)", "M1_ID (Stage 1.7, no L_int)", "M4 (Stage 1.5/1.7)"],
+  "model_diff": "Same M1ID architecture as Stage 1.7 (mgs_models.M1ID), registered under a new condition name M1_ID_LINT so Stage 1.7's no-L_int checkpoints are not overwritten. Training adds interchange_loss() (mgs_train.py): at the final supervised timestep, pick object k=0, use the model's own read-attention over cells for object k (top-3 indices, reusing the same operational definition tacm_stage1_5_minigrid_eval.py's post-hoc Interchange metric already uses, since NS==G*G==25 at training grid size) as the swap region, exchange it between each episode and its roll-by-1 partner, and require (a) reading the swapped-in identity recovers the donor's true final position, (b) reading every other object recovers the recipient's own true final position unchanged. Total loss = task CE + separation loss (same as M1_ID) + L_int (new, coefficient 1.0, matching the other auxiliary losses' weighting convention).",
+  "task": "MiniGrid-State POS-only, identical protocol to Stage 1.5/1.7 (mgs.py): 5x5 grid, 3-4 objects, sequence length 4-12.",
+  "capacity_control": "Identical architecture and parameter count to Stage 1.7's M1_ID (8467 params); only the training loss differs. This isolates the loss's effect from any architecture change.",
+  "smoke_test": {
+    "steps": 20,
+    "seed": 999,
+    "result": "no crash, 0.047 sec/step",
+    "not_a_result": "loss value at step 20 (12.9) is not informative; L_int starts untrained"
+  },
+  "success_signal_for_this_run": [
+    "Interchange selectivity higher than M1_ID's -0.310, ideally clearly positive",
+    "Delete selectivity not worse than M1_ID's 0.041",
+    "T-ID/T-LONG/T-SIZE not worse than M1_ID's by more than a small margin",
+    "Zero-ablation stays at chance"
+  ],
+  "explicitly_not_done_in_this_pass": [
+    "No REL/VALID questions -- same limitation as Stage 1.5/1.7",
+    "No sweep over which object index k the loss is applied to (fixed k=0, matching the eval script's existing convention)",
+    "No combination with 2D Canvas (M4) -- this loss is tested on the slot architecture only, per the user's explicit sequencing (finish M1_ID+L_int, then separately pre-register the frozen-LLM self-recursion task, then compare 1D vs 2D last)",
+    "No GREEN/YELLOW/RED judgment -- this is a scout, not a pre-registered decisive run"
+  ]
+}

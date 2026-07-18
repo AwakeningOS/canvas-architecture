@@ -216,7 +216,7 @@ def make(cond, shuffle_adj=False):
         return M0()
     if cond == "M1":
         return M1()
-    if cond == "M1_ID":
+    if cond in ("M1_ID", "M1_ID_LINT"):
         return M1ID()
     if cond == "M2":
         return M2()
