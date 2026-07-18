@@ -71,7 +71,7 @@ def evaluate(cond, seed):
     R["mean_overlap"] = off.mean().item()
 
     spatial = cond in ("M2", "M3", "M4")
-    slots = cond == "M1"
+    slots = cond in ("M1", "M1_ID")
     if spatial or slots:
         k = 0
         topk = pr[:, k].topk(3, -1).indices
