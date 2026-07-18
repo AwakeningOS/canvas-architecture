@@ -1,0 +1,860 @@
+[
+  {
+    "id": "k1_0000",
+    "a": 0,
+    "b": 2,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 2. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 2. A moves +1.\nTrace: start 0, after move 1:"
+  },
+  {
+    "id": "k1_0001",
+    "a": 0,
+    "b": 3,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 3. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 3. A moves +1.\nTrace: start 0, after move 1:"
+  },
+  {
+    "id": "k1_0002",
+    "a": 0,
+    "b": 4,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 4. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 4. A moves +1.\nTrace: start 0, after move 1:"
+  },
+  {
+    "id": "k1_0003",
+    "a": 0,
+    "b": 5,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 5. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 5. A moves +1.\nTrace: start 0, after move 1:"
+  },
+  {
+    "id": "k1_0004",
+    "a": 0,
+    "b": 6,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 6. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 0, B is at 6. A moves +1.\nTrace: start 0, after move 1:"
+  },
+  {
+    "id": "k1_0005",
+    "a": 1,
+    "b": 0,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 0,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 0. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 0. A moves -1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0006",
+    "a": 1,
+    "b": 0,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 0. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 0. A moves +1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0007",
+    "a": 1,
+    "b": 2,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 0,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 2. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 2. A moves -1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0008",
+    "a": 1,
+    "b": 2,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 2. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 2. A moves +1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0009",
+    "a": 1,
+    "b": 3,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 0,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 3. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 3. A moves -1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0010",
+    "a": 1,
+    "b": 3,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 3. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 3. A moves +1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0011",
+    "a": 1,
+    "b": 4,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 0,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 4. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 4. A moves -1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0012",
+    "a": 1,
+    "b": 4,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 4. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 4. A moves +1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0013",
+    "a": 1,
+    "b": 5,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves +1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0014",
+    "a": 1,
+    "b": 6,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 0,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 6. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 6. A moves -1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0015",
+    "a": 1,
+    "b": 6,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 6. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 1, B is at 6. A moves +1.\nTrace: start 1, after move 1:"
+  },
+  {
+    "id": "k1_0016",
+    "a": 2,
+    "b": 0,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 0. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 0. A moves -1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0017",
+    "a": 2,
+    "b": 0,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 0. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 0. A moves +1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0018",
+    "a": 2,
+    "b": 1,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 1. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 1. A moves -1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0019",
+    "a": 2,
+    "b": 1,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 1. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 1. A moves +1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0020",
+    "a": 2,
+    "b": 3,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 3. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 3. A moves -1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0021",
+    "a": 2,
+    "b": 3,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 3. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 3. A moves +1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0022",
+    "a": 2,
+    "b": 4,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 4. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 4. A moves -1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0023",
+    "a": 2,
+    "b": 4,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 4. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 4. A moves +1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0024",
+    "a": 2,
+    "b": 5,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 1,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 5. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 5. A moves -1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0025",
+    "a": 2,
+    "b": 5,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 5. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 5. A moves +1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0026",
+    "a": 2,
+    "b": 6,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves +1.\nTrace: start 2, after move 1:"
+  },
+  {
+    "id": "k1_0027",
+    "a": 3,
+    "b": 0,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 0. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 0. A moves -1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0028",
+    "a": 3,
+    "b": 0,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 0. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 0. A moves +1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0029",
+    "a": 3,
+    "b": 1,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 1. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 1. A moves -1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0030",
+    "a": 3,
+    "b": 1,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 1. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 1. A moves +1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0031",
+    "a": 3,
+    "b": 2,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 2. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 2. A moves -1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0032",
+    "a": 3,
+    "b": 2,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 2. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 2. A moves +1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0033",
+    "a": 3,
+    "b": 4,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 4. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 4. A moves -1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0034",
+    "a": 3,
+    "b": 4,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 4. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 4. A moves +1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0035",
+    "a": 3,
+    "b": 5,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 5. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 5. A moves -1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0036",
+    "a": 3,
+    "b": 5,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 5. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 5. A moves +1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0037",
+    "a": 3,
+    "b": 6,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 2,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 6. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 6. A moves -1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0038",
+    "a": 3,
+    "b": 6,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 6. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 3, B is at 6. A moves +1.\nTrace: start 3, after move 1:"
+  },
+  {
+    "id": "k1_0039",
+    "a": 4,
+    "b": 0,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves -1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0040",
+    "a": 4,
+    "b": 1,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 1. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 1. A moves -1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0041",
+    "a": 4,
+    "b": 1,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 1. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 1. A moves +1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0042",
+    "a": 4,
+    "b": 2,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 2. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 2. A moves -1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0043",
+    "a": 4,
+    "b": 2,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 2. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 2. A moves +1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0044",
+    "a": 4,
+    "b": 3,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 3. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 3. A moves -1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0045",
+    "a": 4,
+    "b": 3,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 3. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 3. A moves +1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0046",
+    "a": 4,
+    "b": 5,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 5. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 5. A moves -1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0047",
+    "a": 4,
+    "b": 5,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 5. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 5. A moves +1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0048",
+    "a": 4,
+    "b": 6,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 3,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 6. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 6. A moves -1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0049",
+    "a": 4,
+    "b": 6,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 6. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 4, B is at 6. A moves +1.\nTrace: start 4, after move 1:"
+  },
+  {
+    "id": "k1_0050",
+    "a": 5,
+    "b": 0,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 0. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 0. A moves -1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0051",
+    "a": 5,
+    "b": 0,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 6,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 0. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 0. A moves +1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0052",
+    "a": 5,
+    "b": 1,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves -1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0053",
+    "a": 5,
+    "b": 2,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 2. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 2. A moves -1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0054",
+    "a": 5,
+    "b": 2,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 6,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 2. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 2. A moves +1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0055",
+    "a": 5,
+    "b": 3,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 3. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 3. A moves -1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0056",
+    "a": 5,
+    "b": 3,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 6,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 3. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 3. A moves +1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0057",
+    "a": 5,
+    "b": 4,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 4. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 4. A moves -1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0058",
+    "a": 5,
+    "b": 4,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 6,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 4. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 4. A moves +1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0059",
+    "a": 5,
+    "b": 6,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 4,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 6. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 6. A moves -1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0060",
+    "a": 5,
+    "b": 6,
+    "moves": [
+      1
+    ],
+    "k": 1,
+    "truth": 6,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 6. A moves +1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 6. A moves +1.\nTrace: start 5, after move 1:"
+  },
+  {
+    "id": "k1_0061",
+    "a": 6,
+    "b": 0,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 0. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 0. A moves -1.\nTrace: start 6, after move 1:"
+  },
+  {
+    "id": "k1_0062",
+    "a": 6,
+    "b": 1,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 1. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 1. A moves -1.\nTrace: start 6, after move 1:"
+  },
+  {
+    "id": "k1_0063",
+    "a": 6,
+    "b": 2,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 2. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 2. A moves -1.\nTrace: start 6, after move 1:"
+  },
+  {
+    "id": "k1_0064",
+    "a": 6,
+    "b": 3,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 3. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 3. A moves -1.\nTrace: start 6, after move 1:"
+  },
+  {
+    "id": "k1_0065",
+    "a": 6,
+    "b": 4,
+    "moves": [
+      -1
+    ],
+    "k": 1,
+    "truth": 5,
+    "intermediate_truths": [],
+    "plain_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nA is now at: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nA is now at: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nA is now at: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nA is now at: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 4. A moves -1.\nA is now at:",
+    "decomposed_prompt": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1.\nTrace: start 0, after move 1: 1\n\nOn a number line from 0 to 6: A is at 1, B is at 5. A moves -1.\nTrace: start 1, after move 1: 0\n\nOn a number line from 0 to 6: A is at 2, B is at 6. A moves -1.\nTrace: start 2, after move 1: 1\n\nOn a number line from 0 to 6: A is at 4, B is at 0. A moves +1.\nTrace: start 4, after move 1: 5\n\nOn a number line from 0 to 6: A is at 5, B is at 1. A moves +1.\nTrace: start 5, after move 1: 6\n\nOn a number line from 0 to 6: A is at 6, B is at 5. A moves -1.\nTrace: start 6, after move 1: 5\n\nOn a number line from 0 to 6: A is at 6, B is at 4. A moves -1.\nTrace: start 6, after move 1:"
+  }
+]
