@@ -1,0 +1,12 @@
+{
+  "check6_no_vision_module_present": true,
+  "layer_11_block_type": "full_attention",
+  "check1_num_hidden_states_entries": 25,
+  "check1_ok": true,
+  "check2_hook_matches_output_hidden_states": true,
+  "check2_max_abs_diff": 0.0,
+  "check3_noop_hook_bitwise_identical": true,
+  "check4_zero_injection_bitwise_identical": true,
+  "check5_small_injection_changes_output_probs": true,
+  "check5_max_prob_abs_diff": 0.017778977751731873
+}

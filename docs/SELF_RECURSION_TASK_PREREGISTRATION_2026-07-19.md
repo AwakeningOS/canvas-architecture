@@ -3,6 +3,10 @@
 作成日: 2026-07-19
 関連: `docs/SELF_ACTIVATION_ORACLE_RECURSIVE_CANVAS_DIRECTION_2026-07-19.md`、`docs/INTERNAL_CANVAS_REEVALUATION_GATE_2026-07-18.md`
 
+## 先行する教訓(M1_ID_LINT系列より)
+
+`reports/tacm_stage1_8_m1_id_lint_scout_2026-07-19.md`: interchange intervention損失は正答率・外挿性能を3 seedで再現性高く改善したが、Interchange選択性は1/3 seedでしか成功せず、Delete選択性も改善しなかった。**正答率が上がっても、内部表現が局所的・交換可能・因果的になったとは限らない。** Gate A(無構造の自己出力予測)の成功を、Gate B(操作可能性)の成功と混同してはならない、という本文書の分離はこの教訓を反映している。
+
 ## 位置づけ
 
 タスク設計を先に固定し、モデル選定は後で行う。モデルを先に選ぶと、そのモデルで動く実験に目的が引っ張られる。本文書はモデル未選定の段階で書く事前登録であり、実装(小型凍結モデルでの単回再注入)より前に確定させる。

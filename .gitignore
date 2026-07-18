@@ -7,3 +7,5 @@ pg2_*.json
 result_*.json
 ev_*.json
 *.log
+experiments/self_recursion_gate_a_v1/model_cache/
+experiments/*/model_cache/
