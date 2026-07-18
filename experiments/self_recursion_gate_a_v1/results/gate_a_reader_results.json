@@ -1,0 +1,12 @@
+{
+  "gate": "A",
+  "hidden_size": 1024,
+  "n_train": 300,
+  "n_test": 100,
+  "reader_accuracy_vs_model_self_output": 0.4399999976158142,
+  "reader_accuracy_vs_true_answer": 0.20999999344348907,
+  "frozen_model_self_output_matches_true_answer_rate": 0.5400000214576721,
+  "majority_class_baseline_accuracy": 0.4399999976158142,
+  "chance_level": 0.2,
+  "final_train_loss": 1.2977153062820435
+}
