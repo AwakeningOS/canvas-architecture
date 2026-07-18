@@ -1,0 +1,42 @@
+{
+  "selection_seed": 20260719,
+  "source": "v2.4 unselected Train candidates only",
+  "n_items": 14,
+  "class_counts": {
+    "0": 2,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2
+  },
+  "ids": [
+    "g24_956d91b9adf593356efe",
+    "g24_a88c015322f7d43227d7",
+    "g24_2b3856365aa35a732a13",
+    "g24_76e8b8909842ac97d469",
+    "g24_2684b049fd3c8fe4cadb",
+    "g24_5eead7d18fcfa827736b",
+    "g24_38da703b52362bbf05f7",
+    "g24_62a0e107c58763c07531",
+    "g24_3c7b6442476fe5d4189d",
+    "g24_cc6206cdf6b1c4e4b627",
+    "g24_82021db4ab142ce4bd48",
+    "g24_a5f9e372a86f31112b7e",
+    "g24_0ddbee64faad2a9d8eb5",
+    "g24_54bb5e8c6dd746ee314e"
+  ],
+  "ids_sha256": "b6d82b7a5c994a19476f5a1177f7b1129532b0ed0fccc5470a06cabbc7f8e37e",
+  "fewshot_ids": [
+    "g25_example_0",
+    "g25_example_1",
+    "g25_example_2",
+    "g25_example_3",
+    "g25_example_4",
+    "g25_example_5"
+  ],
+  "fewshot_sha256": "b4a78a95a5eef92549812a2705dd6d0dc73978e0ffa97f165448c13b7fceb8ce",
+  "old_preflight_items_used": 0,
+  "model_operations_performed": false
+}

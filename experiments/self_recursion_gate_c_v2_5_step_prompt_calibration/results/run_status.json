@@ -1,0 +1,17 @@
+{
+  "adopted_format": null,
+  "cpu_seconds": 977.8028400640001,
+  "decision": "STOP_NO_PROMPT_PASSED",
+  "executed_candidates": [
+    "A",
+    "B",
+    "C"
+  ],
+  "formal_preflight_run": false,
+  "hidden_states_or_translator_used": false,
+  "max_rss_kib": 5661508,
+  "process_cpu_utilization_percent": 598.4840508222163,
+  "system_cpu_seconds": 1.789867,
+  "user_cpu_seconds": 978.624303,
+  "wall_seconds": 163.3799328019959
+}

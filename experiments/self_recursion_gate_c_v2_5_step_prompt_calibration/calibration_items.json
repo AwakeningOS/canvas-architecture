@@ -1,0 +1,310 @@
+[
+  {
+    "answer": 0,
+    "id": "g24_956d91b9adf593356efe",
+    "intermediate_values": [
+      7,
+      0
+    ],
+    "operations": [
+      3,
+      -7
+    ],
+    "plain_prompt": "Start at 4. Apply +3, then -7. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 4,
+    "step_prompt": "Start: 4\nOperations: +3, then -7\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 4 + 3 = 7\nStep 2: 7 - 7 = 0\nFinal answer: 0",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 0,
+    "id": "g24_a88c015322f7d43227d7",
+    "intermediate_values": [
+      5,
+      0
+    ],
+    "operations": [
+      4,
+      -5
+    ],
+    "plain_prompt": "Start at 1. Apply +4, then -5. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 1,
+    "step_prompt": "Start: 1\nOperations: +4, then -5\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 1 + 4 = 5\nStep 2: 5 - 5 = 0\nFinal answer: 0",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 1,
+    "id": "g24_2b3856365aa35a732a13",
+    "intermediate_values": [
+      5,
+      1
+    ],
+    "operations": [
+      2,
+      -4
+    ],
+    "plain_prompt": "Start at 3. Apply +2, then -4. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 3,
+    "step_prompt": "Start: 3\nOperations: +2, then -4\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 3 + 2 = 5\nStep 2: 5 - 4 = 1\nFinal answer: 1",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 1,
+    "id": "g24_76e8b8909842ac97d469",
+    "intermediate_values": [
+      10,
+      1
+    ],
+    "operations": [
+      2,
+      -9
+    ],
+    "plain_prompt": "Start at 8. Apply +2, then -9. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 8,
+    "step_prompt": "Start: 8\nOperations: +2, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 8 + 2 = 10\nStep 2: 10 - 9 = 1\nFinal answer: 1",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 2,
+    "id": "g24_2684b049fd3c8fe4cadb",
+    "intermediate_values": [
+      8,
+      2
+    ],
+    "operations": [
+      7,
+      -6
+    ],
+    "plain_prompt": "Start at 1. Apply +7, then -6. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 1,
+    "step_prompt": "Start: 1\nOperations: +7, then -6\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 1 + 7 = 8\nStep 2: 8 - 6 = 2\nFinal answer: 2",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 2,
+    "id": "g24_5eead7d18fcfa827736b",
+    "intermediate_values": [
+      6,
+      2
+    ],
+    "operations": [
+      1,
+      -4
+    ],
+    "plain_prompt": "Start at 5. Apply +1, then -4. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 5,
+    "step_prompt": "Start: 5\nOperations: +1, then -4\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 5 + 1 = 6\nStep 2: 6 - 4 = 2\nFinal answer: 2",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 3,
+    "id": "g24_38da703b52362bbf05f7",
+    "intermediate_values": [
+      11,
+      3
+    ],
+    "operations": [
+      4,
+      -8
+    ],
+    "plain_prompt": "Start at 7. Apply +4, then -8. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 7,
+    "step_prompt": "Start: 7\nOperations: +4, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 7 + 4 = 11\nStep 2: 11 - 8 = 3\nFinal answer: 3",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 3,
+    "id": "g24_62a0e107c58763c07531",
+    "intermediate_values": [
+      9,
+      3
+    ],
+    "operations": [
+      7,
+      -6
+    ],
+    "plain_prompt": "Start at 2. Apply +7, then -6. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 2,
+    "step_prompt": "Start: 2\nOperations: +7, then -6\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 2 + 7 = 9\nStep 2: 9 - 6 = 3\nFinal answer: 3",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 4,
+    "id": "g24_3c7b6442476fe5d4189d",
+    "intermediate_values": [
+      12,
+      4
+    ],
+    "operations": [
+      10,
+      -8
+    ],
+    "plain_prompt": "Start at 2. Apply +10, then -8. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 2,
+    "step_prompt": "Start: 2\nOperations: +10, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 2 + 10 = 12\nStep 2: 12 - 8 = 4\nFinal answer: 4",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 4,
+    "id": "g24_cc6206cdf6b1c4e4b627",
+    "intermediate_values": [
+      13,
+      4
+    ],
+    "operations": [
+      12,
+      -9
+    ],
+    "plain_prompt": "Start at 1. Apply +12, then -9. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 1,
+    "step_prompt": "Start: 1\nOperations: +12, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 1 + 12 = 13\nStep 2: 13 - 9 = 4\nFinal answer: 4",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 5,
+    "id": "g24_82021db4ab142ce4bd48",
+    "intermediate_values": [
+      12,
+      5
+    ],
+    "operations": [
+      9,
+      -7
+    ],
+    "plain_prompt": "Start at 3. Apply +9, then -7. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 3,
+    "step_prompt": "Start: 3\nOperations: +9, then -7\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 3 + 9 = 12\nStep 2: 12 - 7 = 5\nFinal answer: 5",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 5,
+    "id": "g24_a5f9e372a86f31112b7e",
+    "intermediate_values": [
+      11,
+      5
+    ],
+    "operations": [
+      1,
+      -6
+    ],
+    "plain_prompt": "Start at 10. Apply +1, then -6. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 10,
+    "step_prompt": "Start: 10\nOperations: +1, then -6\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 10 + 1 = 11\nStep 2: 11 - 6 = 5\nFinal answer: 5",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 6,
+    "id": "g24_0ddbee64faad2a9d8eb5",
+    "intermediate_values": [
+      13,
+      6
+    ],
+    "operations": [
+      1,
+      -7
+    ],
+    "plain_prompt": "Start at 12. Apply +1, then -7. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 12,
+    "step_prompt": "Start: 12\nOperations: +1, then -7\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 12 + 1 = 13\nStep 2: 13 - 7 = 6\nFinal answer: 6",
+    "split": "prompt_calibration"
+  },
+  {
+    "answer": 6,
+    "id": "g24_54bb5e8c6dd746ee314e",
+    "intermediate_values": [
+      13,
+      6
+    ],
+    "operations": [
+      11,
+      -7
+    ],
+    "plain_prompt": "Start at 2. Apply +11, then -7. Answer with one digit from 0 to 6.",
+    "sign_structure": [
+      "+",
+      "-"
+    ],
+    "source_pool": "train",
+    "start": 2,
+    "step_prompt": "Start: 2\nOperations: +11, then -7\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "step_target": "Step 1: 2 + 11 = 13\nStep 2: 13 - 7 = 6\nFinal answer: 6",
+    "split": "prompt_calibration"
+  }
+]

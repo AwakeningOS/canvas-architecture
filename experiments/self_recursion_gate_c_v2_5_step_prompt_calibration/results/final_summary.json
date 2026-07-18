@@ -1,0 +1,116 @@
+{
+  "class_distribution": {
+    "0": 2,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2
+  },
+  "executed_candidates": [
+    "A",
+    "B",
+    "C"
+  ],
+  "candidates": {
+    "A": {
+      "n": 14,
+      "totals": {
+        "answer_extracted": 0,
+        "correct": 0,
+        "trace_compliant": 0,
+        "input_repetition": 8,
+        "token_cap_reached": 14,
+        "intermediate_final_consistent": 0
+      },
+      "correct_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "gates": {
+        "extraction_14": false,
+        "repetition_0": false,
+        "token_cap_0": false,
+        "correct_ge_11": false,
+        "each_class_ge_1": false,
+        "trace_ge_13": false,
+        "consistency_ge_13": false
+      },
+      "passed": false
+    },
+    "B": {
+      "n": 14,
+      "totals": {
+        "answer_extracted": 0,
+        "correct": 0,
+        "trace_compliant": 0,
+        "input_repetition": 14,
+        "token_cap_reached": 14,
+        "intermediate_final_consistent": 0
+      },
+      "correct_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "gates": {
+        "extraction_14": false,
+        "repetition_0": false,
+        "token_cap_0": false,
+        "correct_ge_11": false,
+        "each_class_ge_1": false,
+        "trace_ge_13": false,
+        "consistency_ge_13": false
+      },
+      "passed": false
+    },
+    "C": {
+      "n": 14,
+      "totals": {
+        "answer_extracted": 0,
+        "correct": 0,
+        "trace_compliant": 0,
+        "input_repetition": 11,
+        "token_cap_reached": 14,
+        "intermediate_final_consistent": 0
+      },
+      "correct_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "gates": {
+        "extraction_14": false,
+        "repetition_0": false,
+        "token_cap_0": false,
+        "correct_ge_11": false,
+        "each_class_ge_1": false,
+        "trace_ge_13": false,
+        "consistency_ge_13": false
+      },
+      "passed": false
+    }
+  },
+  "total_wall_seconds_across_runs": 863.0831038019969,
+  "first_run_wall_seconds": 699.703171000001,
+  "resume_run_wall_seconds": 163.3799328019959,
+  "process_cpu_utilization_percent_final_run": 598.4840508222163,
+  "decision": "STOP_NO_PROMPT_PASSED",
+  "adopted_format": null,
+  "formal_preflight_run": false,
+  "note": "Repetition counts use any significant line from the full input, including few-shot examples."
+}

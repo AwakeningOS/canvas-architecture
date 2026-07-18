@@ -1,0 +1,56 @@
+[
+  {
+    "id": "g25_example_0",
+    "start": 1,
+    "operations": [
+      -1
+    ],
+    "answer": 0,
+    "direction": "-"
+  },
+  {
+    "id": "g25_example_1",
+    "start": 0,
+    "operations": [
+      1
+    ],
+    "answer": 1,
+    "direction": "+"
+  },
+  {
+    "id": "g25_example_2",
+    "start": 3,
+    "operations": [
+      -1
+    ],
+    "answer": 2,
+    "direction": "-"
+  },
+  {
+    "id": "g25_example_3",
+    "start": 0,
+    "operations": [
+      4
+    ],
+    "answer": 4,
+    "direction": "+"
+  },
+  {
+    "id": "g25_example_4",
+    "start": 6,
+    "operations": [
+      -1
+    ],
+    "answer": 5,
+    "direction": "-"
+  },
+  {
+    "id": "g25_example_5",
+    "start": 0,
+    "operations": [
+      6
+    ],
+    "answer": 6,
+    "direction": "+"
+  }
+]

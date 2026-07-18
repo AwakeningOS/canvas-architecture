@@ -1,0 +1,31 @@
+{
+  "candidate": "C",
+  "correct_by_class": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "gates": {
+    "consistency_ge_13": false,
+    "correct_ge_11": false,
+    "each_class_ge_1": false,
+    "extraction_14": false,
+    "repetition_0": false,
+    "token_cap_0": false,
+    "trace_ge_13": false
+  },
+  "n": 14,
+  "passed": false,
+  "totals": {
+    "answer_extracted": 0,
+    "correct": 0,
+    "input_repetition": 4,
+    "intermediate_final_consistent": 0,
+    "token_cap_reached": 14,
+    "trace_compliant": 0
+  }
+}
