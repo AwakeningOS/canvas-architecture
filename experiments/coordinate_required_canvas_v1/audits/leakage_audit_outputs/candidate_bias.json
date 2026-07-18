@@ -1,0 +1,16 @@
+{
+  "answer_counts": {
+    "YES": 6,
+    "NO": 4,
+    "BLUE": 1,
+    "GOLD": 1
+  },
+  "family_counts": {
+    "direction": 4,
+    "distance": 2,
+    "region": 2,
+    "temporal": 2,
+    "composition": 2
+  },
+  "n_tasks": 12
+}

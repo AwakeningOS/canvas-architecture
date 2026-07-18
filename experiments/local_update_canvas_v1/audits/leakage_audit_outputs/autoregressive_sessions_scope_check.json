@@ -1,0 +1,22 @@
+{
+  "autoregressive/sessions/ar_canvas20.json": {
+    "has_full_oracle_with_future_steps": true,
+    "n_steps": 20,
+    "representation": "canvas_2d"
+  },
+  "autoregressive/sessions/ar_shuffle20.json": {
+    "has_full_oracle_with_future_steps": true,
+    "n_steps": 20,
+    "representation": "coordinate_shuffle"
+  },
+  "autoregressive/sessions/ar_slots20.json": {
+    "has_full_oracle_with_future_steps": true,
+    "n_steps": 20,
+    "representation": "slots_1d"
+  },
+  "autoregressive/sessions/ar_text20.json": {
+    "has_full_oracle_with_future_steps": true,
+    "n_steps": 20,
+    "representation": "text_table"
+  }
+}

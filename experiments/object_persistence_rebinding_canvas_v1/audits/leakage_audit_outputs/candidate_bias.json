@@ -1,0 +1,21 @@
+{
+  "answer_counts": {
+    "C": 1,
+    "COLOR": 1,
+    "YES": 4,
+    "SIZE": 1,
+    "NO": 2,
+    "COLOR+POSITION": 1
+  },
+  "family_counts": {
+    "move_only": 1,
+    "color_change": 1,
+    "crossing": 1,
+    "attribute_update": 1,
+    "hide_reappear": 2,
+    "adjacent_separate": 2,
+    "non_target_preserve": 1,
+    "color_change_move": 1
+  },
+  "n_tasks": 10
+}

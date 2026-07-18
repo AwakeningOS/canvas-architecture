@@ -1,0 +1,32 @@
+{
+  "vlm_batches/updater_canvas_2d.json": {
+    "n_rows": 35,
+    "rows_with_explicit_representation_field": 35,
+    "rows_with_condition_revealing_image_path": 35
+  },
+  "vlm_batches/updater_slots_1d.json": {
+    "n_rows": 35,
+    "rows_with_explicit_representation_field": 35,
+    "rows_with_condition_revealing_image_path": 35
+  },
+  "vlm_batches/updater_coordinate_shuffle.json": {
+    "n_rows": 35,
+    "rows_with_explicit_representation_field": 35,
+    "rows_with_condition_revealing_image_path": 35
+  },
+  "vlm_batches/updater_canvas_2d_n20.json": {
+    "n_rows": 20,
+    "rows_with_explicit_representation_field": 20,
+    "rows_with_condition_revealing_image_path": 20
+  },
+  "vlm_batches/updater_slots_1d_n20.json": {
+    "n_rows": 20,
+    "rows_with_explicit_representation_field": 20,
+    "rows_with_condition_revealing_image_path": 20
+  },
+  "vlm_batches/updater_coordinate_shuffle_n20.json": {
+    "n_rows": 20,
+    "rows_with_explicit_representation_field": 20,
+    "rows_with_condition_revealing_image_path": 20
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "preregistered_conditions": [
+    "core",
+    "coordinate_shuffle",
+    "rotate_90_meaning_change",
+    "mirror_x_meaning_change",
+    "rotate_90_meaning_preserve",
+    "mirror_x_meaning_preserve",
+    "color_shuffle",
+    "qonly"
+  ],
+  "reported_conditions": [
+    "color_shuffle",
+    "coordinate_shuffle",
+    "core",
+    "mirror_x_meaning_change",
+    "mirror_x_meaning_preserve",
+    "rotate_90_meaning_change",
+    "rotate_90_meaning_preserve"
+  ],
+  "missing_from_report": [
+    "qonly"
+  ],
+  "qonly_success_criterion_was_preregistered": true,
+  "qonly_actually_reported": false
+}

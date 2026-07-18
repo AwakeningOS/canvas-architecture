@@ -1,0 +1,14 @@
+{
+  "vlm_responses/eval_batch_1_responses.jsonl": {
+    "tie_or_chance_mentions": [],
+    "condition_term_mentions_in_response": []
+  },
+  "vlm_responses/eval_batch_2_responses.jsonl": {
+    "tie_or_chance_mentions": [],
+    "condition_term_mentions_in_response": []
+  },
+  "vlm_responses/eval_batch_3_responses.jsonl": {
+    "tie_or_chance_mentions": [],
+    "condition_term_mentions_in_response": []
+  }
+}

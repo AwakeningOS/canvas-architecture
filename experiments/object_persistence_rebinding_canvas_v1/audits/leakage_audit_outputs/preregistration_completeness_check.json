@@ -1,0 +1,18 @@
+{
+  "preregistered_conditions": [
+    "core",
+    "pattern_removed",
+    "identity_shuffle",
+    "color_only",
+    "qonly"
+  ],
+  "reported_conditions": [
+    "color_only",
+    "core",
+    "identity_shuffle",
+    "pattern_removed"
+  ],
+  "missing_from_report": [
+    "qonly"
+  ]
+}

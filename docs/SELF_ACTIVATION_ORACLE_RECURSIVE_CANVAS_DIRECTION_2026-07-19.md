@@ -48,7 +48,7 @@ These are evidence for the plausibility of *reading* latent state. They do not e
 ## Non-Claims and Constraints
 
 - External PNG Canvas results do not test this architecture.
-- External autoregressive Canvas RED shows a real warning: wrong target selection, rebinding failure, and accumulated error can survive internalization even if image recognition error disappears.
+- External autoregressive Canvas exposes a warning: operation formatting, target selection, rebinding, and accumulated error are separate failure modes. Post-run diagnosis found strong 2D target routing but a schema-format confound and no advantage over text; internalization removes image recognition but does not automatically solve the remaining modes.
 - TACM Stage 1.5 has already produced a provisional M4 2D-vs-M1 1D RED. Gate 0 in `INTERNAL_CANVAS_REEVALUATION_GATE_2026-07-18.md` must be passed before a complex Writer/Reader system is treated as justified.
 - Causal attribution/activation patching are research-time validation tools, not a per-token production operation.
 

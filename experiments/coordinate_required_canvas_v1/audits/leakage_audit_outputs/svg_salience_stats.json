@@ -1,0 +1,434 @@
+{
+  "canvases/T01_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T01_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T02_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T03_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T04_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T05_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T06_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T07_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T08_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T09_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T10_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T11_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_color_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_coordinate_shuffle.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_core.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_mirror_x.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_mirror_x_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_mirror_x_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_rotate_90.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_rotate_90_meaning_change.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  },
+  "canvases/T12_rotate_90_meaning_preserve.svg": {
+    "text_elements": 0,
+    "contains_condition_words": false
+  }
+}

@@ -4,7 +4,7 @@
 
 This document supersedes any implication that the project should proceed directly from external Canvas scaffolding to a full internal Writer/Reader system.
 
-- External fixed-image Canvas: autoregressive local-update result is **RED** against a structured text table.
+- External fixed-image Canvas: strict autoregressive JSON score lost to a structured text table. Post-run diagnosis found operation-schema synonyms confounded the headline; 2D target selection was 17/20 versus 0/20 for slots/shuffle, but text remained 20/20. This is exploratory, not a Canvas win.
 - Internal 2D Canvas: TACM Stage 1.5 M4 already received a provisional **RED** against M1 1D slots under the available CPU budget.
 - The Stage 1.5 comparison is not final because M4 was still improving at the 4,800-step cutoff and REL/VALID were omitted. This is a convergence/compute confound, not evidence of a 2D win.
 
@@ -12,7 +12,7 @@ This document supersedes any implication that the project should proceed directl
 
 In the external teacher-forced, state-dependent routing scout at 20 objects, 2D Canvas reached 100% exact local edits, compared with 55% for 1D slots and 15% for coordinate-shuffled Canvas. This supports only the narrow claim that visible 2D coordinates aided target routing in that protocol.
 
-It does not transfer to autoregressive state maintenance: 2D Canvas reached 2/20 exact edits and the structured text table reached 20/20. It is not evidence that Canvas is the best general representation.
+Strict autoregressive score was 2/20 for 2D and 20/20 for text, but it is confounded by operation-schema synonyms. Normalized diagnosis supports 17/20 2D target selection, while raw state maintenance did not match text. It is not evidence that Canvas is the best general representation.
 
 The object-persistence scout supports a separate design principle: stable non-text identity channels can be rebound across changes. It does not establish 2D necessity, individual identity-channel necessity, or superiority over 1D slots.
 
