@@ -1,0 +1,26 @@
+--- gate_c_v1_decomposed_prompt
++++ gate_c_v2_4_step_prompt
+@@ -1,20 +1,3 @@
+-On a number line from 0 to 6: A is at 0, B is at 1. A moves +1. A moves -1.
+-Trace: start 0, after move 1: 1, after move 2: 0
+-
+-On a number line from 0 to 6: A is at 1, B is at 5. A moves +1. A moves +1.
+-Trace: start 1, after move 1: 2, after move 2: 3
+-
+-On a number line from 0 to 6: A is at 2, B is at 6. A moves +1. A moves -1.
+-Trace: start 2, after move 1: 3, after move 2: 2
+-
+-On a number line from 0 to 6: A is at 4, B is at 0. A moves -1. A moves +1.
+-Trace: start 4, after move 1: 3, after move 2: 4
+-
+-On a number line from 0 to 6: A is at 5, B is at 1. A moves -1. A moves -1.
+-Trace: start 5, after move 1: 4, after move 2: 3
+-
+-On a number line from 0 to 6: A is at 6, B is at 5. A moves -1. A moves +1.
+-Trace: start 6, after move 1: 5, after move 2: 6
+-
+-On a number line from 0 to 6: A is at 0, B is at 1. A moves +1. A moves +1.
+-Trace: start 0, after move 1:
++Start: 2
++Operations: +1, then +2
++Show each arithmetic step in order, then write Final answer as one digit from 0 to 6.

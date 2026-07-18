@@ -1,0 +1,74 @@
+{
+  "scope": "model-free prompt comparison only",
+  "representative_ids": {
+    "v1": "0000",
+    "v2_4": "g24_122ed8db431c313c1dcd"
+  },
+  "character_comparison": {
+    "v1_characters": 861,
+    "v2_4_characters": 118,
+    "sequence_match_ratio": 0.049029622063329927,
+    "v1_lines": 20,
+    "v2_4_lines": 3,
+    "unified_diff": "representative_prompt_char_diff.txt"
+  },
+  "tokenizer": {
+    "same_frozen_tokenizer": true,
+    "v1_token_count": 381,
+    "v2_4_token_count": 35,
+    "bos_token": null,
+    "eos_token": "<|im_end|>",
+    "pad_token": "<|endoftext|>",
+    "chat_template_present_in_tokenizer_config": true
+  },
+  "chat_and_roles": {
+    "v1_apply_chat_template": false,
+    "v2_4_apply_chat_template": false,
+    "v1_role_markers": false,
+    "v2_4_role_markers": false,
+    "v1_raw_tokenizer_call": true,
+    "v2_4_raw_tokenizer_call": true
+  },
+  "fewshot": {
+    "v1_completed_examples_in_prompt": 6,
+    "v1_example_separator": "two newline characters",
+    "v2_4_completed_examples_in_prompt": 0,
+    "v2_4_reserved_examples_exist_but_are_not_inserted": true
+  },
+  "answer_field": {
+    "v1_terminal_suffix": "On a number line from 0 to 6: A is at 0, B is at 1. A moves +1. A moves +1.\nTrace: start 0, after move 1:",
+    "v1_ends_inside_structured_trace": true,
+    "v2_4_terminal_suffix": "Show each arithmetic step in order, then write Final answer as one digit from 0 to 6.",
+    "v2_4_ends_with_instruction_sentence": true,
+    "v2_4_final_answer_field_present_in_input": false,
+    "v2_4_step_target_present_in_input": false
+  },
+  "termination": {
+    "v1_explicit_eos_in_prompt": false,
+    "v2_4_explicit_eos_in_prompt": false,
+    "v1_generation_cap": "8*K+10 = 26 tokens for K=2",
+    "v1_parser_scope": "first generated line",
+    "v2_4_audit_generation_cap": "192 tokens after amendment",
+    "v2_4_parser_scope": "requires literal Final answer: followed by 0..6"
+  },
+  "observed_context": {
+    "v1_clean_decomposed_accuracy": 0.8968253968253969,
+    "v1_format_compliance": 1.0,
+    "v2_4_final_scoring_audit_step_extraction": "0/7",
+    "v2_4_observed_failure": "input text repeated through 192-token cap"
+  },
+  "primary_differences": [
+    "v1 provides six completed in-context trace demonstrations; v2.4 provides none",
+    "v1 ends inside the exact output grammar after 'after move 1:'; v2.4 ends with a prose instruction",
+    "v1 constrains continuation to one comma-separated Trace line; v2.4 asks the model to initiate a multi-line response",
+    "v2.4 stores a step_target label but does not place any answer field or target prefix in the model input"
+  ],
+  "not_a_difference": [
+    "both use the same frozen tokenizer and model family",
+    "neither uses apply_chat_template or role markers",
+    "neither places an explicit EOS token in the prompt",
+    "both use greedy generation without sampling"
+  ],
+  "conclusion": "The strongest model-free explanation is loss of the demonstrated continuation grammar and the terminal answer-slot prefix, not a chat-template or role mismatch. This is a causal hypothesis for later fixed-candidate prompt testing, not a model-tested conclusion.",
+  "next_actions_authorized": false
+}
