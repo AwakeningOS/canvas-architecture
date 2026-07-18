@@ -73,7 +73,10 @@ def gen_episode(rng: random.Random) -> dict:
 
 def main() -> None:
     rng = random.Random(20260719)
-    n_train, n_test = 300, 100
+    # Sized so the rarest self_pred_answer class (~5.25% at n=400 in the pilot
+    # run) reaches >=50 examples in the test split with margin, per the Gate A
+    # confirmation requirement (>=50/class, 250+ total in eval).
+    n_train, n_test = 2000, 1300
     episodes = [gen_episode(rng) for _ in range(n_train + n_test)]
 
     tok = AutoTokenizer.from_pretrained(LOCAL_DIR, trust_remote_code=False)

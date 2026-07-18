@@ -1,0 +1,45 @@
+{
+  "layer": "layer11",
+  "n_train": 2000,
+  "n_test": 1300,
+  "train_test_prompt_disjoint": true,
+  "n_overlapping_prompts": 0,
+  "test_class_counts": [
+    204,
+    585,
+    168,
+    59,
+    284
+  ],
+  "min_test_class_count": 59,
+  "eval_size_requirement_met": true,
+  "per_seed": [
+    {
+      "seed": 0,
+      "real_label_balanced_accuracy": 0.3549075486138463,
+      "shuffled_label_balanced_accuracy": 0.2164715349674225
+    },
+    {
+      "seed": 1,
+      "real_label_balanced_accuracy": 0.3545699866488576,
+      "shuffled_label_balanced_accuracy": 0.20988453477621077
+    },
+    {
+      "seed": 2,
+      "real_label_balanced_accuracy": 0.354121464677155,
+      "shuffled_label_balanced_accuracy": 0.1453258402645588
+    }
+  ],
+  "real_label_balanced_accuracy_mean": 0.35453299997995297,
+  "real_label_balanced_accuracy_stdev": 0.0003943450255024512,
+  "shuffled_label_balanced_accuracy_mean": 0.19056063666939735,
+  "shuffled_label_balanced_accuracy_stdev": 0.039312685576288885,
+  "bootstrap_95ci_seed0": [
+    0.32708312179893256,
+    0.38395693600177766
+  ],
+  "chance_level": 0.2,
+  "all_seeds_above_chance": true,
+  "shuffled_control_at_chance": true,
+  "gate_a_confirmed": true
+}

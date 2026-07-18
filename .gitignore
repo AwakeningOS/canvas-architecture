@@ -9,3 +9,8 @@ ev_*.json
 *.log
 experiments/self_recursion_gate_a_v1/model_cache/
 experiments/*/model_cache/
+# Regeneratable from the pinned model + generate_gate_a_data.py; 144MB of raw
+# per-example hidden-state vectors is not worth tracking, unlike the small
+# summary/report JSON files which stay in git.
+experiments/self_recursion_gate_a_v1/results/gate_a_data.jsonl
+experiments/self_recursion_gate_a_v1/*.log
