@@ -1,0 +1,33 @@
+{
+  "experiment_id": "TACM-Stage1.7-M1-ID-Scout",
+  "date": "2026-07-19",
+  "status": "manifest + implementation + smoke test only; full training gated on smoke-test timing",
+  "purpose": "Test whether an explicit persistent-ID / mutable-state channel split on plain 1D slots (M1_ID) recovers the intervention-selectivity advantage that Stage 1.5 found only in the 2D conv model (M4), without adding 2D geometry.",
+  "background": "reports/tacm_stage1_5_minigrid_state_r2_2026-07-18.md (RED): M1 (1D slots + separation loss) beat M4 (2D Canvas) on T-ID (0.754 vs 0.458), T-LONG48 (0.304 vs 0.067), and T-SIZE7 (0.470 vs 0.252), but M1's Delete selectivity (0.031) was far below M4's (0.383), and Interchange selectivity was negative for both (M1 -0.225, M4 -0.352) -- transplanting an object's region into another episode did not carry that object's state with it in either condition. The open question the report leaves as 'next decisive test' alongside REL/VALID convergence: does 2D geometry cause the intervention advantage, or does it come from something else that could be added to 1D slots directly?",
+  "hypothesis": "H_MID: separating each slot's channels into a persistent-ID sub-vector (written once, at INIT, then frozen) and a mutable-state sub-vector (written on every command) is architecturally sufficient to raise Delete/Interchange selectivity on plain slots toward M4's level, while keeping M1's raw-accuracy advantage over M4.",
+  "conditions": ["M1", "M1_ID", "M4"],
+  "model_diff": "M1_ID (mgs_models.M1ID) is M1 plus one architectural constraint: each 12-channel slot is split into a 4-channel ID sub-vector and an 8-channel state sub-vector. The ID sub-vector's writer input is gated by the command's is_init flag, so it is provably unwritable on MOVE commands -- once set at an object's INIT step, it can only be changed by a later INIT (which does not occur mid-episode in this task). No new auxiliary loss (e.g. an explicit ID-consistency loss across timesteps) is added in this pass; the channel split itself is the sole intervention under test, to isolate its effect before adding further loss terms.",
+  "task": "MiniGrid-State POS-only, same protocol as Stage 1.5 (mgs.py): 5x5 grid, 3-4 objects, operation sequence length 4-12, POS exact-accuracy as the primary metric, same separation loss (Lsep) applied to M1/M1_ID/M2/M4.",
+  "capacity_control": "M1_ID keeps the same NS=25 slots and CH=12 channels per slot as M1; only the write path is split (4 ID + 8 state channels), so total slot memory capacity is unchanged. Parameter count differs slightly (an extra small `wid` head replaces part of `wval`'s output width) and must be reported alongside results, not hidden.",
+  "smoke_test": {
+    "script": "tacm_stage1_7_m1_id_smoke.py",
+    "steps_per_condition": 20,
+    "seeds": [0],
+    "purpose": "confirm M1_ID trains without shape/NaN errors under the existing mgs_train.py pipeline, and measure wall-clock steps/sec to decide whether a full 3-seed x 4800-step run (Stage 1.5's budget) is CPU-feasible before committing to it.",
+    "not_a_result": "smoke-test accuracy numbers are not reported as findings; only crash-freedom and steps/sec are read from this pass."
+  },
+  "full_run_gate": "Only run the full 3-seed x 4800-step comparison if smoke-test steps/sec extrapolates to a wall-clock time the user accepts; otherwise keep this at manifest+smoke scope and wait for GPU, per the user's explicit instruction not to assume CPU is fine without measuring first.",
+  "success_signal_for_a_future_full_run": [
+    "M1_ID Delete selectivity higher than M1's 0.031, ideally approaching M4's 0.383",
+    "M1_ID Interchange selectivity clearly above 0 (both M1 and M4 were negative in Stage 1.5)",
+    "M1_ID T-ID/T-LONG/T-SIZE accuracy not worse than M1's by more than a small margin (the point is not to trade away M1's win)",
+    "Zero-ablation stays at chance (no leakage introduced by the new architecture)"
+  ],
+  "explicitly_not_done_in_this_pass": [
+    "No full 3-seed training run yet",
+    "No REL/VALID questions (still POS-only, same limitation Stage 1.5 flagged)",
+    "No ID-consistency auxiliary loss (Lid) -- only the architectural gate is tested first",
+    "No T-COMPOSE/T-COUNTERFACTUAL evaluation",
+    "No GREEN/YELLOW/RED judgment -- this is a scoping pass, not a pre-registered decisive run"
+  ]
+}

@@ -6,3 +6,4 @@ ck2_*.pt
 pg2_*.json
 result_*.json
 ev_*.json
+*.log

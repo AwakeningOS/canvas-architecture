@@ -1,0 +1,29 @@
+{
+  "M1": {
+    "params": 7859,
+    "requested_steps": 20,
+    "actual_steps_completed": 20,
+    "elapsed_sec": 0.88,
+    "sec_per_step": 0.044,
+    "estimated_hours_for_3seed_x_4800step_run": 0.18,
+    "crashed": false
+  },
+  "M1_ID": {
+    "params": 8467,
+    "requested_steps": 20,
+    "actual_steps_completed": 20,
+    "elapsed_sec": 0.312,
+    "sec_per_step": 0.0156,
+    "estimated_hours_for_3seed_x_4800step_run": 0.06,
+    "crashed": false
+  },
+  "M4": {
+    "params": 11393,
+    "requested_steps": 20,
+    "actual_steps_completed": 20,
+    "elapsed_sec": 0.483,
+    "sec_per_step": 0.0242,
+    "estimated_hours_for_3seed_x_4800step_run": 0.1,
+    "crashed": false
+  }
+}

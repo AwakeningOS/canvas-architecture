@@ -42,6 +42,21 @@ The original `identity_shuffle` interpretation was invalid: it compared answers 
 
 `pattern_removed` and `color_only` are also not valid channel-necessity controls in v1: their images remove identity channels while their questions still name those channels. Their 0.80 values can reflect inference from remaining position, color, or simple scene structure, and are not used to support a necessity claim.
 
+## Necessity-Control Fix (2026-07-19, Not Yet Re-Evaluated)
+
+`generate_object_persistence_assets.py` now rewords the `pattern_removed`/
+`color_only` questions to name only surviving channels, and adds a fifth
+condition, `shape_color_uniform`, which uniformizes shape+color instead of
+shape+pattern -- the missing complement needed to isolate pattern as a
+necessity claim (see README.md for detail). The 0.80/0.80 rows above were
+scored under the old, invalid question wording and are superseded, not
+reinterpreted, by this fix. Assets are regenerated (48 PNGs, 5 conditions);
+an independent blinded evaluation against them has not yet been run. Until
+that run happens, this experiment supports no necessity claim for any
+channel except the already-established shape+pattern joint necessity
+implied by `color_only`'s original 0.80 (itself pending re-evaluation under
+the corrected question).
+
 ## Claim Limit
 
 This supports the feasibility of a fixed visual state medium with object persistence and, after corrected scoring, an identity-rebinding operation. It is only a 10-item blinded scout and still does not show that an internal recursive numeric Canvas beats vector or slot memory.

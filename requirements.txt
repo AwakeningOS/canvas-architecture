@@ -1,3 +1,7 @@
 # CPU harness validated with this installed build. GPU runs require a separately
 # frozen environment lock because the CUDA/PyTorch wheel is hardware-specific.
 torch==2.13.0+cu130
+# Required by every PNG-rendering Canvas generator (coordinate_required,
+# object_persistence, local_update, self_observation) but was missing from
+# this file; installing torch alone left those scripts unrunnable.
+Pillow==12.3.0

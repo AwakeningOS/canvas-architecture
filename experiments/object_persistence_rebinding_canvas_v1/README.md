@@ -44,5 +44,39 @@ Positive scout signal requires:
 Core evaluation was positive (10/10), but the original `identity_shuffle`
 analysis reused the core answer key after a meaning-changing ID exchange. The
 scorer now records both transformed-identity accuracy and original-answer
-match. The v1 `pattern_removed` and `color_only` controls are question/image
-mismatched and do not test identity-channel necessity.
+match.
+
+### Necessity-control fix (2026-07-19)
+
+The v1 `pattern_removed` and `color_only` controls were question/image
+mismatched: both reused the `core` question, which names the query object by
+shape+pattern even in conditions where the image no longer shows one of those
+channels. Beyond wording, the four base objects (A-D) also have mutually
+distinct shapes AND distinct colors, so removing only the pattern channel
+(`pattern_removed`) can never demonstrate pattern is *necessary* -- shape and
+color alone already disambiguate every object, regardless of question
+wording. `generate_object_persistence_assets.py` now:
+
+- rewrites the question per condition to name only the channel(s) that
+  remain distinguishing (`pattern_removed` -> shape+color; `color_only` ->
+  color only, since shape+pattern are uniformized to circle+ring),
+- adds a fifth condition, `shape_color_uniform` (shape+color uniformized to
+  square+red), which is the missing complement that isolates pattern as the
+  *only* remaining distinguishing channel -- this is the first condition
+  that can actually support a pattern-necessity claim,
+- excludes `color_change`/`color_change_move` tasks (P02, P10) from
+  `shape_color_uniform`, since forcing color uniform would erase the very
+  color-change signal those questions test,
+- records a `condition_note` per answer-key entry stating exactly what each
+  (task, condition) cell can and cannot support.
+
+This is a scoped fix: it isolates which of shape/pattern/color/position is
+necessary for identity tracking. It is not a claim about 2D Canvas advantage
+over other representations (see `docs/CANVAS_VS_VECTOR_DECISION_MEMO.md` for
+that separate question).
+
+Assets have been regenerated (48 PNGs across 5 conditions). The existing
+`results/evaluation_report.md` `pattern_removed`/`color_only` rows (0.80/0.80)
+were scored against the old, invalid question wording and should be treated
+as superseded, not re-interpreted under the new questions. A fresh blinded
+evaluation against the regenerated `vlm_inputs_png/` has not yet been run.

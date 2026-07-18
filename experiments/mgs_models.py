@@ -89,6 +89,76 @@ class M1(Base):
         return self.readerS(x).squeeze(-1)
 
 
+class M1ID(Base):
+    """M1 with an architecturally-enforced persistent-ID / mutable-state split.
+
+    Stage 1.5 found M1 (plain slots + separation loss) beat M4 (2D conv
+    Canvas) on T-ID/T-LONG/T-SIZE, but both had negative Interchange
+    selectivity: transplanting an object's region into another episode did
+    not carry that object's state with it. The working hypothesis (see
+    docs/CANVAS_VS_VECTOR_DECISION_MEMO.md and the user's post-Stage-1.6
+    direction) is that portability needs an explicit persistent-identity
+    channel separated from mutable attributes, and that this separation --
+    not 2D geometry -- is what Canvas's intervention advantage was actually
+    standing in for.
+
+    Implementation: each slot's CH-wide vector is split into a leading
+    ID_CH-wide sub-vector and a trailing STATE_CH-wide sub-vector. The
+    identity sub-vector is only ever written on INIT commands (gated by
+    `cmd`'s is_init flag); MOVE commands can only write the state
+    sub-vector. This is enforced by construction, not by a loss term, so a
+    slot's identity channels are provably frozen once written, unlike in
+    plain M1 where the same value-writer network can overwrite anything
+    every step.
+    """
+
+    NS = 25
+    ID_CH = 4
+    STATE_CH = CH - ID_CH
+
+    def __init__(self):
+        super().__init__()
+        self.slot_id = nn.Parameter(torch.randn(self.NS, 8) * 0.3)
+        self.wloc = nn.Sequential(nn.Linear(CH + 8 + CMD, 48), nn.ReLU(), nn.Linear(48, 1))
+        self.wid = nn.Sequential(nn.Linear(CMD, 32), nn.ReLU(), nn.Linear(32, self.ID_CH))
+        self.wval = nn.Sequential(nn.Linear(CH + CMD, 48), nn.ReLU(), nn.Linear(48, self.STATE_CH))
+        self.qnet = nn.Sequential(nn.Linear(EMB, 32), nn.ReLU(), nn.Linear(32, CH))
+        self.readerS = nn.Sequential(nn.Linear(CH + 6 + EMB, 48), nn.ReLU(), nn.Linear(48, 1))
+
+    def init_state(self, n, G):
+        return torch.zeros(n, self.NS, CH)
+
+    def step(self, S, cmd, G):
+        n = S.shape[0]
+        is_init = cmd[:, 0:1]  # (n,1); cmd_vectors() sets this to 1.0 on INIT, 0.0 on MOVE
+        x = torch.cat(
+            [S, self.slot_id.unsqueeze(0).expand(n, -1, -1), cmd.unsqueeze(1).expand(-1, self.NS, -1)],
+            -1,
+        )
+        a = F.softmax(self.wloc(x).squeeze(-1) / 0.5, -1)
+        self._last_wdist = a
+        id_val = self.wid(cmd) * is_init  # (n, ID_CH); exactly zero on MOVE commands
+        state_val = self.wval(torch.cat([S, cmd.unsqueeze(1).expand(-1, self.NS, -1)], -1))  # (n, NS, STATE_CH)
+        id_delta = a.unsqueeze(-1) * id_val.unsqueeze(1)
+        state_delta = a.unsqueeze(-1) * state_val
+        return S + torch.cat([id_delta, state_delta], -1)
+
+    def cellrep(self, S, G):
+        return S
+
+    def read(self, S, cf, q):
+        n = S.shape[0]
+        C = cf.shape[0]
+        qa = F.softmax((S @ self.qnet(q).unsqueeze(-1)).squeeze(-1) / 2.0, -1)
+        r = torch.einsum("ns,nsc->nc", qa, S)
+        self._last_rdist = qa
+        x = torch.cat(
+            [r.unsqueeze(1).expand(-1, C, -1), cf.unsqueeze(0).expand(n, -1, -1), q.unsqueeze(1).expand(-1, C, -1)],
+            -1,
+        )
+        return self.readerS(x).squeeze(-1)
+
+
 class M2(Base):
     def __init__(self):
         super().__init__()
@@ -146,6 +216,8 @@ def make(cond, shuffle_adj=False):
         return M0()
     if cond == "M1":
         return M1()
+    if cond == "M1_ID":
+        return M1ID()
     if cond == "M2":
         return M2()
     if cond in ("M3", "M4"):

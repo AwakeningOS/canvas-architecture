@@ -18,7 +18,7 @@
   },
   {
     "png": "39948bbd4ca86957.png",
-    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "question": "初期左パネルの赤色の円と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
     "allowed_answers": [
       "A",
       "B",
@@ -52,7 +52,24 @@
   },
   {
     "png": "cbccb33f8ff2e282.png",
-    "question": "初期左パネルの円+縞模様と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "question": "初期左パネルの赤色の対象と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "3b847980c11d40ac.png",
+    "question": "初期左パネルの縞模様の対象と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
     "allowed_answers": [
       "A",
       "B",
@@ -86,7 +103,7 @@
   },
   {
     "png": "4b05f555917c5aa3.png",
-    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "question": "青色の四角の対象で変化した属性はどれか。",
     "allowed_answers": [
       "A",
       "B",
@@ -120,7 +137,7 @@
   },
   {
     "png": "1267708d99826c07.png",
-    "question": "四角+点模様の対象で変化した属性はどれか。",
+    "question": "青色の対象で変化した属性はどれか。",
     "allowed_answers": [
       "A",
       "B",
@@ -154,7 +171,7 @@
   },
   {
     "png": "1a7b23423e361fa8.png",
-    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "question": "赤色の円と青色の四角は位置を交差交換したか。",
     "allowed_answers": [
       "A",
       "B",
@@ -188,7 +205,24 @@
   },
   {
     "png": "0c05517ce681282c.png",
-    "question": "円+縞模様と四角+点模様は位置を交差交換したか。",
+    "question": "赤色の対象と青色の対象は位置を交差交換したか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "24dbd0ab7f408380.png",
+    "question": "縞模様の対象と点模様の対象は位置を交差交換したか。",
     "allowed_answers": [
       "A",
       "B",
@@ -222,7 +256,7 @@
   },
   {
     "png": "2665327932b00cc9.png",
-    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "question": "緑色の三角の対象で変化した属性はどれか。",
     "allowed_answers": [
       "A",
       "B",
@@ -256,7 +290,24 @@
   },
   {
     "png": "20ce55bf86d3433d.png",
-    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "question": "緑色の対象で変化した属性はどれか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "1d59b028bd087c16.png",
+    "question": "十字模様の対象で変化した属性はどれか。",
     "allowed_answers": [
       "A",
       "B",
@@ -290,7 +341,7 @@
   },
   {
     "png": "392170ad84e17f6b.png",
-    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "question": "金色のひし形の対象は右パネルで再登場しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -324,7 +375,24 @@
   },
   {
     "png": "815faae65005802c.png",
-    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "question": "金色の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "75fcacc675c1e576.png",
+    "question": "輪模様の対象は右パネルで再登場しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -358,7 +426,7 @@
   },
   {
     "png": "6f498a74c4b5f579.png",
-    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "question": "金色のひし形の対象は右パネルで再登場しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -392,7 +460,24 @@
   },
   {
     "png": "5f6c9f60a6710523.png",
-    "question": "ひし形+輪模様の対象は右パネルで再登場しているか。",
+    "question": "金色の対象は右パネルで再登場しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "11111ad836753e2a.png",
+    "question": "輪模様の対象は右パネルで再登場しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -426,7 +511,7 @@
   },
   {
     "png": "676faa7d310398a7.png",
-    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "question": "赤色の円と青色の四角は右パネルで隣接しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -460,7 +545,24 @@
   },
   {
     "png": "6cdc4622c9470070.png",
-    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "question": "赤色の対象と青色の対象は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "b7f7c81ea4dae2e5.png",
+    "question": "縞模様の対象と点模様の対象は右パネルで隣接しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -494,7 +596,7 @@
   },
   {
     "png": "128dcf8e610a53a2.png",
-    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "question": "赤色の円と青色の四角は右パネルで隣接しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -528,7 +630,24 @@
   },
   {
     "png": "44502a663414e14e.png",
-    "question": "円+縞模様と四角+点模様は右パネルで隣接しているか。",
+    "question": "赤色の対象と青色の対象は右パネルで隣接しているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "c94d55bad9f400d7.png",
+    "question": "縞模様の対象と点模様の対象は右パネルで隣接しているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -562,7 +681,7 @@
   },
   {
     "png": "f3d7ef5e5be8fbbf.png",
-    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "question": "金色のひし形の対象は色と位置を保っているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -596,7 +715,24 @@
   },
   {
     "png": "e7139523b462bb52.png",
-    "question": "ひし形+輪模様の対象は色と位置を保っているか。",
+    "question": "金色の対象は色と位置を保っているか。",
+    "allowed_answers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "YES",
+      "NO",
+      "COLOR",
+      "POSITION",
+      "SIZE",
+      "COLOR+POSITION",
+      "NONE"
+    ]
+  },
+  {
+    "png": "f356b6c6d90527e9.png",
+    "question": "輪模様の対象は色と位置を保っているか。",
     "allowed_answers": [
       "A",
       "B",
@@ -630,7 +766,7 @@
   },
   {
     "png": "c845a8f053a2ed46.png",
-    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "question": "緑色の三角の対象で変化した属性はどれか。",
     "allowed_answers": [
       "A",
       "B",
@@ -664,7 +800,7 @@
   },
   {
     "png": "a7b1b17aae298e27.png",
-    "question": "三角+十字模様の対象で変化した属性はどれか。",
+    "question": "緑色の対象で変化した属性はどれか。",
     "allowed_answers": [
       "A",
       "B",

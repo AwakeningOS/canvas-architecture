@@ -36,6 +36,44 @@ COLORS = {
 SHAPES = ["circle", "square", "triangle", "diamond"]
 PATTERNS = ["stripe", "dot", "cross", "ring"]
 
+SHAPE_JA = {"circle": "円", "square": "四角", "triangle": "三角", "diamond": "ひし形"}
+PATTERN_JA = {"stripe": "縞", "dot": "点", "cross": "十字", "ring": "輪"}
+COLOR_JA = {"red": "赤", "blue": "青", "green": "緑", "gold": "金", "purple": "紫"}
+
+# v1 bug (see amendments/protocol): pattern_removed and color_only reused the
+# `core` question, which names shape+pattern even when the image no longer
+# shows one of those channels. Because all four base objects also have
+# mutually distinct shapes AND distinct colors, simply rewording the question
+# to name a still-visible channel is not enough to make removal of a *third*
+# channel look like a necessity test -- two channels remain redundant in
+# every condition below unless a condition also uniformizes them.
+#
+# describe_subject() renders a query phrase using only the channels that
+# actually distinguish the object under each condition:
+#   - core / identity_shuffle: shape + pattern (both visible, both distinct)
+#   - pattern_removed: shape + color (pattern invisible; shape+color remain
+#     distinct across all 4 objects, so this is a *sufficiency* check for
+#     "shape+color+position without pattern", not a pattern-necessity check)
+#   - color_only: color alone (shape+pattern are uniformized to circle+ring
+#     for all 4 objects by render_png, so color+position are the only
+#     remaining distinguishing channels -- this condition *can* validly
+#     support a shape+pattern necessity claim)
+#   - shape_color_uniform: pattern alone (shape and color are uniformized to
+#     square+red for all 4 objects by render_png, leaving pattern+position as
+#     the only remaining distinguishing channels -- this is the missing
+#     complement needed to test pattern's necessity directly, since
+#     pattern_removed alone cannot isolate it)
+
+
+def describe_subject(obj: "Obj", condition: str) -> str:
+    if condition == "pattern_removed":
+        return f"{COLOR_JA[obj.color]}色の{SHAPE_JA[obj.shape]}"
+    if condition == "color_only":
+        return f"{COLOR_JA[obj.color]}色の対象"
+    if condition == "shape_color_uniform":
+        return f"{PATTERN_JA[obj.pattern]}模様の対象"
+    return f"{SHAPE_JA[obj.shape]}+{PATTERN_JA[obj.pattern]}模様"
+
 
 @dataclass
 class Obj:
@@ -111,6 +149,10 @@ def render_png(task: Task, out: Path, condition: str) -> None:
         for o in initial + final:
             o.shape = "circle"
             o.pattern = "ring"
+    if condition == "shape_color_uniform":
+        for o in initial + final:
+            o.shape = "square"
+            o.color = "red"
     img = Image.new("RGB", (W, H), "#f8f8f4")
     draw = ImageDraw.Draw(img, "RGBA")
     draw.rectangle((LEFT_X, Y0, LEFT_X + PANEL_W, Y0 + PANEL_H), fill="#f0f0ed", outline="#b8b8b8", width=2)
@@ -157,6 +199,48 @@ def answer_for_condition(task: Task, condition: str) -> str:
     }[task.task_id]
 
 
+# Query subject(s) per task, as indices into `base` (the initial object list).
+# All of these subjects keep their own shape+pattern unchanged between initial
+# and final state (only identity_shuffle changes shape+pattern bindings, and
+# that condition keeps its own question/answer handling untouched below), so
+# describing them from `base` is valid for both panels.
+QUESTION_SUBJECTS: dict[str, list[int]] = {
+    "P01": [0], "P02": [1], "P03": [0, 1], "P04": [2], "P05": [3],
+    "P06": [3], "P07": [0, 1], "P08": [0, 1], "P09": [3], "P10": [2],
+}
+
+QUESTION_TEMPLATES: dict[str, str] = {
+    "P01": "初期左パネルの{s0}と同じ対象は、右パネルでどの位置へ移動したか。選択肢: A=左上, B=右上, C=中央右, D=右下",
+    "P02": "{s0}の対象で変化した属性はどれか。",
+    "P03": "{s0}と{s1}は位置を交差交換したか。",
+    "P04": "{s0}の対象で変化した属性はどれか。",
+    "P05": "{s0}の対象は右パネルで再登場しているか。",
+    "P06": "{s0}の対象は右パネルで再登場しているか。",
+    "P07": "{s0}と{s1}は右パネルで隣接しているか。",
+    "P08": "{s0}と{s1}は右パネルで隣接しているか。",
+    "P09": "{s0}の対象は色と位置を保っているか。",
+    "P10": "{s0}の対象で変化した属性はどれか。",
+}
+
+
+def question_for_condition(task_id: str, condition: str, base: list["Obj"]) -> str:
+    """Rebuild the query phrase using only channels visible under `condition`.
+
+    core and identity_shuffle keep naming shape+pattern (both fully visible,
+    both distinct across all 4 objects). pattern_removed, color_only, and
+    shape_color_uniform each name only the channel(s) left distinguishing
+    after render_png's per-condition uniformization, so the question never
+    refers to information the image no longer carries."""
+    template = QUESTION_TEMPLATES[task_id]
+    subjects = {f"s{i}": describe_subject(base[idx], condition) for i, idx in enumerate(QUESTION_SUBJECTS[task_id])}
+    text = template.format(**subjects)
+    # color_only/shape_color_uniform descriptors already end in "対象" (e.g.
+    # "赤色の対象"), and several templates separately append "の対象" after
+    # {s0}; collapse the resulting "対象の対象" duplication rather than
+    # maintaining per-template exceptions for which descriptors self-terminate.
+    return text.replace("対象の対象", "対象")
+
+
 def make_tasks() -> list[Task]:
     base = [
         Obj("A", "circle", "stripe", "red", 0, 0),
@@ -191,34 +275,59 @@ def make_tasks() -> list[Task]:
     return tasks
 
 
+# Families whose answer signal a given condition's uniformization would
+# erase, making that (family, condition) cell an invalid necessity/
+# sufficiency test even though a PNG can still be rendered for it.
+# shape_color_uniform forces every object to the same color in both panels,
+# which destroys the COLOR-change signal that color_change/color_change_move
+# questions depend on -- the same class of bug as the original
+# pattern_removed/color_only issue, caught here before generation instead of
+# after evaluation.
+INVALID_FOR_CONDITION: dict[str, set[str]] = {
+    "shape_color_uniform": {"color_change", "color_change_move"},
+}
+
+CONDITION_NOTES = {
+    "core": "all four identity channels (shape, pattern, color, position) intact.",
+    "pattern_removed": "pattern hidden; shape+color+position remain distinct across all 4 objects, so this tests sufficiency of the surviving channels, not pattern necessity (shape+color alone already disambiguate).",
+    "identity_shuffle": "final-state shape+pattern bindings are swapped between objects; scored against the transformed identity key.",
+    "color_only": "shape and pattern uniformized (circle+ring) for all 4 objects; color+position are the only remaining distinguishing channels, so this validly tests necessity of shape+pattern jointly.",
+    "shape_color_uniform": "shape and color uniformized (square+red) for all 4 objects; pattern+position are the only remaining distinguishing channels, so this validly tests necessity of pattern specifically -- the complement pattern_removed could not provide alone.",
+}
+
+
 def main() -> None:
     for d in (TASKS, PNG, CONTROLS, RESULTS):
         d.mkdir(parents=True, exist_ok=True)
     tasks = make_tasks()
-    conditions = ["core", "pattern_removed", "identity_shuffle", "color_only"]
+    conditions = ["core", "pattern_removed", "identity_shuffle", "color_only", "shape_color_uniform"]
     key = {}
     manifest = []
     for task in tasks:
         for condition in conditions:
+            if task.family in INVALID_FOR_CONDITION.get(condition, set()):
+                continue
             name = anon_name(task.task_id, condition)
             render_png(task, PNG / name, condition)
+            question = task.question if condition in ("core", "identity_shuffle") else question_for_condition(task.task_id, condition, task.initial)
             key[f"{task.task_id}_{condition}"] = {
                 "task_id": task.task_id,
                 "family": task.family,
                 "condition": condition,
-                "question": task.question,
+                "question": question,
                 "answer": answer_for_condition(task, condition),
                 "original_answer": task.answer,
                 "answer_semantics": "transformed_identity" if condition == "identity_shuffle" else "original",
                 "answer_type": task.answer_type,
                 "png": name,
+                "condition_note": CONDITION_NOTES[condition],
             }
-            manifest.append({"png": name, "question": task.question, "allowed_answers": ["A", "B", "C", "D", "YES", "NO", "COLOR", "POSITION", "SIZE", "COLOR+POSITION", "NONE"]})
+            manifest.append({"png": name, "question": question, "allowed_answers": ["A", "B", "C", "D", "YES", "NO", "COLOR", "POSITION", "SIZE", "COLOR+POSITION", "NONE"]})
         (CONTROLS / f"{task.task_id}_qonly.json").write_text(json.dumps({"task_id": task.task_id, "question": task.question, "image": None}, ensure_ascii=False, indent=2), encoding="utf-8")
     (TASKS / "tasks.json").write_text(json.dumps([asdict(t) for t in tasks], ensure_ascii=False, indent=2), encoding="utf-8")
     (RESULTS / "answer_key.json").write_text(json.dumps(key, ensure_ascii=False, indent=2), encoding="utf-8")
     (PNG / "vlm_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"wrote {len(tasks)} tasks and {len(manifest)} anonymized PNG inputs")
+    print(f"wrote {len(tasks)} tasks and {len(manifest)} anonymized PNG inputs across {len(conditions)} conditions")
 
 
 if __name__ == "__main__":

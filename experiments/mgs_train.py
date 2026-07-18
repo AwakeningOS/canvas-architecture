@@ -16,7 +16,7 @@ from mgs import P, cmd_vectors, coordfeat, gen_batch
 from mgs_models import make, nparams
 
 
-SEP_CONDS = {"M1", "M2", "M4"}
+SEP_CONDS = {"M1", "M1_ID", "M2", "M4"}
 
 
 def rollout(model, cond, n, G, L, gen, train=True):

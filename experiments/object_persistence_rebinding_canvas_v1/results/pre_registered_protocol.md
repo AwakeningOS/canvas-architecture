@@ -26,8 +26,18 @@ not inferential controls.
 
 - `core`: identity channels intact.
 - `pattern_removed`: internal patterns removed; shape/color/position remain.
+  Shape and color alone already disambiguate all 4 base objects, so this
+  condition tests sufficiency of the surviving channels, not pattern
+  necessity (see `shape_color_uniform` for the necessity test).
 - `identity_shuffle`: final-state identity patterns swapped between objects.
 - `color_only`: all objects share the same shape/pattern; color remains.
+  This validly tests necessity of shape+pattern jointly.
+- `shape_color_uniform` (added 2026-07-19): all objects share the same
+  shape+color (square+red); pattern remains the only distinguishing channel
+  besides position. This is the complement `pattern_removed` could not
+  provide, and is the first condition that can support a pattern-necessity
+  claim. Excludes the `color_change`/`color_change_move` tasks (P02, P10),
+  since uniformizing color erases their tested signal.
 - `qonly`: no image.
 
 ## Success Signal

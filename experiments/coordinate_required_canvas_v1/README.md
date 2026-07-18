@@ -54,4 +54,6 @@ A useful positive signal requires core and meaning-preserving transforms to scor
 
 ## Current Status
 
-Scaffold ready after transform-scoring fix. Independent continuer/VLM evaluation has not been run.
+Independent blinded-continuer evaluation has been run; see `results/evaluation_report.md` (transformed-answer accuracy 1.00 across core/shuffle/rotate/mirror, color_shuffle failed at 0.33).
+
+**Audit caveat (2026-07-19):** `audits/run_leakage_audit.py` found no path/filename/field-level leakage in the evaluator-facing artifacts, but also found that `qonly` -- pre-registered in `results/pre_registered_protocol.md` as a required success-signal condition ("QONLY is near chance for each answer type") -- was never scored or reported in `results/evaluation_report.md`, even though per-task `controls/T*_qonly.json` files exist. The answer distribution is skewed toward `YES` (6/12 tasks), so a QONLY evaluator defaulting to the majority answer could score near 50% by chance alone. Treat the 1.00 transformed-answer accuracy claim as incomplete until QONLY is actually run and scored against this skew. See `audits/leakage_audit_outputs/audit_summary.md`.
