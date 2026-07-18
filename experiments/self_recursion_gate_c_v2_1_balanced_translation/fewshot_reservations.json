@@ -1,0 +1,93 @@
+[
+  {
+    "id": "few_e289e93295e69ec0",
+    "start": 1,
+    "operations": [
+      -1
+    ],
+    "answer": 0,
+    "intermediates": [
+      0
+    ],
+    "plain_prompt": "Start at 1. Apply -1. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 1\nStep 1: 1 - 1 = 0\nFinal answer: 0"
+  },
+  {
+    "id": "few_585293cff83de028",
+    "start": 0,
+    "operations": [
+      1
+    ],
+    "answer": 1,
+    "intermediates": [
+      1
+    ],
+    "plain_prompt": "Start at 0. Apply +1. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nStep 1: 0 + 1 = 1\nFinal answer: 1"
+  },
+  {
+    "id": "few_d74d975921cae03a",
+    "start": 0,
+    "operations": [
+      2
+    ],
+    "answer": 2,
+    "intermediates": [
+      2
+    ],
+    "plain_prompt": "Start at 0. Apply +2. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nStep 1: 0 + 2 = 2\nFinal answer: 2"
+  },
+  {
+    "id": "few_d0e4d033bc521fe3",
+    "start": 0,
+    "operations": [
+      3
+    ],
+    "answer": 3,
+    "intermediates": [
+      3
+    ],
+    "plain_prompt": "Start at 0. Apply +3. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nStep 1: 0 + 3 = 3\nFinal answer: 3"
+  },
+  {
+    "id": "few_8ec2001098bbff5b",
+    "start": 0,
+    "operations": [
+      4
+    ],
+    "answer": 4,
+    "intermediates": [
+      4
+    ],
+    "plain_prompt": "Start at 0. Apply +4. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nStep 1: 0 + 4 = 4\nFinal answer: 4"
+  },
+  {
+    "id": "few_6d6353a4696395ce",
+    "start": 0,
+    "operations": [
+      5
+    ],
+    "answer": 5,
+    "intermediates": [
+      5
+    ],
+    "plain_prompt": "Start at 0. Apply +5. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nStep 1: 0 + 5 = 5\nFinal answer: 5"
+  },
+  {
+    "id": "few_a38366bdea3a54c7",
+    "start": 0,
+    "operations": [
+      6
+    ],
+    "answer": 6,
+    "intermediates": [
+      6
+    ],
+    "plain_prompt": "Start at 0. Apply +6. Answer with one digit from 0 to 6.",
+    "step_prompt": "Start: 0\nStep 1: 0 + 6 = 6\nFinal answer: 6"
+  }
+]

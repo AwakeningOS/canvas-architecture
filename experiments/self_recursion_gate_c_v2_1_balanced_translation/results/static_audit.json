@@ -1,0 +1,120 @@
+{
+  "scope": "static candidate-space audit; no model operations",
+  "dataset_issued": false,
+  "totals": {
+    "train": 182,
+    "validation": 70,
+    "test": 1092
+  },
+  "class_counts": {
+    "train": {
+      "0": 21,
+      "1": 26,
+      "2": 29,
+      "3": 30,
+      "4": 29,
+      "5": 26,
+      "6": 21
+    },
+    "validation": {
+      "0": 15,
+      "1": 10,
+      "2": 7,
+      "3": 6,
+      "4": 7,
+      "5": 10,
+      "6": 15
+    },
+    "test": {
+      "0": 126,
+      "1": 156,
+      "2": 174,
+      "3": 180,
+      "4": 174,
+      "5": 156,
+      "6": 126
+    }
+  },
+  "required_per_class": {
+    "train": 100,
+    "validation": 20,
+    "test": 20
+  },
+  "operation_structures": {
+    "train": [
+      [
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "+"
+      ]
+    ],
+    "validation": [
+      [
+        "+",
+        "+"
+      ],
+      [
+        "-",
+        "-"
+      ]
+    ],
+    "test": [
+      [
+        "+",
+        "+",
+        "-"
+      ],
+      [
+        "+",
+        "-",
+        "+"
+      ],
+      [
+        "-",
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "-",
+        "+"
+      ]
+    ]
+  },
+  "duplicates": {
+    "prompt": 0,
+    "problem": 0,
+    "cross_split_id": 0
+  },
+  "leakage_detections": 0,
+  "fewshot_overlaps": 0,
+  "semantic_errors": {
+    "plain_step_mismatch": 0,
+    "step_arithmetic": 0,
+    "range": 0
+  },
+  "class_balance_difference": {
+    "train": 9,
+    "validation": 9,
+    "test": 54
+  },
+  "minimums_met": {
+    "train": false,
+    "validation": false,
+    "test": true
+  },
+  "gates": {
+    "minimum_counts": false,
+    "perfect_class_balance": false,
+    "structure_separation": true,
+    "zero_duplicates": true,
+    "plain_step_semantics_match": true,
+    "zero_answer_leakage": true,
+    "fewshot_separation": true
+  },
+  "all_stop_conditions_pass": false,
+  "decision": "STOP_INSUFFICIENT_UNIQUE_SPACE"
+}

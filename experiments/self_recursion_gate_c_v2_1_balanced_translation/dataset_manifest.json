@@ -1,0 +1,101 @@
+{
+  "version": "gate_c_v2_1_balanced_translation",
+  "dataset_issued": false,
+  "decision": "STOP_INSUFFICIENT_UNIQUE_SPACE",
+  "model_operations_performed": false,
+  "candidate_counts": {
+    "train": 182,
+    "validation": 70,
+    "test": 1092
+  },
+  "candidate_class_counts": {
+    "train": {
+      "0": 21,
+      "1": 26,
+      "2": 29,
+      "3": 30,
+      "4": 29,
+      "5": 26,
+      "6": 21
+    },
+    "validation": {
+      "0": 15,
+      "1": 10,
+      "2": 7,
+      "3": 6,
+      "4": 7,
+      "5": 10,
+      "6": 15
+    },
+    "test": {
+      "0": 126,
+      "1": 156,
+      "2": 174,
+      "3": 180,
+      "4": 174,
+      "5": 156,
+      "6": 126
+    }
+  },
+  "required_per_class": {
+    "train": 100,
+    "validation": 20,
+    "test": 20
+  },
+  "split_capacity_met": {
+    "train": false,
+    "validation": false,
+    "test": true
+  },
+  "operation_structures": {
+    "train": [
+      [
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "+"
+      ]
+    ],
+    "validation": [
+      [
+        "+",
+        "+"
+      ],
+      [
+        "-",
+        "-"
+      ]
+    ],
+    "test": [
+      [
+        "+",
+        "-",
+        "+"
+      ],
+      [
+        "-",
+        "+",
+        "-"
+      ],
+      [
+        "+",
+        "+",
+        "-"
+      ],
+      [
+        "-",
+        "-",
+        "+"
+      ]
+    ]
+  },
+  "fewshot_policy": "seven reserved depth-1 examples; excluded structurally",
+  "artifacts": {
+    "candidates": "candidate_tasks.jsonl",
+    "fewshots": "fewshot_reservations.json",
+    "issued_dataset": null,
+    "hashes": "split_hashes.json"
+  }
+}
