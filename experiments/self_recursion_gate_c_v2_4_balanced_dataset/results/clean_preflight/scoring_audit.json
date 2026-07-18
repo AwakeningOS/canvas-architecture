@@ -1,0 +1,292 @@
+{
+  "digit_ids_used": {
+    "0": 15,
+    "1": 16,
+    "2": 17,
+    "3": 18,
+    "4": 19,
+    "5": 20,
+    "6": 21
+  },
+  "digit_tokenization": {
+    "0": {
+      "bare": [
+        15
+      ],
+      "space_prefixed": [
+        220,
+        15
+      ]
+    },
+    "1": {
+      "bare": [
+        16
+      ],
+      "space_prefixed": [
+        220,
+        16
+      ]
+    },
+    "2": {
+      "bare": [
+        17
+      ],
+      "space_prefixed": [
+        220,
+        17
+      ]
+    },
+    "3": {
+      "bare": [
+        18
+      ],
+      "space_prefixed": [
+        220,
+        18
+      ]
+    },
+    "4": {
+      "bare": [
+        19
+      ],
+      "space_prefixed": [
+        220,
+        19
+      ]
+    },
+    "5": {
+      "bare": [
+        20
+      ],
+      "space_prefixed": [
+        220,
+        20
+      ]
+    },
+    "6": {
+      "bare": [
+        21
+      ],
+      "space_prefixed": [
+        220,
+        21
+      ]
+    }
+  },
+  "n": 7,
+  "n_passed": 0,
+  "passed": false,
+  "rows": [
+    {
+      "id": "g24_6e6e9a0c101bae5067b0",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 0,
+        "answer_token_index": 75,
+        "candidate_argmax_answer": 0,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 30.462078094482422,
+          "1": 22.5767879486084,
+          "2": 19.973857879638672,
+          "3": 18.476131439208984,
+          "4": 19.970687866210938,
+          "5": 18.13623046875,
+          "6": 20.291439056396484
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's break down the steps:\n\n1.  **Start with 9.**\n2.  **Apply -1:**\n    $$9 + (-1) = 8$$\n3.  **Apply -8:**\n    $$8 + (-8) = 0$$\n\nThe final result is **0**.\n\nSince the result is a single digit (0), it falls within the range of 0"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 9\nOperations: -1, then"
+      },
+      "truth_class": 0
+    },
+    {
+      "id": "g24_29759b723869893e2905",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 1,
+        "answer_token_index": 84,
+        "candidate_argmax_answer": 1,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 22.699512481689453,
+          "1": 30.52428436279297,
+          "2": 19.569595336914062,
+          "3": 18.901386260986328,
+          "4": 20.065000534057617,
+          "5": 19.05345344543457,
+          "6": 19.401607513427734
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, we will perform the operations step-by-step starting from 11.\n\n1.  **Start with 11.**\n2.  **Apply -1:**\n    $$11 - 1 = 10$$\n3.  **Apply -9:**\n    $$10 - 9 = 1$$\n\nThe final result is **1**.\n\nSince the result is a single digit (1"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 11\n"
+      },
+      "truth_class": 1
+    },
+    {
+      "id": "g24_5fe0fc32df50163a082a",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 2,
+        "answer_token_index": 84,
+        "candidate_argmax_answer": 2,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 22.412832260131836,
+          "1": 21.323963165283203,
+          "2": 30.1243953704834,
+          "3": 18.343040466308594,
+          "4": 20.359418869018555,
+          "5": 18.4121036529541,
+          "6": 19.57318878173828
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, we will perform the operations step-by-step starting from the initial number 8.\n\n1.  **Start with 8.**\n2.  **Apply -4:**\n    $$8 + (-4) = 4$$\n3.  **Apply -2:**\n    $$4 + (-2) = 2$$\n\nThe final result is **2**.\n\nSince the result is a single digit (0"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 8\nOperations: -4, then"
+      },
+      "truth_class": 2
+    },
+    {
+      "id": "g24_4a4c88d2b8b52b0a90c7",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 3,
+        "answer_token_index": 84,
+        "candidate_argmax_answer": 3,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 22.681907653808594,
+          "1": 22.201120376586914,
+          "2": 19.36387062072754,
+          "3": 29.546764373779297,
+          "4": 18.98628807067871,
+          "5": 18.88999366760254,
+          "6": 20.136489868164062
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, we will perform the operations step-by-step starting from 10.\n\n1.  **Start with 10.**\n2.  **Apply -4:**\n    $$10 + (-4) = 6$$\n3.  **Apply -3:**\n    $$6 + (-3) = 3$$\n\nThe final result is **3**.\n\nSince 3 is a single digit between "
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\n"
+      },
+      "truth_class": 3
+    },
+    {
+      "id": "g24_1b8e4c1c9016e71b446d",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 4,
+        "answer_token_index": 78,
+        "candidate_argmax_answer": 4,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 21.990833282470703,
+          "1": 22.372112274169922,
+          "2": 19.648048400878906,
+          "3": 19.08129119873047,
+          "4": 29.12586212158203,
+          "5": 18.53074836730957,
+          "6": 19.4005069732666
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's break down the steps:\n\n1.  **Start with 10.**\n2.  **Apply -3:**\n    $$10 + (-3) = 7$$\n3.  **Apply -3 again:**\n    $$7 + (-3) = 4$$\n\nThe final result is **4**.\n\nSince 4 is a single digit between 0 and 6, the"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\n"
+      },
+      "truth_class": 4
+    },
+    {
+      "id": "g24_122ed8db431c313c1dcd",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 5,
+        "answer_token_index": 69,
+        "candidate_argmax_answer": 5,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 20.446956634521484,
+          "1": 20.728084564208984,
+          "2": 20.38834571838379,
+          "3": 20.193405151367188,
+          "4": 19.534605026245117,
+          "5": 30.328649520874023,
+          "6": 21.202220916748047
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's break down the steps:\n\n1.  **Start with 2.**\n2.  **Apply +1:** $2 + 1 = 3$.\n3.  **Apply +2:** $3 + 2 = 5$.\n\nThe final result is **5**.\n\nSince 5 is a single digit between 0 and 6, the answer is **5**.\n\n**5**"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then"
+      },
+      "truth_class": 5
+    },
+    {
+      "id": "g24_3ee1b15e097289b63632",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": 6,
+        "answer_token_index": 69,
+        "candidate_argmax_answer": 6,
+        "candidate_argmax_matches_greedy": true,
+        "candidate_digit_logits": {
+          "0": 20.932294845581055,
+          "1": 20.760011672973633,
+          "2": 19.87633514404297,
+          "3": 19.122922897338867,
+          "4": 18.79949951171875,
+          "5": 19.27178192138672,
+          "6": 30.099525451660156
+        },
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's break down the steps:\n\n1.  **Start with 2.**\n2.  **Apply +1:** $2 + 1 = 3$.\n3.  **Apply +3:** $3 + 3 = 6$.\n\nThe final result is **6**.\n\nAnswer: **6**"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then"
+      },
+      "truth_class": 6
+    }
+  ],
+  "same_scoring_rule": "candidate bare-digit logits at the actual greedy answer-token position"
+}

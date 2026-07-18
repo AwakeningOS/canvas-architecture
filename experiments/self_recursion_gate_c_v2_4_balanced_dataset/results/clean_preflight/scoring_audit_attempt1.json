@@ -1,0 +1,236 @@
+{
+  "digit_ids_used": {
+    "0": 15,
+    "1": 16,
+    "2": 17,
+    "3": 18,
+    "4": 19,
+    "5": 20,
+    "6": 21
+  },
+  "digit_tokenization": {
+    "0": {
+      "bare": [
+        15
+      ],
+      "space_prefixed": [
+        220,
+        15
+      ]
+    },
+    "1": {
+      "bare": [
+        16
+      ],
+      "space_prefixed": [
+        220,
+        16
+      ]
+    },
+    "2": {
+      "bare": [
+        17
+      ],
+      "space_prefixed": [
+        220,
+        17
+      ]
+    },
+    "3": {
+      "bare": [
+        18
+      ],
+      "space_prefixed": [
+        220,
+        18
+      ]
+    },
+    "4": {
+      "bare": [
+        19
+      ],
+      "space_prefixed": [
+        220,
+        19
+      ]
+    },
+    "5": {
+      "bare": [
+        20
+      ],
+      "space_prefixed": [
+        220,
+        20
+      ]
+    },
+    "6": {
+      "bare": [
+        21
+      ],
+      "space_prefixed": [
+        220,
+        21
+      ]
+    }
+  },
+  "n": 7,
+  "n_passed": 0,
+  "passed": false,
+  "rows": [
+    {
+      "id": "g24_6e6e9a0c101bae5067b0",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 9\nOperations: -1, then -8\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6."
+      },
+      "truth_class": 0
+    },
+    {
+      "id": "g24_29759b723869893e2905",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, we will"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 11\nOperations: -1, then -9\nShow each arithmetic step in order, then write Final answer as one digit from 0 to "
+      },
+      "truth_class": 1
+    },
+    {
+      "id": "g24_5fe0fc32df50163a082a",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, we will"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 8\nOperations: -4, then -2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6."
+      },
+      "truth_class": 2
+    },
+    {
+      "id": "g24_4a4c88d2b8b52b0a90c7",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, we will"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -4, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to "
+      },
+      "truth_class": 3
+    },
+    {
+      "id": "g24_1b8e4c1c9016e71b446d",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 10\nOperations: -3, then -3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to "
+      },
+      "truth_class": 4
+    },
+    {
+      "id": "g24_122ed8db431c313c1dcd",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +2\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6."
+      },
+      "truth_class": 5
+    },
+    {
+      "id": "g24_3ee1b15e097289b63632",
+      "input_answer_leakage": false,
+      "passed": false,
+      "plain": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\n\n<think>\n\n</think>\n\nTo solve this problem, let's"
+      },
+      "step": {
+        "answer": null,
+        "answer_token_index": null,
+        "candidate_argmax_answer": null,
+        "candidate_argmax_matches_greedy": false,
+        "candidate_digit_logits": null,
+        "generated_text": "\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6.\nStart: 2\nOperations: +1, then +3\nShow each arithmetic step in order, then write Final answer as one digit from 0 to 6."
+      },
+      "truth_class": 6
+    }
+  ],
+  "same_scoring_rule": "candidate bare-digit logits at the actual greedy answer-token position"
+}
