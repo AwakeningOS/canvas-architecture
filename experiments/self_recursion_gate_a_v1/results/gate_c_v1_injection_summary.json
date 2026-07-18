@@ -1,0 +1,73 @@
+{
+  "tag": "injection",
+  "n_items": 126,
+  "clean_accuracy_over_these_items": 0.5079365079365079,
+  "conditions": {
+    "c2_a0.5": {
+      "fixed_wrong_to_right": 2,
+      "broken_right_to_wrong": 25,
+      "net_improvement": -0.18253968253968253,
+      "patched_accuracy": 0.3253968253968254
+    },
+    "c3_a0.5": {
+      "fixed_wrong_to_right": 6,
+      "broken_right_to_wrong": 20,
+      "net_improvement": -0.1111111111111111,
+      "patched_accuracy": 0.3968253968253968,
+      "donor_answer_adoption_rate": 0.07142857142857142
+    },
+    "c4_a0.5": {
+      "fixed_wrong_to_right": 5,
+      "broken_right_to_wrong": 16,
+      "net_improvement": -0.0873015873015873,
+      "patched_accuracy": 0.42063492063492064,
+      "donor_answer_adoption_rate": 0.1111111111111111
+    },
+    "random_a0.5": {
+      "fixed_wrong_to_right": 6,
+      "broken_right_to_wrong": 5,
+      "net_improvement": 0.007936507936507936,
+      "patched_accuracy": 0.5158730158730159
+    },
+    "c2_a0.25": {
+      "fixed_wrong_to_right": 2,
+      "broken_right_to_wrong": 13,
+      "net_improvement": -0.0873015873015873,
+      "patched_accuracy": 0.42063492063492064
+    },
+    "c2_a1.0": {
+      "fixed_wrong_to_right": 8,
+      "broken_right_to_wrong": 20,
+      "net_improvement": -0.09523809523809523,
+      "patched_accuracy": 0.4126984126984127
+    },
+    "text": {
+      "fixed_wrong_to_right": 54,
+      "broken_right_to_wrong": 5,
+      "net_improvement": 0.3888888888888889,
+      "patched_accuracy": 0.8968253968253969
+    }
+  },
+  "verification": {
+    "n_checked": 11,
+    "alpha0_exact_vs_now": 11,
+    "self_exact_vs_now": 11,
+    "alpha0_exact_vs_stored_clean": 11
+  },
+  "max_abs_random_vs_c2_dist_mismatch": 3.5762786865234375e-07,
+  "mean_item_s": 34.782391522150384,
+  "c2_net_bootstrap_95ci": [
+    -0.25396825396825395,
+    -0.1111111111111111
+  ],
+  "pre_registered_criteria": {
+    "S1_fixed_gt_broken": false,
+    "S2_net_ge_0.05": false,
+    "S3_above_random": false,
+    "S4_distinct_from_wrong_donor": true,
+    "S5_bootstrap_ci_lower_gt_0": false,
+    "S6_alpha0_and_self_exact": true
+  },
+  "gate_c_pass": false,
+  "text_comparison_note": "Latent injection did not beat the text baseline: it worked (if criteria met) but was not shown to be advantageous over text."
+}

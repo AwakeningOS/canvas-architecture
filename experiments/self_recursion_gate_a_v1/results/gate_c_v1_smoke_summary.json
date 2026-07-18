@@ -1,0 +1,60 @@
+{
+  "tag": "smoke",
+  "n_items": 3,
+  "clean_accuracy_over_these_items": 0.6666666666666666,
+  "conditions": {
+    "c2_a0.5": {
+      "fixed_wrong_to_right": 1,
+      "broken_right_to_wrong": 1,
+      "net_improvement": 0.0,
+      "patched_accuracy": 0.6666666666666666
+    },
+    "c3_a0.5": {
+      "fixed_wrong_to_right": 1,
+      "broken_right_to_wrong": 2,
+      "net_improvement": -0.3333333333333333,
+      "patched_accuracy": 0.3333333333333333,
+      "donor_answer_adoption_rate": 0.0
+    },
+    "c4_a0.5": {
+      "fixed_wrong_to_right": 1,
+      "broken_right_to_wrong": 1,
+      "net_improvement": 0.0,
+      "patched_accuracy": 0.6666666666666666,
+      "donor_answer_adoption_rate": 0.0
+    },
+    "random_a0.5": {
+      "fixed_wrong_to_right": 0,
+      "broken_right_to_wrong": 1,
+      "net_improvement": -0.3333333333333333,
+      "patched_accuracy": 0.3333333333333333
+    },
+    "c2_a0.25": {
+      "fixed_wrong_to_right": 1,
+      "broken_right_to_wrong": 1,
+      "net_improvement": 0.0,
+      "patched_accuracy": 0.6666666666666666
+    },
+    "c2_a1.0": {
+      "fixed_wrong_to_right": 1,
+      "broken_right_to_wrong": 1,
+      "net_improvement": 0.0,
+      "patched_accuracy": 0.6666666666666666
+    },
+    "text": {
+      "fixed_wrong_to_right": 1,
+      "broken_right_to_wrong": 1,
+      "net_improvement": 0.0,
+      "patched_accuracy": 0.6666666666666666
+    }
+  },
+  "verification": {
+    "n_checked": 3,
+    "alpha0_exact_vs_now": 3,
+    "self_exact_vs_now": 3,
+    "alpha0_exact_vs_stored_clean": 3
+  },
+  "max_abs_random_vs_c2_dist_mismatch": 0.0,
+  "mean_item_s": 18.17658614401201,
+  "note": "smoke mode (3 items < 100): facts only, pre-registered criteria not evaluated"
+}
