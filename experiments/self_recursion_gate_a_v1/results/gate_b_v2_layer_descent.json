@@ -1,0 +1,273 @@
+{
+  "n_trios": 5,
+  "selection": "first trios with differing clean argmaxes (clean-behavior eligibility only)",
+  "norm_audit": {
+    "23": {
+      "mean_h_recipient_norm": 13.10890598297119,
+      "mean_value_displacement_norm": 4.200667381286621,
+      "noise_vs_value_displacement_ratio": 3.1206722154126063
+    },
+    "19": {
+      "mean_h_recipient_norm": 6.1456379890441895,
+      "mean_value_displacement_norm": 2.6865704536437987,
+      "noise_vs_value_displacement_ratio": 2.287540228363955
+    },
+    "15": {
+      "mean_h_recipient_norm": 3.838975429534912,
+      "mean_value_displacement_norm": 1.7448411464691163,
+      "noise_vs_value_displacement_ratio": 2.200186210248144
+    },
+    "11": {
+      "mean_h_recipient_norm": 1.907723069190979,
+      "mean_value_displacement_norm": 0.33570816516876223,
+      "noise_vs_value_displacement_ratio": 5.682682958372361
+    }
+  },
+  "positive_control_layer23": {
+    "max_abs_logit_diff": 0.0,
+    "argmax_matches_donor": 5,
+    "per_trio": [
+      {
+        "id": "0000",
+        "max_abs_diff_vs_donor_logits": 0.0,
+        "argmax_matches_donor": 1
+      },
+      {
+        "id": "0001",
+        "max_abs_diff_vs_donor_logits": 0.0,
+        "argmax_matches_donor": 1
+      },
+      {
+        "id": "0002",
+        "max_abs_diff_vs_donor_logits": 0.0,
+        "argmax_matches_donor": 1
+      },
+      {
+        "id": "0003",
+        "max_abs_diff_vs_donor_logits": 0.0,
+        "argmax_matches_donor": 1
+      },
+      {
+        "id": "0004",
+        "max_abs_diff_vs_donor_logits": 0.0,
+        "argmax_matches_donor": 1
+      }
+    ]
+  },
+  "layer_descent": {
+    "23": {
+      "alpha_mean": 1.0,
+      "alphas": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flips_to_donor": 5
+    },
+    "19": {
+      "alpha_mean": 0.7991547732805032,
+      "alphas": [
+        0.6189,
+        0.7385,
+        0.7979,
+        0.9003,
+        0.9402
+      ],
+      "flips_to_donor": 5
+    },
+    "15": {
+      "alpha_mean": 0.6603928479617236,
+      "alphas": [
+        0.4542,
+        0.5597,
+        0.5605,
+        0.8411,
+        0.8865
+      ],
+      "flips_to_donor": 5
+    },
+    "11": {
+      "alpha_mean": 0.02372800758596943,
+      "alphas": [
+        0.0273,
+        0.0056,
+        0.0039,
+        -0.0133,
+        0.0952
+      ],
+      "flips_to_donor": 0
+    }
+  },
+  "per_layer_raw": {
+    "23": [
+      {
+        "id": "0000",
+        "alpha": 1.0,
+        "flip_to_donor": 1,
+        "patched_argmax": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3
+      },
+      {
+        "id": "0001",
+        "alpha": 1.0,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0002",
+        "alpha": 1.0,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0003",
+        "alpha": 1.0,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 0,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0004",
+        "alpha": 1.0,
+        "flip_to_donor": 1,
+        "patched_argmax": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 0
+      }
+    ],
+    "19": [
+      {
+        "id": "0000",
+        "alpha": 0.6188508608614232,
+        "flip_to_donor": 1,
+        "patched_argmax": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3
+      },
+      {
+        "id": "0001",
+        "alpha": 0.7384939178504916,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0002",
+        "alpha": 0.797922679987872,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0003",
+        "alpha": 0.9003022377085098,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 0,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0004",
+        "alpha": 0.9402041699942196,
+        "flip_to_donor": 1,
+        "patched_argmax": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 0
+      }
+    ],
+    "15": [
+      {
+        "id": "0000",
+        "alpha": 0.45418675306796863,
+        "flip_to_donor": 1,
+        "patched_argmax": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3
+      },
+      {
+        "id": "0001",
+        "alpha": 0.5596817323205446,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0002",
+        "alpha": 0.5605197200781563,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0003",
+        "alpha": 0.8411214831906182,
+        "flip_to_donor": 1,
+        "patched_argmax": 2,
+        "recipient_argmax": 0,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0004",
+        "alpha": 0.8864545511513304,
+        "flip_to_donor": 1,
+        "patched_argmax": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 0
+      }
+    ],
+    "11": [
+      {
+        "id": "0000",
+        "alpha": 0.02728637986014768,
+        "flip_to_donor": 0,
+        "patched_argmax": 1,
+        "recipient_argmax": 1,
+        "donor_argmax": 3
+      },
+      {
+        "id": "0001",
+        "alpha": 0.005628826787384935,
+        "flip_to_donor": 0,
+        "patched_argmax": 1,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0002",
+        "alpha": 0.00388042070137034,
+        "flip_to_donor": 0,
+        "patched_argmax": 1,
+        "recipient_argmax": 1,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0003",
+        "alpha": -0.01334240544805249,
+        "flip_to_donor": 0,
+        "patched_argmax": 0,
+        "recipient_argmax": 0,
+        "donor_argmax": 2
+      },
+      {
+        "id": "0004",
+        "alpha": 0.0951868160289967,
+        "flip_to_donor": 0,
+        "patched_argmax": 2,
+        "recipient_argmax": 2,
+        "donor_argmax": 0
+      }
+    ]
+  }
+}

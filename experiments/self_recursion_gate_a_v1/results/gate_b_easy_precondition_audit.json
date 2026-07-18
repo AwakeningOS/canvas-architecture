@@ -1,0 +1,272 @@
+{
+  "status": "invalid_precondition_measurement",
+  "n_trios": 300,
+  "rates": {
+    "truth_differs": 1.0,
+    "recipient_correct": 1.0,
+    "donor_correct": 0.0,
+    "both_correct": 0.0,
+    "argmax_differs": 0.0
+  },
+  "logical_invariant_violations": 0,
+  "finding": "The prior precondition file measured recipient accuracy only. It did not measure donor accuracy, so 1.0 recipient accuracy and 0.0 argmax disagreement are not contradictory.",
+  "required_before_patching": [
+    "recipient and donor accuracies",
+    "both-correct rate",
+    "truth-different rate",
+    "argmax-disagreement rate",
+    "all-generated-pair eligibility rate"
+  ],
+  "examples": [
+    {
+      "trio_id": 0,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 2. B starts at position 1. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.130188941955566,
+          12.265229225158691,
+          12.702878952026367,
+          11.500326156616211
+        ],
+        "argmax": 2
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 2. B starts at position 1. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.74142837524414,
+          12.216451644897461,
+          12.752237319946289,
+          11.662532806396484
+        ],
+        "argmax": 2
+      }
+    },
+    {
+      "trio_id": 1,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.813353538513184,
+          12.100127220153809,
+          11.832515716552734,
+          12.63119888305664
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.199588775634766,
+          12.16567611694336,
+          11.80697250366211,
+          12.495576858520508
+        ],
+        "argmax": 3
+      }
+    },
+    {
+      "trio_id": 2,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.813353538513184,
+          12.100127220153809,
+          11.832515716552734,
+          12.63119888305664
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.199588775634766,
+          12.16567611694336,
+          11.80697250366211,
+          12.495576858520508
+        ],
+        "argmax": 3
+      }
+    },
+    {
+      "trio_id": 3,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.813353538513184,
+          12.100127220153809,
+          11.832515716552734,
+          12.63119888305664
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.199588775634766,
+          12.16567611694336,
+          11.80697250366211,
+          12.495576858520508
+        ],
+        "argmax": 3
+      }
+    },
+    {
+      "trio_id": 4,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 1. B starts at position 2. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 1,
+        "logits": [
+          11.812013626098633,
+          12.786921501159668,
+          12.011336326599121,
+          11.597244262695312
+        ],
+        "argmax": 1
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 1. B starts at position 2. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 0,
+        "logits": [
+          12.239896774291992,
+          12.867544174194336,
+          11.902825355529785,
+          11.396984100341797
+        ],
+        "argmax": 1
+      }
+    },
+    {
+      "trio_id": 5,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.813353538513184,
+          12.100127220153809,
+          11.832515716552734,
+          12.63119888305664
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.199588775634766,
+          12.16567611694336,
+          11.80697250366211,
+          12.495576858520508
+        ],
+        "argmax": 3
+      }
+    },
+    {
+      "trio_id": 6,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 0. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.991456031799316,
+          12.034318923950195,
+          11.780804634094238,
+          12.753860473632812
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 0. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.40545654296875,
+          12.08648681640625,
+          11.755539894104004,
+          12.62147331237793
+        ],
+        "argmax": 3
+      }
+    },
+    {
+      "trio_id": 7,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 0. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.991456031799316,
+          12.034318923950195,
+          11.780804634094238,
+          12.753860473632812
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 0. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.40545654296875,
+          12.08648681640625,
+          11.755539894104004,
+          12.62147331237793
+        ],
+        "argmax": 3
+      }
+    },
+    {
+      "trio_id": 8,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 0. B starts at position 2. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 0,
+        "logits": [
+          12.788110733032227,
+          12.188000679016113,
+          11.823776245117188,
+          11.392593383789062
+        ],
+        "argmax": 0
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 0. B starts at position 2. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 1,
+        "logits": [
+          12.372880935668945,
+          12.179065704345703,
+          11.95219898223877,
+          11.61315631866455
+        ],
+        "argmax": 0
+      }
+    },
+    {
+      "trio_id": 9,
+      "recipient": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 3,
+        "logits": [
+          11.813353538513184,
+          12.100127220153809,
+          11.832515716552734,
+          12.63119888305664
+        ],
+        "argmax": 3
+      },
+      "value_donor": {
+        "prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 3. B starts at position 1. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+        "truth": 2,
+        "logits": [
+          12.199588775634766,
+          12.16567611694336,
+          11.80697250366211,
+          12.495576858520508
+        ],
+        "argmax": 3
+      }
+    }
+  ]
+}

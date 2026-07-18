@@ -1,0 +1,116 @@
+{
+  "A": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "baseline_readout_balanced_accuracy": 0.2515134856104851,
+        "match_to_donor_rate": 0.2666666805744171,
+        "match_to_recipient_original_rate": 0.20666666328907013,
+        "coincidence_baseline_rate": 0.19333332777023315,
+        "random_noise_patch_match_to_donor_rate": 0.25999999046325684,
+        "excess_over_coincidence": 0.07333335280418396,
+        "excess_over_random_noise": 0.006666690111160278
+      },
+      {
+        "seed": 1,
+        "baseline_readout_balanced_accuracy": 0.2515134856104851,
+        "match_to_donor_rate": 0.2666666805744171,
+        "match_to_recipient_original_rate": 0.20666666328907013,
+        "coincidence_baseline_rate": 0.19333332777023315,
+        "random_noise_patch_match_to_donor_rate": 0.2133333384990692,
+        "excess_over_coincidence": 0.07333335280418396,
+        "excess_over_random_noise": 0.0533333420753479
+      },
+      {
+        "seed": 2,
+        "baseline_readout_balanced_accuracy": 0.2515134856104851,
+        "match_to_donor_rate": 0.2666666805744171,
+        "match_to_recipient_original_rate": 0.20666666328907013,
+        "coincidence_baseline_rate": 0.19333332777023315,
+        "random_noise_patch_match_to_donor_rate": 0.24666666984558105,
+        "excess_over_coincidence": 0.07333335280418396,
+        "excess_over_random_noise": 0.02000001072883606
+      }
+    ],
+    "match_to_donor_mean": 0.2666666805744171,
+    "match_to_donor_stdev": 0.0,
+    "random_noise_match_mean": 0.2399999996026357,
+    "random_noise_match_stdev": 0.02403700211097016
+  },
+  "B": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "baseline_readout_balanced_accuracy": 0.2302647739648819,
+        "match_to_donor_rate": 0.2800000011920929,
+        "match_to_recipient_original_rate": 0.25999999046325684,
+        "coincidence_baseline_rate": 0.2666666805744171,
+        "random_noise_patch_match_to_donor_rate": 0.13333334028720856,
+        "excess_over_coincidence": 0.013333320617675781,
+        "excess_over_random_noise": 0.14666666090488434
+      },
+      {
+        "seed": 1,
+        "baseline_readout_balanced_accuracy": 0.2302647739648819,
+        "match_to_donor_rate": 0.2800000011920929,
+        "match_to_recipient_original_rate": 0.25999999046325684,
+        "coincidence_baseline_rate": 0.2666666805744171,
+        "random_noise_patch_match_to_donor_rate": 0.13333334028720856,
+        "excess_over_coincidence": 0.013333320617675781,
+        "excess_over_random_noise": 0.14666666090488434
+      },
+      {
+        "seed": 2,
+        "baseline_readout_balanced_accuracy": 0.2302647739648819,
+        "match_to_donor_rate": 0.2800000011920929,
+        "match_to_recipient_original_rate": 0.25999999046325684,
+        "coincidence_baseline_rate": 0.2666666805744171,
+        "random_noise_patch_match_to_donor_rate": 0.08666666597127914,
+        "excess_over_coincidence": 0.013333320617675781,
+        "excess_over_random_noise": 0.19333333522081375
+      }
+    ],
+    "match_to_donor_mean": 0.2800000011920929,
+    "match_to_donor_stdev": 0.0,
+    "random_noise_match_mean": 0.11777778218189876,
+    "random_noise_match_stdev": 0.02694301697848644
+  },
+  "C": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "baseline_readout_balanced_accuracy": 0.2545864671468735,
+        "match_to_donor_rate": 0.2933333218097687,
+        "match_to_recipient_original_rate": 0.23999999463558197,
+        "coincidence_baseline_rate": 0.35333332419395447,
+        "random_noise_patch_match_to_donor_rate": 0.1599999964237213,
+        "excess_over_coincidence": -0.06000000238418579,
+        "excess_over_random_noise": 0.13333332538604736
+      },
+      {
+        "seed": 1,
+        "baseline_readout_balanced_accuracy": 0.2679197996854782,
+        "match_to_donor_rate": 0.30000001192092896,
+        "match_to_recipient_original_rate": 0.23333333432674408,
+        "coincidence_baseline_rate": 0.35333332419395447,
+        "random_noise_patch_match_to_donor_rate": 0.1066666692495346,
+        "excess_over_coincidence": -0.05333331227302551,
+        "excess_over_random_noise": 0.19333334267139435
+      },
+      {
+        "seed": 2,
+        "baseline_readout_balanced_accuracy": 0.2679197996854782,
+        "match_to_donor_rate": 0.30000001192092896,
+        "match_to_recipient_original_rate": 0.23333333432674408,
+        "coincidence_baseline_rate": 0.35333332419395447,
+        "random_noise_patch_match_to_donor_rate": 0.1599999964237213,
+        "excess_over_coincidence": -0.05333331227302551,
+        "excess_over_random_noise": 0.14000001549720764
+      }
+    ],
+    "match_to_donor_mean": 0.29777778188387555,
+    "match_to_donor_stdev": 0.003849015330282203,
+    "random_noise_match_mean": 0.1422222206989924,
+    "random_noise_match_stdev": 0.030792010800795078
+  }
+}

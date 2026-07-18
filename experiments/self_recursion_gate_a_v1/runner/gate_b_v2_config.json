@@ -1,0 +1,21 @@
+{
+  "local_dir": "/home/youthk/\u30c7\u30b9\u30af\u30c8\u30c3\u30d7/CanvasArchitecture/experiments/self_recursion_gate_a_v1/model_cache/models--Qwen--Qwen3.5-0.8B/snapshots/2fc06364715b967f1860aea9cf38778875588b17",
+  "layer_idx": 11,
+  "digits": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "scoring_token_ids": {
+    "0": 15,
+    "1": 16,
+    "2": 17,
+    "3": 18,
+    "4": 19
+  },
+  "answer_prefix_ids": [
+    220
+  ]
+}

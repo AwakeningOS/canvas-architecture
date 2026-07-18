@@ -1,0 +1,7 @@
+{
+  "n_trios": 300,
+  "base_model_accuracy_on_A": 1.0,
+  "recipient_vs_value_donor_argmax_disagreement": 0.0,
+  "precondition_accuracy_met (>=0.75)": true,
+  "precondition_disagreement_met (>=0.60)": false
+}

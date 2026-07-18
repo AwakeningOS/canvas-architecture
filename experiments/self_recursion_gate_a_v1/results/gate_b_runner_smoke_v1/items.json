@@ -1,0 +1,11 @@
+[
+  {
+    "id": "0000",
+    "recipient_prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 1. B starts at position 3. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+    "recipient_true_A": 0,
+    "value_donor_prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 1. B starts at position 3. A moves RIGHT.\nQuestion: what is the final position of A?\nFinal position of A:",
+    "value_donor_true_A": 2,
+    "irrelevant_donor_prompt": "There are two objects, A and B, on a line with positions 0 to 3. They never share a position. If a move would leave the line or land on the other object, it fails and the object stays put.\nA starts at position 1. B starts at position 2. A moves LEFT.\nQuestion: what is the final position of A?\nFinal position of A:",
+    "irrelevant_donor_true_A": 0
+  }
+]

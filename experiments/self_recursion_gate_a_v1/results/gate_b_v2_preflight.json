@@ -1,0 +1,699 @@
+{
+  "thresholds": {
+    "min_unique_trios": 20,
+    "min_recipient_accuracy": 0.75,
+    "min_donor_accuracy": 0.75,
+    "min_argmax_disagreement": 0.6,
+    "min_greedy_token_in_candidate_set": 0.9
+  },
+  "diversity": {
+    "n_unique_trios": 29,
+    "n_unique_prompts_across_roles": 29,
+    "truth_differs_rate": 1.0,
+    "pass": true
+  },
+  "scoring_audit": {
+    "token_id_variants": {
+      "0": {
+        "bare": [
+          15
+        ],
+        "spaced": [
+          220,
+          15
+        ]
+      },
+      "1": {
+        "bare": [
+          16
+        ],
+        "spaced": [
+          220,
+          16
+        ]
+      },
+      "2": {
+        "bare": [
+          17
+        ],
+        "spaced": [
+          220,
+          17
+        ]
+      },
+      "3": {
+        "bare": [
+          18
+        ],
+        "spaced": [
+          220,
+          18
+        ]
+      },
+      "4": {
+        "bare": [
+          19
+        ],
+        "spaced": [
+          220,
+          19
+        ]
+      }
+    },
+    "n_prompts_checked": 20,
+    "greedy_token_in_candidate_set_rate": 1.0,
+    "variant_counts": {
+      "prefix_space": 20
+    },
+    "chosen_variant": "prefix_space",
+    "variant_consistent_across_prompts": true,
+    "all_variant_encodings_single_token": true,
+    "scoring_token_ids": {
+      "0": 15,
+      "1": 16,
+      "2": 17,
+      "3": 18,
+      "4": 19
+    },
+    "answer_prefix_ids": [
+      220
+    ],
+    "observations": [
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 1\n\n",
+        "matched_digit": "1",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 3\n\n",
+        "matched_digit": "3",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 1\n\n",
+        "matched_digit": "1",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 1\n\n",
+        "matched_digit": "1",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 0\n\n",
+        "matched_digit": "0",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 0\n\n",
+        "matched_digit": "0",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 0\n\n",
+        "matched_digit": "0",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 0\n\n",
+        "matched_digit": "0",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      },
+      {
+        "first_token_id": 220,
+        "first_token_text": " ",
+        "generated_text": " 2\n\n",
+        "matched_digit": "2",
+        "matched_variant": "prefix_space",
+        "prefix_ids": [
+          220
+        ]
+      }
+    ],
+    "pass": true
+  },
+  "preconditions": {
+    "n_trios_checked": 20,
+    "rates": {
+      "truth_differs": 1.0,
+      "recipient_correct": 0.85,
+      "donor_correct": 0.85,
+      "both_correct": 0.75,
+      "argmax_differs": 0.8
+    },
+    "rows": [
+      {
+        "recipient_true": 1,
+        "donor_true": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3,
+        "recipient_logits": [
+          20.580894470214844,
+          24.505523681640625,
+          21.759687423706055,
+          19.80611801147461,
+          18.928897857666016
+        ],
+        "donor_logits": [
+          14.785141944885254,
+          18.529983520507812,
+          20.451801300048828,
+          23.27475357055664,
+          18.949892044067383
+        ]
+      },
+      {
+        "recipient_true": 1,
+        "donor_true": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          19.666027069091797,
+          24.462364196777344,
+          21.543941497802734,
+          20.537858963012695,
+          18.703710556030273
+        ],
+        "donor_logits": [
+          16.594573974609375,
+          19.97317123413086,
+          24.346494674682617,
+          20.769746780395508,
+          18.799222946166992
+        ]
+      },
+      {
+        "recipient_true": 1,
+        "donor_true": 2,
+        "recipient_argmax": 1,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          19.53696060180664,
+          23.45709228515625,
+          20.147193908691406,
+          20.42539405822754,
+          20.60921287536621
+        ],
+        "donor_logits": [
+          17.348175048828125,
+          19.883363723754883,
+          23.595895767211914,
+          20.31609535217285,
+          19.816246032714844
+        ]
+      },
+      {
+        "recipient_true": 0,
+        "donor_true": 2,
+        "recipient_argmax": 0,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          23.32010269165039,
+          21.37592124938965,
+          22.354684829711914,
+          19.41192054748535,
+          17.9792537689209
+        ],
+        "donor_logits": [
+          20.22339630126953,
+          21.883045196533203,
+          24.240989685058594,
+          19.281892776489258,
+          18.04759407043457
+        ]
+      },
+      {
+        "recipient_true": 2,
+        "donor_true": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 0,
+        "recipient_logits": [
+          20.22339630126953,
+          21.883045196533203,
+          24.240989685058594,
+          19.281892776489258,
+          18.04759407043457
+        ],
+        "donor_logits": [
+          23.32010269165039,
+          21.37592124938965,
+          22.354684829711914,
+          19.41192054748535,
+          17.9792537689209
+        ]
+      },
+      {
+        "recipient_true": 0,
+        "donor_true": 2,
+        "recipient_argmax": 0,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          22.54696273803711,
+          21.35344886779785,
+          22.141616821289062,
+          19.68441390991211,
+          17.765289306640625
+        ],
+        "donor_logits": [
+          16.594573974609375,
+          19.97317123413086,
+          24.346494674682617,
+          20.769746780395508,
+          18.799222946166992
+        ]
+      },
+      {
+        "recipient_true": 2,
+        "donor_true": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 0,
+        "recipient_logits": [
+          16.594573974609375,
+          19.97317123413086,
+          24.346494674682617,
+          20.769746780395508,
+          18.799222946166992
+        ],
+        "donor_logits": [
+          22.54696273803711,
+          21.35344886779785,
+          22.141616821289062,
+          19.68441390991211,
+          17.765289306640625
+        ]
+      },
+      {
+        "recipient_true": 0,
+        "donor_true": 2,
+        "recipient_argmax": 2,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          21.71843147277832,
+          20.918821334838867,
+          23.046579360961914,
+          19.676555633544922,
+          18.45235824584961
+        ],
+        "donor_logits": [
+          16.998159408569336,
+          19.907245635986328,
+          23.848722457885742,
+          20.351659774780273,
+          20.30170440673828
+        ]
+      },
+      {
+        "recipient_true": 2,
+        "donor_true": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          16.998159408569336,
+          19.907245635986328,
+          23.848722457885742,
+          20.351659774780273,
+          20.30170440673828
+        ],
+        "donor_logits": [
+          21.71843147277832,
+          20.918821334838867,
+          23.046579360961914,
+          19.676555633544922,
+          18.45235824584961
+        ]
+      },
+      {
+        "recipient_true": 0,
+        "donor_true": 2,
+        "recipient_argmax": 2,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          21.538190841674805,
+          20.745162963867188,
+          23.013280868530273,
+          20.341339111328125,
+          18.438770294189453
+        ],
+        "donor_logits": [
+          17.348175048828125,
+          19.883363723754883,
+          23.595895767211914,
+          20.31609535217285,
+          19.816246032714844
+        ]
+      },
+      {
+        "recipient_true": 2,
+        "donor_true": 0,
+        "recipient_argmax": 2,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          17.348175048828125,
+          19.883363723754883,
+          23.595895767211914,
+          20.31609535217285,
+          19.816246032714844
+        ],
+        "donor_logits": [
+          21.538190841674805,
+          20.745162963867188,
+          23.013280868530273,
+          20.341339111328125,
+          18.438770294189453
+        ]
+      },
+      {
+        "recipient_true": 1,
+        "donor_true": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3,
+        "recipient_logits": [
+          17.679752349853516,
+          22.946533203125,
+          20.427778244018555,
+          22.025175094604492,
+          18.324552536010742
+        ],
+        "donor_logits": [
+          17.099109649658203,
+          20.069917678833008,
+          20.68088722229004,
+          23.302959442138672,
+          19.11280059814453
+        ]
+      },
+      {
+        "recipient_true": 3,
+        "donor_true": 1,
+        "recipient_argmax": 3,
+        "donor_argmax": 1,
+        "recipient_logits": [
+          17.099109649658203,
+          20.069917678833008,
+          20.68088722229004,
+          23.302959442138672,
+          19.11280059814453
+        ],
+        "donor_logits": [
+          17.679752349853516,
+          22.946533203125,
+          20.427778244018555,
+          22.025175094604492,
+          18.324552536010742
+        ]
+      },
+      {
+        "recipient_true": 1,
+        "donor_true": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3,
+        "recipient_logits": [
+          16.840347290039062,
+          22.31575584411621,
+          20.81324005126953,
+          22.086713790893555,
+          18.272445678710938
+        ],
+        "donor_logits": [
+          14.785141944885254,
+          18.529983520507812,
+          20.451801300048828,
+          23.27475357055664,
+          18.949892044067383
+        ]
+      },
+      {
+        "recipient_true": 3,
+        "donor_true": 1,
+        "recipient_argmax": 3,
+        "donor_argmax": 1,
+        "recipient_logits": [
+          14.785141944885254,
+          18.529983520507812,
+          20.451801300048828,
+          23.27475357055664,
+          18.949892044067383
+        ],
+        "donor_logits": [
+          16.840347290039062,
+          22.31575584411621,
+          20.81324005126953,
+          22.086713790893555,
+          18.272445678710938
+        ]
+      },
+      {
+        "recipient_true": 1,
+        "donor_true": 3,
+        "recipient_argmax": 1,
+        "donor_argmax": 3,
+        "recipient_logits": [
+          16.32147979736328,
+          22.475133895874023,
+          21.02431869506836,
+          21.576457977294922,
+          18.62834358215332
+        ],
+        "donor_logits": [
+          14.268720626831055,
+          17.67462921142578,
+          19.503557205200195,
+          23.28314781188965,
+          20.47110939025879
+        ]
+      },
+      {
+        "recipient_true": 3,
+        "donor_true": 1,
+        "recipient_argmax": 3,
+        "donor_argmax": 1,
+        "recipient_logits": [
+          14.268720626831055,
+          17.67462921142578,
+          19.503557205200195,
+          23.28314781188965,
+          20.47110939025879
+        ],
+        "donor_logits": [
+          16.32147979736328,
+          22.475133895874023,
+          21.02431869506836,
+          21.576457977294922,
+          18.62834358215332
+        ]
+      },
+      {
+        "recipient_true": 1,
+        "donor_true": 0,
+        "recipient_argmax": 3,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          16.002216339111328,
+          21.70452117919922,
+          20.42784309387207,
+          22.547901153564453,
+          18.248046875
+        ],
+        "donor_logits": [
+          21.538190841674805,
+          20.745162963867188,
+          23.013280868530273,
+          20.341339111328125,
+          18.438770294189453
+        ]
+      },
+      {
+        "recipient_true": 2,
+        "donor_true": 4,
+        "recipient_argmax": 2,
+        "donor_argmax": 4,
+        "recipient_logits": [
+          18.605506896972656,
+          20.499940872192383,
+          23.96090316772461,
+          19.996370315551758,
+          21.097150802612305
+        ],
+        "donor_logits": [
+          18.527982711791992,
+          20.122161865234375,
+          20.3039608001709,
+          20.287776947021484,
+          23.707134246826172
+        ]
+      },
+      {
+        "recipient_true": 4,
+        "donor_true": 2,
+        "recipient_argmax": 4,
+        "donor_argmax": 2,
+        "recipient_logits": [
+          18.527982711791992,
+          20.122161865234375,
+          20.3039608001709,
+          20.287776947021484,
+          23.707134246826172
+        ],
+        "donor_logits": [
+          18.605506896972656,
+          20.499940872192383,
+          23.96090316772461,
+          19.996370315551758,
+          21.097150802612305
+        ]
+      }
+    ],
+    "pass": true
+  },
+  "status": "PASS"
+}
