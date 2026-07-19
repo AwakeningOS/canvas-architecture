@@ -1,0 +1,618 @@
+[
+  {
+    "answer": 0,
+    "id": "g24_16e9730aa39ea444b489",
+    "intermediate_values": [
+      2,
+      0
+    ],
+    "operations": [
+      -11,
+      -2
+    ],
+    "plain_prompt": "Start at 13. Apply -11, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 13,
+    "step_prompt": "Start at 13.\nAfter the first operation (-11), the value is 2.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 13 - 11 = 2\nStep 2: 2 - 2 = 0\nFinal answer: 0",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 0,
+    "id": "g24_25e4e7fe6ceb300e4a32",
+    "intermediate_values": [
+      7,
+      0
+    ],
+    "operations": [
+      -3,
+      -7
+    ],
+    "plain_prompt": "Start at 10. Apply -3, then -7.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 10,
+    "step_prompt": "Start at 10.\nAfter the first operation (-3), the value is 7.\nNow apply -7.\nFinal answer: ",
+    "step_target": "Step 1: 10 - 3 = 7\nStep 2: 7 - 7 = 0\nFinal answer: 0",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 0,
+    "id": "g24_4841fd0b78a071ea0e7d",
+    "intermediate_values": [
+      3,
+      0
+    ],
+    "operations": [
+      -8,
+      -3
+    ],
+    "plain_prompt": "Start at 11. Apply -8, then -3.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 11,
+    "step_prompt": "Start at 11.\nAfter the first operation (-8), the value is 3.\nNow apply -3.\nFinal answer: ",
+    "step_target": "Step 1: 11 - 8 = 3\nStep 2: 3 - 3 = 0\nFinal answer: 0",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 0,
+    "id": "g24_564704930723a8cebdf1",
+    "intermediate_values": [
+      8,
+      0
+    ],
+    "operations": [
+      -6,
+      -8
+    ],
+    "plain_prompt": "Start at 14. Apply -6, then -8.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-6), the value is 8.\nNow apply -8.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 6 = 8\nStep 2: 8 - 8 = 0\nFinal answer: 0",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 1,
+    "id": "g24_1a8b318ec5bb44d7a6b3",
+    "intermediate_values": [
+      5,
+      1
+    ],
+    "operations": [
+      -1,
+      -4
+    ],
+    "plain_prompt": "Start at 6. Apply -1, then -4.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 6,
+    "step_prompt": "Start at 6.\nAfter the first operation (-1), the value is 5.\nNow apply -4.\nFinal answer: ",
+    "step_target": "Step 1: 6 - 1 = 5\nStep 2: 5 - 4 = 1\nFinal answer: 1",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 1,
+    "id": "g24_689bf3409f75bb19c286",
+    "intermediate_values": [
+      8,
+      1
+    ],
+    "operations": [
+      -2,
+      -7
+    ],
+    "plain_prompt": "Start at 10. Apply -2, then -7.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 10,
+    "step_prompt": "Start at 10.\nAfter the first operation (-2), the value is 8.\nNow apply -7.\nFinal answer: ",
+    "step_target": "Step 1: 10 - 2 = 8\nStep 2: 8 - 7 = 1\nFinal answer: 1",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 1,
+    "id": "g24_6d62ccddb49e7c1e7ea4",
+    "intermediate_values": [
+      4,
+      1
+    ],
+    "operations": [
+      -9,
+      -3
+    ],
+    "plain_prompt": "Start at 13. Apply -9, then -3.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 13,
+    "step_prompt": "Start at 13.\nAfter the first operation (-9), the value is 4.\nNow apply -3.\nFinal answer: ",
+    "step_target": "Step 1: 13 - 9 = 4\nStep 2: 4 - 3 = 1\nFinal answer: 1",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 1,
+    "id": "g24_b676b659221d5e1ff513",
+    "intermediate_values": [
+      4,
+      1
+    ],
+    "operations": [
+      -8,
+      -3
+    ],
+    "plain_prompt": "Start at 12. Apply -8, then -3.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 12,
+    "step_prompt": "Start at 12.\nAfter the first operation (-8), the value is 4.\nNow apply -3.\nFinal answer: ",
+    "step_target": "Step 1: 12 - 8 = 4\nStep 2: 4 - 3 = 1\nFinal answer: 1",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 2,
+    "id": "g24_5d7fc4a55ed98db643e6",
+    "intermediate_values": [
+      7,
+      2
+    ],
+    "operations": [
+      -7,
+      -5
+    ],
+    "plain_prompt": "Start at 14. Apply -7, then -5.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-7), the value is 7.\nNow apply -5.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 7 = 7\nStep 2: 7 - 5 = 2\nFinal answer: 2",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 2,
+    "id": "g24_9b639e41073adf255ee0",
+    "intermediate_values": [
+      3,
+      2
+    ],
+    "operations": [
+      -7,
+      -1
+    ],
+    "plain_prompt": "Start at 10. Apply -7, then -1.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 10,
+    "step_prompt": "Start at 10.\nAfter the first operation (-7), the value is 3.\nNow apply -1.\nFinal answer: ",
+    "step_target": "Step 1: 10 - 7 = 3\nStep 2: 3 - 1 = 2\nFinal answer: 2",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 2,
+    "id": "g24_c1aa0bd54a60229b9970",
+    "intermediate_values": [
+      10,
+      2
+    ],
+    "operations": [
+      -4,
+      -8
+    ],
+    "plain_prompt": "Start at 14. Apply -4, then -8.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-4), the value is 10.\nNow apply -8.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 4 = 10\nStep 2: 10 - 8 = 2\nFinal answer: 2",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 2,
+    "id": "g24_c657da947b07e7e91250",
+    "intermediate_values": [
+      4,
+      2
+    ],
+    "operations": [
+      -9,
+      -2
+    ],
+    "plain_prompt": "Start at 13. Apply -9, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 13,
+    "step_prompt": "Start at 13.\nAfter the first operation (-9), the value is 4.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 13 - 9 = 4\nStep 2: 4 - 2 = 2\nFinal answer: 2",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 3,
+    "id": "g24_16c58a98bb59a554e6ab",
+    "intermediate_values": [
+      4,
+      3
+    ],
+    "operations": [
+      -5,
+      -1
+    ],
+    "plain_prompt": "Start at 9. Apply -5, then -1.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 9,
+    "step_prompt": "Start at 9.\nAfter the first operation (-5), the value is 4.\nNow apply -1.\nFinal answer: ",
+    "step_target": "Step 1: 9 - 5 = 4\nStep 2: 4 - 1 = 3\nFinal answer: 3",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 3,
+    "id": "g24_a6013ae44a57d46a21e4",
+    "intermediate_values": [
+      5,
+      3
+    ],
+    "operations": [
+      -4,
+      -2
+    ],
+    "plain_prompt": "Start at 9. Apply -4, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 9,
+    "step_prompt": "Start at 9.\nAfter the first operation (-4), the value is 5.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 9 - 4 = 5\nStep 2: 5 - 2 = 3\nFinal answer: 3",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 3,
+    "id": "g24_c0c3d30ad06971ee856f",
+    "intermediate_values": [
+      10,
+      3
+    ],
+    "operations": [
+      -2,
+      -7
+    ],
+    "plain_prompt": "Start at 12. Apply -2, then -7.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 12,
+    "step_prompt": "Start at 12.\nAfter the first operation (-2), the value is 10.\nNow apply -7.\nFinal answer: ",
+    "step_target": "Step 1: 12 - 2 = 10\nStep 2: 10 - 7 = 3\nFinal answer: 3",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 3,
+    "id": "g24_dc3f0060944951d0d07f",
+    "intermediate_values": [
+      10,
+      3
+    ],
+    "operations": [
+      -4,
+      -7
+    ],
+    "plain_prompt": "Start at 14. Apply -4, then -7.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-4), the value is 10.\nNow apply -7.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 4 = 10\nStep 2: 10 - 7 = 3\nFinal answer: 3",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 4,
+    "id": "g24_073539a33cf9e859f8a4",
+    "intermediate_values": [
+      10,
+      4
+    ],
+    "operations": [
+      -3,
+      -6
+    ],
+    "plain_prompt": "Start at 13. Apply -3, then -6.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 13,
+    "step_prompt": "Start at 13.\nAfter the first operation (-3), the value is 10.\nNow apply -6.\nFinal answer: ",
+    "step_target": "Step 1: 13 - 3 = 10\nStep 2: 10 - 6 = 4\nFinal answer: 4",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 4,
+    "id": "g24_3c126f8b64efc2fde75c",
+    "intermediate_values": [
+      13,
+      4
+    ],
+    "operations": [
+      -1,
+      -9
+    ],
+    "plain_prompt": "Start at 14. Apply -1, then -9.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-1), the value is 13.\nNow apply -9.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 1 = 13\nStep 2: 13 - 9 = 4\nFinal answer: 4",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 4,
+    "id": "g24_409a34feafa5008a439e",
+    "intermediate_values": [
+      12,
+      4
+    ],
+    "operations": [
+      -1,
+      -8
+    ],
+    "plain_prompt": "Start at 13. Apply -1, then -8.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 13,
+    "step_prompt": "Start at 13.\nAfter the first operation (-1), the value is 12.\nNow apply -8.\nFinal answer: ",
+    "step_target": "Step 1: 13 - 1 = 12\nStep 2: 12 - 8 = 4\nFinal answer: 4",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 4,
+    "id": "g24_9969f873f453dac99ba4",
+    "intermediate_values": [
+      5,
+      4
+    ],
+    "operations": [
+      -9,
+      -1
+    ],
+    "plain_prompt": "Start at 14. Apply -9, then -1.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-9), the value is 5.\nNow apply -1.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 9 = 5\nStep 2: 5 - 1 = 4\nFinal answer: 4",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 5,
+    "id": "g24_4a6a30e0ec52ba3d54fa",
+    "intermediate_values": [
+      8,
+      5
+    ],
+    "operations": [
+      -6,
+      -3
+    ],
+    "plain_prompt": "Start at 14. Apply -6, then -3.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 14,
+    "step_prompt": "Start at 14.\nAfter the first operation (-6), the value is 8.\nNow apply -3.\nFinal answer: ",
+    "step_target": "Step 1: 14 - 6 = 8\nStep 2: 8 - 3 = 5\nFinal answer: 5",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 5,
+    "id": "g24_80c41282cbc380940884",
+    "intermediate_values": [
+      7,
+      5
+    ],
+    "operations": [
+      -4,
+      -2
+    ],
+    "plain_prompt": "Start at 11. Apply -4, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 11,
+    "step_prompt": "Start at 11.\nAfter the first operation (-4), the value is 7.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 11 - 4 = 7\nStep 2: 7 - 2 = 5\nFinal answer: 5",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 5,
+    "id": "g24_c620e82e66bd729d0b7c",
+    "intermediate_values": [
+      8,
+      5
+    ],
+    "operations": [
+      -1,
+      -3
+    ],
+    "plain_prompt": "Start at 9. Apply -1, then -3.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 9,
+    "step_prompt": "Start at 9.\nAfter the first operation (-1), the value is 8.\nNow apply -3.\nFinal answer: ",
+    "step_target": "Step 1: 9 - 1 = 8\nStep 2: 8 - 3 = 5\nFinal answer: 5",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 5,
+    "id": "g24_f56c2b3f3cb7968351aa",
+    "intermediate_values": [
+      7,
+      5
+    ],
+    "operations": [
+      -3,
+      -2
+    ],
+    "plain_prompt": "Start at 10. Apply -3, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 10,
+    "step_prompt": "Start at 10.\nAfter the first operation (-3), the value is 7.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 10 - 3 = 7\nStep 2: 7 - 2 = 5\nFinal answer: 5",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 6,
+    "id": "g24_1238b48c06b22da38ce2",
+    "intermediate_values": [
+      4,
+      6
+    ],
+    "operations": [
+      1,
+      2
+    ],
+    "plain_prompt": "Start at 3. Apply +1, then +2.\nFinal answer: ",
+    "sign_structure": [
+      "+",
+      "+"
+    ],
+    "source_pool": "validation_pool",
+    "start": 3,
+    "step_prompt": "Start at 3.\nAfter the first operation (+1), the value is 4.\nNow apply +2.\nFinal answer: ",
+    "step_target": "Step 1: 3 + 1 = 4\nStep 2: 4 + 2 = 6\nFinal answer: 6",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 6,
+    "id": "g24_4321f13cb4f29f3e438c",
+    "intermediate_values": [
+      8,
+      6
+    ],
+    "operations": [
+      -3,
+      -2
+    ],
+    "plain_prompt": "Start at 11. Apply -3, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 11,
+    "step_prompt": "Start at 11.\nAfter the first operation (-3), the value is 8.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 11 - 3 = 8\nStep 2: 8 - 2 = 6\nFinal answer: 6",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 6,
+    "id": "g24_7eec17896d0f7db0c5da",
+    "intermediate_values": [
+      4,
+      6
+    ],
+    "operations": [
+      3,
+      2
+    ],
+    "plain_prompt": "Start at 1. Apply +3, then +2.\nFinal answer: ",
+    "sign_structure": [
+      "+",
+      "+"
+    ],
+    "source_pool": "validation_pool",
+    "start": 1,
+    "step_prompt": "Start at 1.\nAfter the first operation (+3), the value is 4.\nNow apply +2.\nFinal answer: ",
+    "step_target": "Step 1: 1 + 3 = 4\nStep 2: 4 + 2 = 6\nFinal answer: 6",
+    "split": "v2_6_preflight"
+  },
+  {
+    "answer": 6,
+    "id": "g24_86b674567ef52030d5d2",
+    "intermediate_values": [
+      8,
+      6
+    ],
+    "operations": [
+      -5,
+      -2
+    ],
+    "plain_prompt": "Start at 13. Apply -5, then -2.\nFinal answer: ",
+    "sign_structure": [
+      "-",
+      "-"
+    ],
+    "source_pool": "validation_pool",
+    "start": 13,
+    "step_prompt": "Start at 13.\nAfter the first operation (-5), the value is 8.\nNow apply -2.\nFinal answer: ",
+    "step_target": "Step 1: 13 - 5 = 8\nStep 2: 8 - 2 = 6\nFinal answer: 6",
+    "split": "v2_6_preflight"
+  }
+]
