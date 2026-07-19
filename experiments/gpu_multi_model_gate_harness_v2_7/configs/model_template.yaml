@@ -1,0 +1,22 @@
+# Copy to a model-specific config. Real execution remains disabled until GO.
+adapter: real_plugin_required
+model_id: organization/model-name
+model_key: organization-model-name
+dtype: bfloat16
+device: cuda:0
+hidden_size: null
+layer_count: null
+readout_layer: null
+injection_layer: null
+tokenizer: organization/model-name
+use_chat_template: false
+max_input_length: 2048
+workers: 1
+max_runtime_seconds: 480
+vram_limit_bytes: null
+output_root: results/models
+estimated_seconds_per_item: null
+gate0_plain_min_correct: null
+gate0_step_min_correct: null
+gate0_each_class_min_correct: null
+

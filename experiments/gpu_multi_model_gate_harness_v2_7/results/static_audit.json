@@ -1,0 +1,26 @@
+{
+  "gates": {
+    "fresh_28": true,
+    "balanced_4_per_class": true,
+    "unique_ids": true,
+    "unique_paths": true,
+    "manifest_overlap_zero": true,
+    "prompt_answer_leakage_zero": true,
+    "no_model_weights": true,
+    "real_adapter_disabled": true,
+    "no_automatic_gate_transition": true
+  },
+  "all_pass": true,
+  "class_counts": {
+    "0": 4,
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4
+  },
+  "forbidden_weight_files": [],
+  "prompt_answer_leaks": 0,
+  "model_operations_performed": false
+}
